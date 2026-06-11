@@ -1,0 +1,5077 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_20c4d32b0dff8cfc798a1f11464365dd {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_20c4d32b0dff8cfc798a1f11464365dd" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_20c4d32b0dff8cfc798a1f11464365dd = L.map(
+                "map_20c4d32b0dff8cfc798a1f11464365dd",
+                {
+                    center: [20.0, 20.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_098cc58181053e34356ccea6a7de66b7 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_098cc58181053e34356ccea6a7de66b7.addTo(map_20c4d32b0dff8cfc798a1f11464365dd);
+        
+    
+            var marker_cluster_0c52f4eee2c36d4cd470f970df313d5d = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_bd4c30f3c3a7a3555981329da8dcff05 = L.marker(
+                [16.5062, 80.648],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_d06b9f3d7c6d6e80e5b7ffae7fbccf60 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83c3128c46a79748d0786b1dc49815c0 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_8837bb476290675e8f40ef9de4569d9e = $(`<div id="html_8837bb476290675e8f40ef9de4569d9e" style="width: 100.0%; height: 100.0%;">     <b>Amaravati, Andhra Pradesh</b><br>     Country: India<br>     Overall Risk: 61.57 (High)<br>     Most Likely Disaster: Heatwave (70.67)<br><br>     Earthquake: 55.0<br>     Flood: 65.48<br>     Drought: 69.92<br>     Cyclone / Storm: 68.83<br>     Heatwave: 70.67<br>     Landslide: 25.48     </div>`)[0];
+                popup_83c3128c46a79748d0786b1dc49815c0.setContent(html_8837bb476290675e8f40ef9de4569d9e);
+            
+        
+
+        marker_bd4c30f3c3a7a3555981329da8dcff05.bindPopup(popup_83c3128c46a79748d0786b1dc49815c0)
+        ;
+
+        
+    
+    
+            marker_bd4c30f3c3a7a3555981329da8dcff05.bindTooltip(
+                `<div>
+                     Amaravati: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bd4c30f3c3a7a3555981329da8dcff05.setIcon(icon_d06b9f3d7c6d6e80e5b7ffae7fbccf60);
+            
+    
+            var marker_11dd487c869588f6ab11b5ca02e757e7 = L.marker(
+                [27.0844, 93.6053],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_e5d945fcb0d94f7d8b844fdc399c3857 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e8588c9b5310b6342ed5c840ad5540fd = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_0d45f7d4499d29b7decec2c8e1659fec = $(`<div id="html_0d45f7d4499d29b7decec2c8e1659fec" style="width: 100.0%; height: 100.0%;">     <b>Itanagar, Arunachal Pradesh</b><br>     Country: India<br>     Overall Risk: 59.77 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 77.81<br>     Drought: 27.56<br>     Cyclone / Storm: 70.93<br>     Heatwave: 28.07<br>     Landslide: 58.4     </div>`)[0];
+                popup_e8588c9b5310b6342ed5c840ad5540fd.setContent(html_0d45f7d4499d29b7decec2c8e1659fec);
+            
+        
+
+        marker_11dd487c869588f6ab11b5ca02e757e7.bindPopup(popup_e8588c9b5310b6342ed5c840ad5540fd)
+        ;
+
+        
+    
+    
+            marker_11dd487c869588f6ab11b5ca02e757e7.bindTooltip(
+                `<div>
+                     Itanagar: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_11dd487c869588f6ab11b5ca02e757e7.setIcon(icon_e5d945fcb0d94f7d8b844fdc399c3857);
+            
+    
+            var marker_46d2dcc3f568f673c418ede35367a53e = L.marker(
+                [26.1433, 91.7898],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_dc0a356302d3390872a82bde98825c6f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_72ebff005db03125c49889bd7e904b65 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_2e0004a3d178d9adc40315fc95397c01 = $(`<div id="html_2e0004a3d178d9adc40315fc95397c01" style="width: 100.0%; height: 100.0%;">     <b>Dispur, Assam</b><br>     Country: India<br>     Overall Risk: 63.99 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 78.36<br>     Drought: 45.27<br>     Cyclone / Storm: 65.89<br>     Heatwave: 46.44<br>     Landslide: 43.89     </div>`)[0];
+                popup_72ebff005db03125c49889bd7e904b65.setContent(html_2e0004a3d178d9adc40315fc95397c01);
+            
+        
+
+        marker_46d2dcc3f568f673c418ede35367a53e.bindPopup(popup_72ebff005db03125c49889bd7e904b65)
+        ;
+
+        
+    
+    
+            marker_46d2dcc3f568f673c418ede35367a53e.bindTooltip(
+                `<div>
+                     Dispur: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_46d2dcc3f568f673c418ede35367a53e.setIcon(icon_dc0a356302d3390872a82bde98825c6f);
+            
+    
+            var marker_ab5a922efbe2d92972b07a719c159e70 = L.marker(
+                [25.5941, 85.1376],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_490d1f554ae6fb802d1f67d206fc12f1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_124cb46b8b58d3c689d88b81fdda132e = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_545710fdce937fbda0abc7746f09a270 = $(`<div id="html_545710fdce937fbda0abc7746f09a270" style="width: 100.0%; height: 100.0%;">     <b>Patna, Bihar</b><br>     Country: India<br>     Overall Risk: 60.73 (High)<br>     Most Likely Disaster: Flood (70.88)<br><br>     Earthquake: 55.0<br>     Flood: 70.88<br>     Drought: 66.89<br>     Cyclone / Storm: 59.84<br>     Heatwave: 69.16<br>     Landslide: 27.79     </div>`)[0];
+                popup_124cb46b8b58d3c689d88b81fdda132e.setContent(html_545710fdce937fbda0abc7746f09a270);
+            
+        
+
+        marker_ab5a922efbe2d92972b07a719c159e70.bindPopup(popup_124cb46b8b58d3c689d88b81fdda132e)
+        ;
+
+        
+    
+    
+            marker_ab5a922efbe2d92972b07a719c159e70.bindTooltip(
+                `<div>
+                     Patna: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ab5a922efbe2d92972b07a719c159e70.setIcon(icon_490d1f554ae6fb802d1f67d206fc12f1);
+            
+    
+            var marker_b35071bb3ea731f333d21375cccfb7a7 = L.marker(
+                [21.2514, 81.6296],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_53fd96d0d0eb226d4dd3bea11d7f8e10 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ca60771d36b9881377d41cb80fe8a80 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_78205b231a420921d5d7246cc7262269 = $(`<div id="html_78205b231a420921d5d7246cc7262269" style="width: 100.0%; height: 100.0%;">     <b>Raipur, Chhattisgarh</b><br>     Country: India<br>     Overall Risk: 60.41 (High)<br>     Most Likely Disaster: Heatwave (70.48)<br><br>     Earthquake: 55.0<br>     Flood: 65.84<br>     Drought: 64.76<br>     Cyclone / Storm: 61.86<br>     Heatwave: 70.48<br>     Landslide: 33.27     </div>`)[0];
+                popup_1ca60771d36b9881377d41cb80fe8a80.setContent(html_78205b231a420921d5d7246cc7262269);
+            
+        
+
+        marker_b35071bb3ea731f333d21375cccfb7a7.bindPopup(popup_1ca60771d36b9881377d41cb80fe8a80)
+        ;
+
+        
+    
+    
+            marker_b35071bb3ea731f333d21375cccfb7a7.bindTooltip(
+                `<div>
+                     Raipur: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b35071bb3ea731f333d21375cccfb7a7.setIcon(icon_53fd96d0d0eb226d4dd3bea11d7f8e10);
+            
+    
+            var marker_e4d02284fa683697651e5bd3f7f4347b = L.marker(
+                [15.4909, 73.8278],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_cf895f67e4f2cbd5bf3e4b8eab8e5d14 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ff27d755b12f73c90c9d428f54682421 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_e5587ee454d4a4a124e77face7606e7f = $(`<div id="html_e5587ee454d4a4a124e77face7606e7f" style="width: 100.0%; height: 100.0%;">     <b>Panaji, Goa</b><br>     Country: India<br>     Overall Risk: 58.07 (High)<br>     Most Likely Disaster: Flood (96.92)<br><br>     Earthquake: 55.0<br>     Flood: 96.92<br>     Drought: 21.18<br>     Cyclone / Storm: 87.48<br>     Heatwave: 32.02<br>     Landslide: 53.04     </div>`)[0];
+                popup_ff27d755b12f73c90c9d428f54682421.setContent(html_e5587ee454d4a4a124e77face7606e7f);
+            
+        
+
+        marker_e4d02284fa683697651e5bd3f7f4347b.bindPopup(popup_ff27d755b12f73c90c9d428f54682421)
+        ;
+
+        
+    
+    
+            marker_e4d02284fa683697651e5bd3f7f4347b.bindTooltip(
+                `<div>
+                     Panaji: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e4d02284fa683697651e5bd3f7f4347b.setIcon(icon_cf895f67e4f2cbd5bf3e4b8eab8e5d14);
+            
+    
+            var marker_31e635b6ecb410edfd235896bb598a94 = L.marker(
+                [23.2156, 72.6369],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_365d2f883bf2be9c989ed7981b204e7d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bf011cd93345712e1eadda26deb13283 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_1eb80ef7a46c640098c07ec15c64f536 = $(`<div id="html_1eb80ef7a46c640098c07ec15c64f536" style="width: 100.0%; height: 100.0%;">     <b>Gandhinagar, Gujarat</b><br>     Country: India<br>     Overall Risk: 63.86 (High)<br>     Most Likely Disaster: Heatwave (82.18)<br><br>     Earthquake: 55.0<br>     Flood: 61.41<br>     Drought: 78.66<br>     Cyclone / Storm: 67.32<br>     Heatwave: 82.18<br>     Landslide: 23.53     </div>`)[0];
+                popup_bf011cd93345712e1eadda26deb13283.setContent(html_1eb80ef7a46c640098c07ec15c64f536);
+            
+        
+
+        marker_31e635b6ecb410edfd235896bb598a94.bindPopup(popup_bf011cd93345712e1eadda26deb13283)
+        ;
+
+        
+    
+    
+            marker_31e635b6ecb410edfd235896bb598a94.bindTooltip(
+                `<div>
+                     Gandhinagar: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_31e635b6ecb410edfd235896bb598a94.setIcon(icon_365d2f883bf2be9c989ed7981b204e7d);
+            
+    
+            var marker_6968a09a9a441158de26fcc4a9d9b2a9 = L.marker(
+                [30.7333, 76.7794],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_c8edc305dfa164d17f5631996351a2b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c91afe5fc2390376c1413d1648941171 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_cdb18e59361b07360099634600cf7ce1 = $(`<div id="html_cdb18e59361b07360099634600cf7ce1" style="width: 100.0%; height: 100.0%;">     <b>Chandigarh, Haryana</b><br>     Country: India<br>     Overall Risk: 61.8 (High)<br>     Most Likely Disaster: Heatwave (75.83)<br><br>     Earthquake: 55.0<br>     Flood: 65.81<br>     Drought: 70.7<br>     Cyclone / Storm: 59.84<br>     Heatwave: 75.83<br>     Landslide: 30.47     </div>`)[0];
+                popup_c91afe5fc2390376c1413d1648941171.setContent(html_cdb18e59361b07360099634600cf7ce1);
+            
+        
+
+        marker_6968a09a9a441158de26fcc4a9d9b2a9.bindPopup(popup_c91afe5fc2390376c1413d1648941171)
+        ;
+
+        
+    
+    
+            marker_6968a09a9a441158de26fcc4a9d9b2a9.bindTooltip(
+                `<div>
+                     Chandigarh: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6968a09a9a441158de26fcc4a9d9b2a9.setIcon(icon_c8edc305dfa164d17f5631996351a2b4);
+            
+    
+            var marker_184e38b7ec8735e7cebb2d1f277e82d3 = L.marker(
+                [31.1048, 77.1734],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_70be4df0034b08997dc228fc25b7ffc7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0b4cb8c073689c4afbcf232c65861e1 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_0cf2223fa4d74b49d55626f747954ba8 = $(`<div id="html_0cf2223fa4d74b49d55626f747954ba8" style="width: 100.0%; height: 100.0%;">     <b>Shimla, Himachal Pradesh</b><br>     Country: India<br>     Overall Risk: 56.2 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 53.66<br>     Drought: 37.87<br>     Cyclone / Storm: 63.87<br>     Heatwave: 28.46<br>     Landslide: 62.37     </div>`)[0];
+                popup_a0b4cb8c073689c4afbcf232c65861e1.setContent(html_0cf2223fa4d74b49d55626f747954ba8);
+            
+        
+
+        marker_184e38b7ec8735e7cebb2d1f277e82d3.bindPopup(popup_a0b4cb8c073689c4afbcf232c65861e1)
+        ;
+
+        
+    
+    
+            marker_184e38b7ec8735e7cebb2d1f277e82d3.bindTooltip(
+                `<div>
+                     Shimla: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_184e38b7ec8735e7cebb2d1f277e82d3.setIcon(icon_70be4df0034b08997dc228fc25b7ffc7);
+            
+    
+            var marker_537ad051f8d6c3842847256a54abb1ee = L.marker(
+                [23.3441, 85.3096],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_c48afb16a62df3d0c15ebd7338378a9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea709f45a12575ddb44d299c51be84cc = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_bd11b2b414dff69bd5305b3607fac238 = $(`<div id="html_bd11b2b414dff69bd5305b3607fac238" style="width: 100.0%; height: 100.0%;">     <b>Ranchi, Jharkhand</b><br>     Country: India<br>     Overall Risk: 57.6 (High)<br>     Most Likely Disaster: Flood (64.83)<br><br>     Earthquake: 55.0<br>     Flood: 64.83<br>     Drought: 57.03<br>     Cyclone / Storm: 62.87<br>     Heatwave: 59.47<br>     Landslide: 38.31     </div>`)[0];
+                popup_ea709f45a12575ddb44d299c51be84cc.setContent(html_bd11b2b414dff69bd5305b3607fac238);
+            
+        
+
+        marker_537ad051f8d6c3842847256a54abb1ee.bindPopup(popup_ea709f45a12575ddb44d299c51be84cc)
+        ;
+
+        
+    
+    
+            marker_537ad051f8d6c3842847256a54abb1ee.bindTooltip(
+                `<div>
+                     Ranchi: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_537ad051f8d6c3842847256a54abb1ee.setIcon(icon_c48afb16a62df3d0c15ebd7338378a9d);
+            
+    
+            var marker_d3f953b58f91e89730b61a89c029c7ce = L.marker(
+                [12.9716, 77.5946],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_3aea68bcb6efc385fff67307b55855f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c1ef8516e1abafdba82d0df0ef9f0c75 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_a607071af5ac23f9dc2fc7c993fe2f4b = $(`<div id="html_a607071af5ac23f9dc2fc7c993fe2f4b" style="width: 100.0%; height: 100.0%;">     <b>Bengaluru, Karnataka</b><br>     Country: India<br>     Overall Risk: 54.14 (High)<br>     Most Likely Disaster: Drought (59.99)<br><br>     Earthquake: 55.0<br>     Flood: 54.83<br>     Drought: 59.99<br>     Cyclone / Storm: 58.53<br>     Heatwave: 53.8<br>     Landslide: 34.49     </div>`)[0];
+                popup_c1ef8516e1abafdba82d0df0ef9f0c75.setContent(html_a607071af5ac23f9dc2fc7c993fe2f4b);
+            
+        
+
+        marker_d3f953b58f91e89730b61a89c029c7ce.bindPopup(popup_c1ef8516e1abafdba82d0df0ef9f0c75)
+        ;
+
+        
+    
+    
+            marker_d3f953b58f91e89730b61a89c029c7ce.bindTooltip(
+                `<div>
+                     Bengaluru: Drought - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d3f953b58f91e89730b61a89c029c7ce.setIcon(icon_3aea68bcb6efc385fff67307b55855f3);
+            
+    
+            var marker_161b58c3b961a28832a65f67e65dfb2c = L.marker(
+                [8.5241, 76.9366],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_5581ff1dd635ce303960269e2abfdcbf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_abb79f7edce67ab0dbf82c1fdb9ffbd4 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_99e0bc62340592ae962454871903d9f3 = $(`<div id="html_99e0bc62340592ae962454871903d9f3" style="width: 100.0%; height: 100.0%;">     <b>Thiruvananthapuram, Kerala</b><br>     Country: India<br>     Overall Risk: 57.04 (High)<br>     Most Likely Disaster: Flood (80.2)<br><br>     Earthquake: 55.0<br>     Flood: 80.2<br>     Drought: 41.34<br>     Cyclone / Storm: 77.4<br>     Heatwave: 42.1<br>     Landslide: 37.95     </div>`)[0];
+                popup_abb79f7edce67ab0dbf82c1fdb9ffbd4.setContent(html_99e0bc62340592ae962454871903d9f3);
+            
+        
+
+        marker_161b58c3b961a28832a65f67e65dfb2c.bindPopup(popup_abb79f7edce67ab0dbf82c1fdb9ffbd4)
+        ;
+
+        
+    
+    
+            marker_161b58c3b961a28832a65f67e65dfb2c.bindTooltip(
+                `<div>
+                     Thiruvananthapuram: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_161b58c3b961a28832a65f67e65dfb2c.setIcon(icon_5581ff1dd635ce303960269e2abfdcbf);
+            
+    
+            var marker_ebdda047bc18cd2db1772ec04ded7419 = L.marker(
+                [23.2599, 77.4126],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_c62c1e5378294d64b65e06a49eafaab2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b53f752a8b53e423e0016438c9c29062 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_addb97fe78c5ba7f63351e88107fb78e = $(`<div id="html_addb97fe78c5ba7f63351e88107fb78e" style="width: 100.0%; height: 100.0%;">     <b>Bhopal, Madhya Pradesh</b><br>     Country: India<br>     Overall Risk: 61.4 (High)<br>     Most Likely Disaster: Heatwave (75.83)<br><br>     Earthquake: 55.0<br>     Flood: 62.76<br>     Drought: 70.7<br>     Cyclone / Storm: 59.84<br>     Heatwave: 75.83<br>     Landslide: 32.53     </div>`)[0];
+                popup_b53f752a8b53e423e0016438c9c29062.setContent(html_addb97fe78c5ba7f63351e88107fb78e);
+            
+        
+
+        marker_ebdda047bc18cd2db1772ec04ded7419.bindPopup(popup_b53f752a8b53e423e0016438c9c29062)
+        ;
+
+        
+    
+    
+            marker_ebdda047bc18cd2db1772ec04ded7419.bindTooltip(
+                `<div>
+                     Bhopal: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ebdda047bc18cd2db1772ec04ded7419.setIcon(icon_c62c1e5378294d64b65e06a49eafaab2);
+            
+    
+            var marker_2092b744eb06c68c47a6ad847324f519 = L.marker(
+                [19.076, 72.8777],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_7bf26a1cebb670fd79dab6416ea19b52 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5e6098a3510f8af0f4a1d2be56572570 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_96214bda446a66d91d079a03aae3b8a4 = $(`<div id="html_96214bda446a66d91d079a03aae3b8a4" style="width: 100.0%; height: 100.0%;">     <b>Mumbai, Maharashtra</b><br>     Country: India<br>     Overall Risk: 59.28 (High)<br>     Most Likely Disaster: Flood (89.25)<br><br>     Earthquake: 55.0<br>     Flood: 89.25<br>     Drought: 33.05<br>     Cyclone / Storm: 83.45<br>     Heatwave: 42.72<br>     Landslide: 47.06     </div>`)[0];
+                popup_5e6098a3510f8af0f4a1d2be56572570.setContent(html_96214bda446a66d91d079a03aae3b8a4);
+            
+        
+
+        marker_2092b744eb06c68c47a6ad847324f519.bindPopup(popup_5e6098a3510f8af0f4a1d2be56572570)
+        ;
+
+        
+    
+    
+            marker_2092b744eb06c68c47a6ad847324f519.bindTooltip(
+                `<div>
+                     Mumbai: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2092b744eb06c68c47a6ad847324f519.setIcon(icon_7bf26a1cebb670fd79dab6416ea19b52);
+            
+    
+            var marker_428f9ff2c4beeb678818aba1ebb26291 = L.marker(
+                [24.817, 93.9368],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_8baf9dba881fa73552fec46dabda051e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_374ca3fce47d3baa24350d11050b1df6 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_a2e5367f8ade7327e1cf9efd415cfa45 = $(`<div id="html_a2e5367f8ade7327e1cf9efd415cfa45" style="width: 100.0%; height: 100.0%;">     <b>Imphal, Manipur</b><br>     Country: India<br>     Overall Risk: 59.58 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 68.54<br>     Drought: 41.68<br>     Cyclone / Storm: 63.87<br>     Heatwave: 35.13<br>     Landslide: 48.17     </div>`)[0];
+                popup_374ca3fce47d3baa24350d11050b1df6.setContent(html_a2e5367f8ade7327e1cf9efd415cfa45);
+            
+        
+
+        marker_428f9ff2c4beeb678818aba1ebb26291.bindPopup(popup_374ca3fce47d3baa24350d11050b1df6)
+        ;
+
+        
+    
+    
+            marker_428f9ff2c4beeb678818aba1ebb26291.bindTooltip(
+                `<div>
+                     Imphal: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_428f9ff2c4beeb678818aba1ebb26291.setIcon(icon_8baf9dba881fa73552fec46dabda051e);
+            
+    
+            var marker_ecdb2192efbc095a7d749a3ad8046362 = L.marker(
+                [25.5788, 91.8933],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_622792f985d1afb90c97daacd676b9ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1248077f1ec543823e160340630ad42f = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_40c0ff35b094fea949ce18d5d2b30a7e = $(`<div id="html_40c0ff35b094fea949ce18d5d2b30a7e" style="width: 100.0%; height: 100.0%;">     <b>Shillong, Meghalaya</b><br>     Country: India<br>     Overall Risk: 54.59 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 70.9<br>     Drought: 18.04<br>     Cyclone / Storm: 70.93<br>     Heatwave: 11.4<br>     Landslide: 65.86     </div>`)[0];
+                popup_1248077f1ec543823e160340630ad42f.setContent(html_40c0ff35b094fea949ce18d5d2b30a7e);
+            
+        
+
+        marker_ecdb2192efbc095a7d749a3ad8046362.bindPopup(popup_1248077f1ec543823e160340630ad42f)
+        ;
+
+        
+    
+    
+            marker_ecdb2192efbc095a7d749a3ad8046362.bindTooltip(
+                `<div>
+                     Shillong: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ecdb2192efbc095a7d749a3ad8046362.setIcon(icon_622792f985d1afb90c97daacd676b9ab);
+            
+    
+            var marker_760a0b5647f47d5edb2d995d35c386b6 = L.marker(
+                [23.7271, 92.7176],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_93361b5337c4facd2ea5a2337b67893e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_00e17b3ebd2b5c897c26fab1e6d8c733 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_d1acc9f4988536e00001462bb91e356f = $(`<div id="html_d1acc9f4988536e00001462bb91e356f" style="width: 100.0%; height: 100.0%;">     <b>Aizawl, Mizoram</b><br>     Country: India<br>     Overall Risk: 58.77 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 76.59<br>     Drought: 23.64<br>     Cyclone / Storm: 71.94<br>     Heatwave: 23.73<br>     Landslide: 63.73     </div>`)[0];
+                popup_00e17b3ebd2b5c897c26fab1e6d8c733.setContent(html_d1acc9f4988536e00001462bb91e356f);
+            
+        
+
+        marker_760a0b5647f47d5edb2d995d35c386b6.bindPopup(popup_00e17b3ebd2b5c897c26fab1e6d8c733)
+        ;
+
+        
+    
+    
+            marker_760a0b5647f47d5edb2d995d35c386b6.bindTooltip(
+                `<div>
+                     Aizawl: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_760a0b5647f47d5edb2d995d35c386b6.setIcon(icon_93361b5337c4facd2ea5a2337b67893e);
+            
+    
+            var marker_75dac99388d120e2794f72ee2cf307d2 = L.marker(
+                [25.6751, 94.1086],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_d9bb8ee4107a33acaa74310f51fb1560 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aa545e8125c4374a07487a1e3598bea5 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_b29a487e4bc476447b84bd6b7d989d9e = $(`<div id="html_b29a487e4bc476447b84bd6b7d989d9e" style="width: 100.0%; height: 100.0%;">     <b>Kohima, Nagaland</b><br>     Country: India<br>     Overall Risk: 57.06 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 65.22<br>     Drought: 31.82<br>     Cyclone / Storm: 66.9<br>     Heatwave: 25.43<br>     Landslide: 59.29     </div>`)[0];
+                popup_aa545e8125c4374a07487a1e3598bea5.setContent(html_b29a487e4bc476447b84bd6b7d989d9e);
+            
+        
+
+        marker_75dac99388d120e2794f72ee2cf307d2.bindPopup(popup_aa545e8125c4374a07487a1e3598bea5)
+        ;
+
+        
+    
+    
+            marker_75dac99388d120e2794f72ee2cf307d2.bindTooltip(
+                `<div>
+                     Kohima: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_75dac99388d120e2794f72ee2cf307d2.setIcon(icon_d9bb8ee4107a33acaa74310f51fb1560);
+            
+    
+            var marker_402c7b7dc872d0352521d4171084311f = L.marker(
+                [20.2961, 85.8245],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_1311c6060eb563175ebdadeddb420b6d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9752eb89c908de5d296509de9075ea61 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_00529b501b77ad41b880418fee144498 = $(`<div id="html_00529b501b77ad41b880418fee144498" style="width: 100.0%; height: 100.0%;">     <b>Bhubaneswar, Odisha</b><br>     Country: India<br>     Overall Risk: 61.05 (High)<br>     Most Likely Disaster: Cyclone / Storm (74.37)<br><br>     Earthquake: 55.0<br>     Flood: 73.83<br>     Drought: 56.92<br>     Cyclone / Storm: 74.37<br>     Heatwave: 61.79<br>     Landslide: 33.76     </div>`)[0];
+                popup_9752eb89c908de5d296509de9075ea61.setContent(html_00529b501b77ad41b880418fee144498);
+            
+        
+
+        marker_402c7b7dc872d0352521d4171084311f.bindPopup(popup_9752eb89c908de5d296509de9075ea61)
+        ;
+
+        
+    
+    
+            marker_402c7b7dc872d0352521d4171084311f.bindTooltip(
+                `<div>
+                     Bhubaneswar: Cyclone / Storm - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_402c7b7dc872d0352521d4171084311f.setIcon(icon_1311c6060eb563175ebdadeddb420b6d);
+            
+    
+            var marker_670f28a840204a2462049d5fc4ea8b6a = L.marker(
+                [30.7333, 76.7794],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_b6f8cc64af617ecbb76e5d94abeda51e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad678b08b3854f43aa0ef547e019367f = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_9cd258f30fbf9b95301053a532b1a8b7 = $(`<div id="html_9cd258f30fbf9b95301053a532b1a8b7" style="width: 100.0%; height: 100.0%;">     <b>Chandigarh, Punjab</b><br>     Country: India<br>     Overall Risk: 62.43 (High)<br>     Most Likely Disaster: Heatwave (83.19)<br><br>     Earthquake: 55.0<br>     Flood: 59.76<br>     Drought: 80.67<br>     Cyclone / Storm: 55.81<br>     Heatwave: 83.19<br>     Landslide: 24.42     </div>`)[0];
+                popup_ad678b08b3854f43aa0ef547e019367f.setContent(html_9cd258f30fbf9b95301053a532b1a8b7);
+            
+        
+
+        marker_670f28a840204a2462049d5fc4ea8b6a.bindPopup(popup_ad678b08b3854f43aa0ef547e019367f)
+        ;
+
+        
+    
+    
+            marker_670f28a840204a2462049d5fc4ea8b6a.bindTooltip(
+                `<div>
+                     Chandigarh: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_670f28a840204a2462049d5fc4ea8b6a.setIcon(icon_b6f8cc64af617ecbb76e5d94abeda51e);
+            
+    
+            var marker_1f1cd5c19818276cf28dde4e928ab157 = L.marker(
+                [26.9124, 75.7873],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_9fdf4cf2e18872c6083c70578230d9d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d81f688f111f45ffb7dfd875bd154806 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_27e3d1fbfb08c59b23d615b9336a67cd = $(`<div id="html_27e3d1fbfb08c59b23d615b9336a67cd" style="width: 100.0%; height: 100.0%;">     <b>Jaipur, Rajasthan</b><br>     Country: India<br>     Overall Risk: 63.81 (High)<br>     Most Likely Disaster: Heatwave (93.7)<br><br>     Earthquake: 55.0<br>     Flood: 51.9<br>     Drought: 87.39<br>     Cyclone / Storm: 55.3<br>     Heatwave: 93.7<br>     Landslide: 24.76     </div>`)[0];
+                popup_d81f688f111f45ffb7dfd875bd154806.setContent(html_27e3d1fbfb08c59b23d615b9336a67cd);
+            
+        
+
+        marker_1f1cd5c19818276cf28dde4e928ab157.bindPopup(popup_d81f688f111f45ffb7dfd875bd154806)
+        ;
+
+        
+    
+    
+            marker_1f1cd5c19818276cf28dde4e928ab157.bindTooltip(
+                `<div>
+                     Jaipur: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1f1cd5c19818276cf28dde4e928ab157.setIcon(icon_9fdf4cf2e18872c6083c70578230d9d0);
+            
+    
+            var marker_8e55f40baafb041a6a522521257cf50b = L.marker(
+                [27.3314, 88.6138],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_21b55c253494e954b943a93ca4fb9d23 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83f68ce7b218bcd7317cd81340cb7804 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_629192c6730a66615321329a088b870f = $(`<div id="html_629192c6730a66615321329a088b870f" style="width: 100.0%; height: 100.0%;">     <b>Gangtok, Sikkim</b><br>     Country: India<br>     Overall Risk: 53.9 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 75.85<br>     Drought: 8.07<br>     Cyclone / Storm: 74.97<br>     Heatwave: 4.03<br>     Landslide: 73.45     </div>`)[0];
+                popup_83f68ce7b218bcd7317cd81340cb7804.setContent(html_629192c6730a66615321329a088b870f);
+            
+        
+
+        marker_8e55f40baafb041a6a522521257cf50b.bindPopup(popup_83f68ce7b218bcd7317cd81340cb7804)
+        ;
+
+        
+    
+    
+            marker_8e55f40baafb041a6a522521257cf50b.bindTooltip(
+                `<div>
+                     Gangtok: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8e55f40baafb041a6a522521257cf50b.setIcon(icon_21b55c253494e954b943a93ca4fb9d23);
+            
+    
+            var marker_055e5d58cf42e184394654426c2e0ef6 = L.marker(
+                [13.0827, 80.2707],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_f53675f842e57552ef234fad29c5d6d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_752b9f7095ee59783d17ec8a7a29479b = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_b92121a5fb1b71146c3321591d2d895e = $(`<div id="html_b92121a5fb1b71146c3321591d2d895e" style="width: 100.0%; height: 100.0%;">     <b>Chennai, Tamil Nadu</b><br>     Country: India<br>     Overall Risk: 61.0 (High)<br>     Most Likely Disaster: Cyclone / Storm (73.37)<br><br>     Earthquake: 55.0<br>     Flood: 72.6<br>     Drought: 58.94<br>     Cyclone / Storm: 73.37<br>     Heatwave: 62.8<br>     Landslide: 31.86     </div>`)[0];
+                popup_752b9f7095ee59783d17ec8a7a29479b.setContent(html_b92121a5fb1b71146c3321591d2d895e);
+            
+        
+
+        marker_055e5d58cf42e184394654426c2e0ef6.bindPopup(popup_752b9f7095ee59783d17ec8a7a29479b)
+        ;
+
+        
+    
+    
+            marker_055e5d58cf42e184394654426c2e0ef6.bindTooltip(
+                `<div>
+                     Chennai: Cyclone / Storm - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_055e5d58cf42e184394654426c2e0ef6.setIcon(icon_f53675f842e57552ef234fad29c5d6d3);
+            
+    
+            var marker_3e3669ee26c3d504bb34397d21b05f73 = L.marker(
+                [17.385, 78.4867],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_c39eab7b6dff271c45f4335bfb3bb674 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09ce9a91d9253ab3eb4828e701c27a9d = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_9bb0324b7b146145de295b6463e9342c = $(`<div id="html_9bb0324b7b146145de295b6463e9342c" style="width: 100.0%; height: 100.0%;">     <b>Hyderabad, Telangana</b><br>     Country: India<br>     Overall Risk: 60.03 (High)<br>     Most Likely Disaster: Heatwave (74.51)<br><br>     Earthquake: 55.0<br>     Flood: 58.05<br>     Drought: 72.83<br>     Cyclone / Storm: 57.82<br>     Heatwave: 74.51<br>     Landslide: 29.66     </div>`)[0];
+                popup_09ce9a91d9253ab3eb4828e701c27a9d.setContent(html_9bb0324b7b146145de295b6463e9342c);
+            
+        
+
+        marker_3e3669ee26c3d504bb34397d21b05f73.bindPopup(popup_09ce9a91d9253ab3eb4828e701c27a9d)
+        ;
+
+        
+    
+    
+            marker_3e3669ee26c3d504bb34397d21b05f73.bindTooltip(
+                `<div>
+                     Hyderabad: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3e3669ee26c3d504bb34397d21b05f73.setIcon(icon_c39eab7b6dff271c45f4335bfb3bb674);
+            
+    
+            var marker_d205e03ebdb3e219091a6025a0f83dc4 = L.marker(
+                [23.8315, 91.2868],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_384d1c7730173e1724858f392aa439a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2447e86b5ccd91086eddf0aceb55250 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_c2bb2e1b9d6d91c0a87a3e82544d75b4 = $(`<div id="html_c2bb2e1b9d6d91c0a87a3e82544d75b4" style="width: 100.0%; height: 100.0%;">     <b>Agartala, Tripura</b><br>     Country: India<br>     Overall Risk: 54.84 (High)<br>     Most Likely Disaster: Flood (86.23)<br><br>     Earthquake: 55.0<br>     Flood: 86.23<br>     Drought: 31.37<br>     Cyclone / Storm: 70.93<br>     Heatwave: 34.73<br>     Landslide: 44.02     </div>`)[0];
+                popup_d2447e86b5ccd91086eddf0aceb55250.setContent(html_c2bb2e1b9d6d91c0a87a3e82544d75b4);
+            
+        
+
+        marker_d205e03ebdb3e219091a6025a0f83dc4.bindPopup(popup_d2447e86b5ccd91086eddf0aceb55250)
+        ;
+
+        
+    
+    
+            marker_d205e03ebdb3e219091a6025a0f83dc4.bindTooltip(
+                `<div>
+                     Agartala: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d205e03ebdb3e219091a6025a0f83dc4.setIcon(icon_384d1c7730173e1724858f392aa439a9);
+            
+    
+            var marker_6553816f9e002b0122c50e77ecd76cf1 = L.marker(
+                [26.8467, 80.9462],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_df19886570981546dcf3b3fb6eb688a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_298a7be2d43923c15b6dd76000a4247a = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_df1676f0f2d8e5f81cfdc291fe8c9eb6 = $(`<div id="html_df1676f0f2d8e5f81cfdc291fe8c9eb6" style="width: 100.0%; height: 100.0%;">     <b>Lucknow, Uttar Pradesh</b><br>     Country: India<br>     Overall Risk: 63.32 (High)<br>     Most Likely Disaster: Heatwave (83.5)<br><br>     Earthquake: 55.0<br>     Flood: 64.13<br>     Drought: 76.53<br>     Cyclone / Storm: 58.83<br>     Heatwave: 83.5<br>     Landslide: 26.98     </div>`)[0];
+                popup_298a7be2d43923c15b6dd76000a4247a.setContent(html_df1676f0f2d8e5f81cfdc291fe8c9eb6);
+            
+        
+
+        marker_6553816f9e002b0122c50e77ecd76cf1.bindPopup(popup_298a7be2d43923c15b6dd76000a4247a)
+        ;
+
+        
+    
+    
+            marker_6553816f9e002b0122c50e77ecd76cf1.bindTooltip(
+                `<div>
+                     Lucknow: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6553816f9e002b0122c50e77ecd76cf1.setIcon(icon_df19886570981546dcf3b3fb6eb688a9);
+            
+    
+            var marker_693279e0d580026a730596c9ea586cc9 = L.marker(
+                [30.3165, 78.0322],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_77e6caa586ada99cc87076d0b236edcb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3d4c94fe2601574bdc58898397d6a2c = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_f3920a0dc15384e14df0453168806b39 = $(`<div id="html_f3920a0dc15384e14df0453168806b39" style="width: 100.0%; height: 100.0%;">     <b>Dehradun, Uttarakhand</b><br>     Country: India<br>     Overall Risk: 65.02 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 81.7<br>     Drought: 39.1<br>     Cyclone / Storm: 69.92<br>     Heatwave: 45.74<br>     Landslide: 53.74     </div>`)[0];
+                popup_c3d4c94fe2601574bdc58898397d6a2c.setContent(html_f3920a0dc15384e14df0453168806b39);
+            
+        
+
+        marker_693279e0d580026a730596c9ea586cc9.bindPopup(popup_c3d4c94fe2601574bdc58898397d6a2c)
+        ;
+
+        
+    
+    
+            marker_693279e0d580026a730596c9ea586cc9.bindTooltip(
+                `<div>
+                     Dehradun: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_693279e0d580026a730596c9ea586cc9.setIcon(icon_77e6caa586ada99cc87076d0b236edcb);
+            
+    
+            var marker_c2b78f74119d85a465971caad71efeb2 = L.marker(
+                [22.5726, 88.3639],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_68561d01d16cb5dd6db495e580924ec2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8ea6c1171e4c2487a73a2824733f9fb9 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_cf686f9998979d531c628a704914cf80 = $(`<div id="html_cf686f9998979d531c628a704914cf80" style="width: 100.0%; height: 100.0%;">     <b>Kolkata, West Bengal</b><br>     Country: India<br>     Overall Risk: 59.95 (High)<br>     Most Likely Disaster: Flood (78.76)<br><br>     Earthquake: 55.0<br>     Flood: 78.76<br>     Drought: 51.09<br>     Cyclone / Storm: 75.38<br>     Heatwave: 54.12<br>     Landslide: 34.91     </div>`)[0];
+                popup_8ea6c1171e4c2487a73a2824733f9fb9.setContent(html_cf686f9998979d531c628a704914cf80);
+            
+        
+
+        marker_c2b78f74119d85a465971caad71efeb2.bindPopup(popup_8ea6c1171e4c2487a73a2824733f9fb9)
+        ;
+
+        
+    
+    
+            marker_c2b78f74119d85a465971caad71efeb2.bindTooltip(
+                `<div>
+                     Kolkata: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c2b78f74119d85a465971caad71efeb2.setIcon(icon_68561d01d16cb5dd6db495e580924ec2);
+            
+    
+            var marker_374bc55e2af31450d2280772b1fe77a8 = L.marker(
+                [11.6234, 92.7265],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_bfc1eb51fa5a945264bf3fc6391f0ae3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fcf6799c3a3e2046c5e077ea31e9abc1 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_255978f094893c9f202316e385da7d6c = $(`<div id="html_255978f094893c9f202316e385da7d6c" style="width: 100.0%; height: 100.0%;">     <b>Port Blair, Andaman and Nicobar Islands</b><br>     Country: India<br>     Overall Risk: 56.38 (High)<br>     Most Likely Disaster: Flood (99.89)<br><br>     Earthquake: 55.0<br>     Flood: 99.89<br>     Drought: 13.33<br>     Cyclone / Storm: 89.5<br>     Heatwave: 23.33<br>     Landslide: 56.16     </div>`)[0];
+                popup_fcf6799c3a3e2046c5e077ea31e9abc1.setContent(html_255978f094893c9f202316e385da7d6c);
+            
+        
+
+        marker_374bc55e2af31450d2280772b1fe77a8.bindPopup(popup_fcf6799c3a3e2046c5e077ea31e9abc1)
+        ;
+
+        
+    
+    
+            marker_374bc55e2af31450d2280772b1fe77a8.bindTooltip(
+                `<div>
+                     Port Blair: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_374bc55e2af31450d2280772b1fe77a8.setIcon(icon_bfc1eb51fa5a945264bf3fc6391f0ae3);
+            
+    
+            var marker_86decf0ce52d75d9666cc4efbb263c02 = L.marker(
+                [30.7333, 76.7794],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_3dc787746c7349ddb19ad5ccb6a92c0a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a1f77649f563c239e87a911d70cf6228 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_de27122185cb891000075b66f706d660 = $(`<div id="html_de27122185cb891000075b66f706d660" style="width: 100.0%; height: 100.0%;">     <b>Chandigarh, Chandigarh</b><br>     Country: India<br>     Overall Risk: 61.8 (High)<br>     Most Likely Disaster: Heatwave (75.83)<br><br>     Earthquake: 55.0<br>     Flood: 65.81<br>     Drought: 70.7<br>     Cyclone / Storm: 59.84<br>     Heatwave: 75.83<br>     Landslide: 30.47     </div>`)[0];
+                popup_a1f77649f563c239e87a911d70cf6228.setContent(html_de27122185cb891000075b66f706d660);
+            
+        
+
+        marker_86decf0ce52d75d9666cc4efbb263c02.bindPopup(popup_a1f77649f563c239e87a911d70cf6228)
+        ;
+
+        
+    
+    
+            marker_86decf0ce52d75d9666cc4efbb263c02.bindTooltip(
+                `<div>
+                     Chandigarh: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_86decf0ce52d75d9666cc4efbb263c02.setIcon(icon_3dc787746c7349ddb19ad5ccb6a92c0a);
+            
+    
+            var marker_e27a092f97a417137e6ce09d8263ec0e = L.marker(
+                [20.3974, 72.8328],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_f6f675eb8be15600953524782aec1504 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_322bc2f7bf8cd0efeb857475901e5fe1 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_a05a7b2b1ca4c5caf17fa51c29bab2e7 = $(`<div id="html_a05a7b2b1ca4c5caf17fa51c29bab2e7" style="width: 100.0%; height: 100.0%;">     <b>Daman, Dadra and Nagar Haveli and Daman and Diu</b><br>     Country: India<br>     Overall Risk: 58.34 (High)<br>     Most Likely Disaster: Flood (83.28)<br><br>     Earthquake: 55.0<br>     Flood: 83.28<br>     Drought: 41.23<br>     Cyclone / Storm: 78.41<br>     Heatwave: 44.43<br>     Landslide: 39.48     </div>`)[0];
+                popup_322bc2f7bf8cd0efeb857475901e5fe1.setContent(html_a05a7b2b1ca4c5caf17fa51c29bab2e7);
+            
+        
+
+        marker_e27a092f97a417137e6ce09d8263ec0e.bindPopup(popup_322bc2f7bf8cd0efeb857475901e5fe1)
+        ;
+
+        
+    
+    
+            marker_e27a092f97a417137e6ce09d8263ec0e.bindTooltip(
+                `<div>
+                     Daman: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e27a092f97a417137e6ce09d8263ec0e.setIcon(icon_f6f675eb8be15600953524782aec1504);
+            
+    
+            var marker_4432409a270f27432fa2ab049bd3cf9f = L.marker(
+                [28.6139, 77.209],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_19078f51433974a083503d9374a2f966 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6e1d2c9090be7359deb39a179fee7f61 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_8e0e9e8ca3c3758115bd8849921407e8 = $(`<div id="html_8e0e9e8ca3c3758115bd8849921407e8" style="width: 100.0%; height: 100.0%;">     <b>New Delhi, Delhi</b><br>     Country: India<br>     Overall Risk: 62.15 (High)<br>     Most Likely Disaster: Heatwave (88.85)<br><br>     Earthquake: 55.0<br>     Flood: 50.97<br>     Drought: 82.46<br>     Cyclone / Storm: 56.82<br>     Heatwave: 88.85<br>     Landslide: 24.88     </div>`)[0];
+                popup_6e1d2c9090be7359deb39a179fee7f61.setContent(html_8e0e9e8ca3c3758115bd8849921407e8);
+            
+        
+
+        marker_4432409a270f27432fa2ab049bd3cf9f.bindPopup(popup_6e1d2c9090be7359deb39a179fee7f61)
+        ;
+
+        
+    
+    
+            marker_4432409a270f27432fa2ab049bd3cf9f.bindTooltip(
+                `<div>
+                     New Delhi: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4432409a270f27432fa2ab049bd3cf9f.setIcon(icon_19078f51433974a083503d9374a2f966);
+            
+    
+            var marker_49003044ecba59860d630217248b54fc = L.marker(
+                [34.0837, 74.7973],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_35b868705b0d1f7686308bd0d24159bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_631e9adbdeaa7248f60e16a55a03e453 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_9e377e5b5c4668433aae10d3740dba81 = $(`<div id="html_9e377e5b5c4668433aae10d3740dba81" style="width: 100.0%; height: 100.0%;">     <b>Srinagar, Jammu and Kashmir</b><br>     Country: India<br>     Overall Risk: 58.99 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 52.31<br>     Drought: 57.82<br>     Cyclone / Storm: 55.81<br>     Heatwave: 43.19<br>     Landslide: 44.06     </div>`)[0];
+                popup_631e9adbdeaa7248f60e16a55a03e453.setContent(html_9e377e5b5c4668433aae10d3740dba81);
+            
+        
+
+        marker_49003044ecba59860d630217248b54fc.bindPopup(popup_631e9adbdeaa7248f60e16a55a03e453)
+        ;
+
+        
+    
+    
+            marker_49003044ecba59860d630217248b54fc.bindTooltip(
+                `<div>
+                     Srinagar: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_49003044ecba59860d630217248b54fc.setIcon(icon_35b868705b0d1f7686308bd0d24159bb);
+            
+    
+            var marker_c952caabab78323e91d64c5979d5fc1d = L.marker(
+                [32.7266, 74.857],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_ca601bbc686223f6007b93e0cdfc2aae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d9b4c4d7fc8d19e225db17f20c26080c = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_37e9a3a3ff3ebac8559f3fc94d7a265d = $(`<div id="html_37e9a3a3ff3ebac8559f3fc94d7a265d" style="width: 100.0%; height: 100.0%;">     <b>Jammu, Jammu and Kashmir</b><br>     Country: India<br>     Overall Risk: 68.98 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 68.86<br>     Drought: 66.78<br>     Cyclone / Storm: 60.85<br>     Heatwave: 71.48<br>     Landslide: 39.04     </div>`)[0];
+                popup_d9b4c4d7fc8d19e225db17f20c26080c.setContent(html_37e9a3a3ff3ebac8559f3fc94d7a265d);
+            
+        
+
+        marker_c952caabab78323e91d64c5979d5fc1d.bindPopup(popup_d9b4c4d7fc8d19e225db17f20c26080c)
+        ;
+
+        
+    
+    
+            marker_c952caabab78323e91d64c5979d5fc1d.bindTooltip(
+                `<div>
+                     Jammu: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c952caabab78323e91d64c5979d5fc1d.setIcon(icon_ca601bbc686223f6007b93e0cdfc2aae);
+            
+    
+            var marker_d1ef0fddb931eae67f1ed7f6fb57ac21 = L.marker(
+                [34.1526, 77.5771],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_3c21df052de0841ffe09bb0c1083c99d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4b3765b39f8709e1e559f9350e0859db = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_4db8ef8a9f2735e93f1cbe5a697ce34b = $(`<div id="html_4db8ef8a9f2735e93f1cbe5a697ce34b" style="width: 100.0%; height: 100.0%;">     <b>Leh, Ladakh</b><br>     Country: India<br>     Overall Risk: 50.39 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 20.08<br>     Drought: 58.49<br>     Cyclone / Storm: 49.76<br>     Heatwave: 29.24<br>     Landslide: 54.13     </div>`)[0];
+                popup_4b3765b39f8709e1e559f9350e0859db.setContent(html_4db8ef8a9f2735e93f1cbe5a697ce34b);
+            
+        
+
+        marker_d1ef0fddb931eae67f1ed7f6fb57ac21.bindPopup(popup_4b3765b39f8709e1e559f9350e0859db)
+        ;
+
+        
+    
+    
+            marker_d1ef0fddb931eae67f1ed7f6fb57ac21.bindTooltip(
+                `<div>
+                     Leh: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d1ef0fddb931eae67f1ed7f6fb57ac21.setIcon(icon_3c21df052de0841ffe09bb0c1083c99d);
+            
+    
+            var marker_3f2607c74bdcfc8d69544c4b306809db = L.marker(
+                [10.5593, 72.6358],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_ef2b8afb7664f037a4b58c732c9840a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2606572050acce853364d5a2fb075313 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_cbdf90a265e2302b33d7bdb98f7b0f47 = $(`<div id="html_cbdf90a265e2302b33d7bdb98f7b0f47" style="width: 100.0%; height: 100.0%;">     <b>Kavaratti, Lakshadweep</b><br>     Country: India<br>     Overall Risk: 55.4 (High)<br>     Most Likely Disaster: Flood (78.82)<br><br>     Earthquake: 55.0<br>     Flood: 78.82<br>     Drought: 41.57<br>     Cyclone / Storm: 75.38<br>     Heatwave: 37.45<br>     Landslide: 34.83     </div>`)[0];
+                popup_2606572050acce853364d5a2fb075313.setContent(html_cbdf90a265e2302b33d7bdb98f7b0f47);
+            
+        
+
+        marker_3f2607c74bdcfc8d69544c4b306809db.bindPopup(popup_2606572050acce853364d5a2fb075313)
+        ;
+
+        
+    
+    
+            marker_3f2607c74bdcfc8d69544c4b306809db.bindTooltip(
+                `<div>
+                     Kavaratti: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3f2607c74bdcfc8d69544c4b306809db.setIcon(icon_ef2b8afb7664f037a4b58c732c9840a7);
+            
+    
+            var marker_365ae246da37649f4beba9245959c41f = L.marker(
+                [11.9416, 79.8083],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_6a031726c32ad75c1208eb4c9a375c5d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83c7e532277e7aef65412411b91327c5 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_c034f6097286e17b624058948d00a647 = $(`<div id="html_c034f6097286e17b624058948d00a647" style="width: 100.0%; height: 100.0%;">     <b>Puducherry, Puducherry</b><br>     Country: India<br>     Overall Risk: 59.42 (High)<br>     Most Likely Disaster: Flood (72.69)<br><br>     Earthquake: 55.0<br>     Flood: 72.69<br>     Drought: 57.14<br>     Cyclone / Storm: 72.36<br>     Heatwave: 57.14<br>     Landslide: 30.32     </div>`)[0];
+                popup_83c7e532277e7aef65412411b91327c5.setContent(html_c034f6097286e17b624058948d00a647);
+            
+        
+
+        marker_365ae246da37649f4beba9245959c41f.bindPopup(popup_83c7e532277e7aef65412411b91327c5)
+        ;
+
+        
+    
+    
+            marker_365ae246da37649f4beba9245959c41f.bindTooltip(
+                `<div>
+                     Puducherry: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_365ae246da37649f4beba9245959c41f.setIcon(icon_6a031726c32ad75c1208eb4c9a375c5d);
+            
+    
+            var marker_004a38e3d0b820f8fd60c2a026705eaa = L.marker(
+                [18.5204, 73.8567],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_cc16c9168fda9ce4ed1f9997ebe02e82 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3551bf55f3a11928f89f91950a2bef05 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_25ecb7d8bdb4eefbae7754f0dd806651 = $(`<div id="html_25ecb7d8bdb4eefbae7754f0dd806651" style="width: 100.0%; height: 100.0%;">     <b>Pune, Maharashtra</b><br>     Country: India<br>     Overall Risk: 59.95 (High)<br>     Most Likely Disaster: Drought (73.05)<br><br>     Earthquake: 55.0<br>     Flood: 56.47<br>     Drought: 73.05<br>     Cyclone / Storm: 66.31<br>     Heatwave: 69.86<br>     Landslide: 26.81     </div>`)[0];
+                popup_3551bf55f3a11928f89f91950a2bef05.setContent(html_25ecb7d8bdb4eefbae7754f0dd806651);
+            
+        
+
+        marker_004a38e3d0b820f8fd60c2a026705eaa.bindPopup(popup_3551bf55f3a11928f89f91950a2bef05)
+        ;
+
+        
+    
+    
+            marker_004a38e3d0b820f8fd60c2a026705eaa.bindTooltip(
+                `<div>
+                     Pune: Drought - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_004a38e3d0b820f8fd60c2a026705eaa.setIcon(icon_cc16c9168fda9ce4ed1f9997ebe02e82);
+            
+    
+            var marker_3a9a31c8a4bbfafb41513a6a0ab04545 = L.marker(
+                [21.1458, 79.0882],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_e425b859e9fd7c7f5ecc453602d29cb9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b244dffa9d2b715b9756cbe07ca75898 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_f64c6eb442c8625cdd67277c0eafe85f = $(`<div id="html_f64c6eb442c8625cdd67277c0eafe85f" style="width: 100.0%; height: 100.0%;">     <b>Nagpur, Maharashtra</b><br>     Country: India<br>     Overall Risk: 63.66 (High)<br>     Most Likely Disaster: Heatwave (79.16)<br><br>     Earthquake: 55.0<br>     Flood: 62.73<br>     Drought: 72.61<br>     Cyclone / Storm: 70.34<br>     Heatwave: 79.16<br>     Landslide: 30.36     </div>`)[0];
+                popup_b244dffa9d2b715b9756cbe07ca75898.setContent(html_f64c6eb442c8625cdd67277c0eafe85f);
+            
+        
+
+        marker_3a9a31c8a4bbfafb41513a6a0ab04545.bindPopup(popup_b244dffa9d2b715b9756cbe07ca75898)
+        ;
+
+        
+    
+    
+            marker_3a9a31c8a4bbfafb41513a6a0ab04545.bindTooltip(
+                `<div>
+                     Nagpur: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3a9a31c8a4bbfafb41513a6a0ab04545.setIcon(icon_e425b859e9fd7c7f5ecc453602d29cb9);
+            
+    
+            var marker_aad6d94699881d71dd0ce809e72350e6 = L.marker(
+                [23.0225, 72.5714],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_097182ef7834ecea2afd89db1e670a66 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fdbc3ab639ac31cc525166bc78c52792 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_4c07b1c85522da07957d1d25b2973641 = $(`<div id="html_4c07b1c85522da07957d1d25b2973641" style="width: 100.0%; height: 100.0%;">     <b>Ahmedabad, Gujarat</b><br>     Country: India<br>     Overall Risk: 66.32 (High)<br>     Most Likely Disaster: Heatwave (88.85)<br><br>     Earthquake: 55.0<br>     Flood: 64.77<br>     Drought: 82.46<br>     Cyclone / Storm: 67.32<br>     Heatwave: 88.85<br>     Landslide: 23.25     </div>`)[0];
+                popup_fdbc3ab639ac31cc525166bc78c52792.setContent(html_4c07b1c85522da07957d1d25b2973641);
+            
+        
+
+        marker_aad6d94699881d71dd0ce809e72350e6.bindPopup(popup_fdbc3ab639ac31cc525166bc78c52792)
+        ;
+
+        
+    
+    
+            marker_aad6d94699881d71dd0ce809e72350e6.bindTooltip(
+                `<div>
+                     Ahmedabad: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_aad6d94699881d71dd0ce809e72350e6.setIcon(icon_097182ef7834ecea2afd89db1e670a66);
+            
+    
+            var marker_75b8363e5f30588552d2cac18c0279b1 = L.marker(
+                [21.1702, 72.8311],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_bc0c09588e3456cfc32d900e99a3d2da = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ca3c93a46593e5fd23891350173e9e2e = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_a302976f7341b961f2d5fc094a267f21 = $(`<div id="html_a302976f7341b961f2d5fc094a267f21" style="width: 100.0%; height: 100.0%;">     <b>Surat, Gujarat</b><br>     Country: India<br>     Overall Risk: 63.3 (High)<br>     Most Likely Disaster: Flood (72.68)<br><br>     Earthquake: 55.0<br>     Flood: 72.68<br>     Drought: 66.78<br>     Cyclone / Storm: 71.35<br>     Heatwave: 71.48<br>     Landslide: 28.9     </div>`)[0];
+                popup_ca3c93a46593e5fd23891350173e9e2e.setContent(html_a302976f7341b961f2d5fc094a267f21);
+            
+        
+
+        marker_75b8363e5f30588552d2cac18c0279b1.bindPopup(popup_ca3c93a46593e5fd23891350173e9e2e)
+        ;
+
+        
+    
+    
+            marker_75b8363e5f30588552d2cac18c0279b1.bindTooltip(
+                `<div>
+                     Surat: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_75b8363e5f30588552d2cac18c0279b1.setIcon(icon_bc0c09588e3456cfc32d900e99a3d2da);
+            
+    
+            var marker_27be63e07b8414ce92dec7b10e74ffd9 = L.marker(
+                [24.5854, 73.7125],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_bc16f87b704f674724d4ca8340649df0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3520dbd9876b28f7bbb958eb9966bda = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_11e654a7b4322d7f750b47d21613f10c = $(`<div id="html_11e654a7b4322d7f750b47d21613f10c" style="width: 100.0%; height: 100.0%;">     <b>Udaipur, Rajasthan</b><br>     Country: India<br>     Overall Risk: 61.05 (High)<br>     Most Likely Disaster: Heatwave (80.36)<br><br>     Earthquake: 55.0<br>     Flood: 55.43<br>     Drought: 79.78<br>     Cyclone / Storm: 55.3<br>     Heatwave: 80.36<br>     Landslide: 26.45     </div>`)[0];
+                popup_b3520dbd9876b28f7bbb958eb9966bda.setContent(html_11e654a7b4322d7f750b47d21613f10c);
+            
+        
+
+        marker_27be63e07b8414ce92dec7b10e74ffd9.bindPopup(popup_b3520dbd9876b28f7bbb958eb9966bda)
+        ;
+
+        
+    
+    
+            marker_27be63e07b8414ce92dec7b10e74ffd9.bindTooltip(
+                `<div>
+                     Udaipur: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_27be63e07b8414ce92dec7b10e74ffd9.setIcon(icon_bc16f87b704f674724d4ca8340649df0);
+            
+    
+            var marker_cab8a93889567e57f6c8c4e16c341a6b = L.marker(
+                [26.4499, 80.3319],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_7cebd150564af1a2029d970bdf21875c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d313a1c7d7121e7c49a1e7eb1b84390 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_f5da3a4c4e1450ac667d4f2b587fa8ed = $(`<div id="html_f5da3a4c4e1450ac667d4f2b587fa8ed" style="width: 100.0%; height: 100.0%;">     <b>Kanpur, Uttar Pradesh</b><br>     Country: India<br>     Overall Risk: 64.68 (High)<br>     Most Likely Disaster: Heatwave (92.18)<br><br>     Earthquake: 55.0<br>     Flood: 59.51<br>     Drought: 84.37<br>     Cyclone / Storm: 56.82<br>     Heatwave: 92.18<br>     Landslide: 23.98     </div>`)[0];
+                popup_3d313a1c7d7121e7c49a1e7eb1b84390.setContent(html_f5da3a4c4e1450ac667d4f2b587fa8ed);
+            
+        
+
+        marker_cab8a93889567e57f6c8c4e16c341a6b.bindPopup(popup_3d313a1c7d7121e7c49a1e7eb1b84390)
+        ;
+
+        
+    
+    
+            marker_cab8a93889567e57f6c8c4e16c341a6b.bindTooltip(
+                `<div>
+                     Kanpur: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cab8a93889567e57f6c8c4e16c341a6b.setIcon(icon_7cebd150564af1a2029d970bdf21875c);
+            
+    
+            var marker_dd735c6318807831834949f012fd1dff = L.marker(
+                [25.3176, 82.9739],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_18c1608acdb30f3c3527a2948eaed605 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e180e258b4f2b58879b9ee9eee56a227 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_479b601a5fecc087e12689b57ba94df4 = $(`<div id="html_479b601a5fecc087e12689b57ba94df4" style="width: 100.0%; height: 100.0%;">     <b>Varanasi, Uttar Pradesh</b><br>     Country: India<br>     Overall Risk: 63.45 (High)<br>     Most Likely Disaster: Heatwave (79.16)<br><br>     Earthquake: 55.0<br>     Flood: 70.68<br>     Drought: 72.61<br>     Cyclone / Storm: 59.84<br>     Heatwave: 79.16<br>     Landslide: 28.07     </div>`)[0];
+                popup_e180e258b4f2b58879b9ee9eee56a227.setContent(html_479b601a5fecc087e12689b57ba94df4);
+            
+        
+
+        marker_dd735c6318807831834949f012fd1dff.bindPopup(popup_e180e258b4f2b58879b9ee9eee56a227)
+        ;
+
+        
+    
+    
+            marker_dd735c6318807831834949f012fd1dff.bindTooltip(
+                `<div>
+                     Varanasi: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dd735c6318807831834949f012fd1dff.setIcon(icon_18c1608acdb30f3c3527a2948eaed605);
+            
+    
+            var marker_655734e996796180397327ed3f6d9ff0 = L.marker(
+                [27.1767, 78.0081],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_2b1fd606dd7419e85f065296633fd52d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_939871b994bc31055df83c33239951f3 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_1160c3e9dcbc235556a0b1624c0b1b4f = $(`<div id="html_1160c3e9dcbc235556a0b1624c0b1b4f" style="width: 100.0%; height: 100.0%;">     <b>Agra, Uttar Pradesh</b><br>     Country: India<br>     Overall Risk: 64.63 (High)<br>     Most Likely Disaster: Heatwave (89.86)<br><br>     Earthquake: 55.0<br>     Flood: 62.41<br>     Drought: 84.48<br>     Cyclone / Storm: 55.81<br>     Heatwave: 89.86<br>     Landslide: 22.92     </div>`)[0];
+                popup_939871b994bc31055df83c33239951f3.setContent(html_1160c3e9dcbc235556a0b1624c0b1b4f);
+            
+        
+
+        marker_655734e996796180397327ed3f6d9ff0.bindPopup(popup_939871b994bc31055df83c33239951f3)
+        ;
+
+        
+    
+    
+            marker_655734e996796180397327ed3f6d9ff0.bindTooltip(
+                `<div>
+                     Agra: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_655734e996796180397327ed3f6d9ff0.setIcon(icon_2b1fd606dd7419e85f065296633fd52d);
+            
+    
+            var marker_3c2f429405bd5024150bf2513aa05110 = L.marker(
+                [11.0168, 76.9558],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_94e57b8f52d78f682e8bac373639be64 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e28ec5852cac02314a609e753790e59d = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_823dbbb9dab245db7145b6ae555af196 = $(`<div id="html_823dbbb9dab245db7145b6ae555af196" style="width: 100.0%; height: 100.0%;">     <b>Coimbatore, Tamil Nadu</b><br>     Country: India<br>     Overall Risk: 57.88 (High)<br>     Most Likely Disaster: Drought (69.24)<br><br>     Earthquake: 55.0<br>     Flood: 55.96<br>     Drought: 69.24<br>     Cyclone / Storm: 66.31<br>     Heatwave: 63.19<br>     Landslide: 25.32     </div>`)[0];
+                popup_e28ec5852cac02314a609e753790e59d.setContent(html_823dbbb9dab245db7145b6ae555af196);
+            
+        
+
+        marker_3c2f429405bd5024150bf2513aa05110.bindPopup(popup_e28ec5852cac02314a609e753790e59d)
+        ;
+
+        
+    
+    
+            marker_3c2f429405bd5024150bf2513aa05110.bindTooltip(
+                `<div>
+                     Coimbatore: Drought - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3c2f429405bd5024150bf2513aa05110.setIcon(icon_94e57b8f52d78f682e8bac373639be64);
+            
+    
+            var marker_c55b185686d46d02705ab11e876dccfd = L.marker(
+                [9.9312, 76.2673],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_7b166c2a3b5e533ceb20e1ffea87edf8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_695f87125cdadeb55326f094145110c2 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_2c820011eede462230381c774304699b = $(`<div id="html_2c820011eede462230381c774304699b" style="width: 100.0%; height: 100.0%;">     <b>Kochi, Kerala</b><br>     Country: India<br>     Overall Risk: 58.21 (High)<br>     Most Likely Disaster: Flood (100.0)<br><br>     Earthquake: 55.0<br>     Flood: 100.0<br>     Drought: 17.14<br>     Cyclone / Storm: 89.5<br>     Heatwave: 30.0<br>     Landslide: 56.0     </div>`)[0];
+                popup_695f87125cdadeb55326f094145110c2.setContent(html_2c820011eede462230381c774304699b);
+            
+        
+
+        marker_c55b185686d46d02705ab11e876dccfd.bindPopup(popup_695f87125cdadeb55326f094145110c2)
+        ;
+
+        
+    
+    
+            marker_c55b185686d46d02705ab11e876dccfd.bindTooltip(
+                `<div>
+                     Kochi: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c55b185686d46d02705ab11e876dccfd.setIcon(icon_7b166c2a3b5e533ceb20e1ffea87edf8);
+            
+    
+            var marker_42f78a128daacfe333ceac6573a8d412 = L.marker(
+                [12.2958, 76.6394],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_3de3717fdf3bdad2079c7a784e473176 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_415b9816894e9bdc8d946d529232aa6e = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_8bfa1f4aad2cfe2c8e5a73e561ff3ad8 = $(`<div id="html_8bfa1f4aad2cfe2c8e5a73e561ff3ad8" style="width: 100.0%; height: 100.0%;">     <b>Mysuru, Karnataka</b><br>     Country: India<br>     Overall Risk: 54.72 (High)<br>     Most Likely Disaster: Drought (63.42)<br><br>     Earthquake: 55.0<br>     Flood: 56.49<br>     Drought: 63.42<br>     Cyclone / Storm: 56.82<br>     Heatwave: 55.52<br>     Landslide: 30.42     </div>`)[0];
+                popup_415b9816894e9bdc8d946d529232aa6e.setContent(html_8bfa1f4aad2cfe2c8e5a73e561ff3ad8);
+            
+        
+
+        marker_42f78a128daacfe333ceac6573a8d412.bindPopup(popup_415b9816894e9bdc8d946d529232aa6e)
+        ;
+
+        
+    
+    
+            marker_42f78a128daacfe333ceac6573a8d412.bindTooltip(
+                `<div>
+                     Mysuru: Drought - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_42f78a128daacfe333ceac6573a8d412.setIcon(icon_3de3717fdf3bdad2079c7a784e473176);
+            
+    
+            var marker_0869e67d1e2acb2f2fccb1f0c0e50e39 = L.marker(
+                [17.6868, 83.2185],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_d783ed5106046a976254d1a01ec24a12 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1288db8a6248e7e0c28af12d15a2c59b = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_94f3c043cd2bbbc1e99b0b0897ccd8dc = $(`<div id="html_94f3c043cd2bbbc1e99b0b0897ccd8dc" style="width: 100.0%; height: 100.0%;">     <b>Visakhapatnam, Andhra Pradesh</b><br>     Country: India<br>     Overall Risk: 59.58 (High)<br>     Most Likely Disaster: Flood (70.94)<br><br>     Earthquake: 55.0<br>     Flood: 70.94<br>     Drought: 61.18<br>     Cyclone / Storm: 70.34<br>     Heatwave: 59.16<br>     Landslide: 27.71     </div>`)[0];
+                popup_1288db8a6248e7e0c28af12d15a2c59b.setContent(html_94f3c043cd2bbbc1e99b0b0897ccd8dc);
+            
+        
+
+        marker_0869e67d1e2acb2f2fccb1f0c0e50e39.bindPopup(popup_1288db8a6248e7e0c28af12d15a2c59b)
+        ;
+
+        
+    
+    
+            marker_0869e67d1e2acb2f2fccb1f0c0e50e39.bindTooltip(
+                `<div>
+                     Visakhapatnam: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0869e67d1e2acb2f2fccb1f0c0e50e39.setIcon(icon_d783ed5106046a976254d1a01ec24a12);
+            
+    
+            var marker_dc5e9b2c3c59a641bab043f171fb7dfa = L.marker(
+                [22.7196, 75.8577],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_a18bfdafd2767085303f9f0ad06eb5eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c12bb972940e023c8125bf9b9c1eba11 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_e56dee069fc795047f120c5e5698e415 = $(`<div id="html_e56dee069fc795047f120c5e5698e415" style="width: 100.0%; height: 100.0%;">     <b>Indore, Madhya Pradesh</b><br>     Country: India<br>     Overall Risk: 61.28 (High)<br>     Most Likely Disaster: Heatwave (77.34)<br><br>     Earthquake: 55.0<br>     Flood: 60.3<br>     Drought: 73.73<br>     Cyclone / Storm: 58.33<br>     Heatwave: 77.34<br>     Landslide: 30.52     </div>`)[0];
+                popup_c12bb972940e023c8125bf9b9c1eba11.setContent(html_e56dee069fc795047f120c5e5698e415);
+            
+        
+
+        marker_dc5e9b2c3c59a641bab043f171fb7dfa.bindPopup(popup_c12bb972940e023c8125bf9b9c1eba11)
+        ;
+
+        
+    
+    
+            marker_dc5e9b2c3c59a641bab043f171fb7dfa.bindTooltip(
+                `<div>
+                     Indore: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dc5e9b2c3c59a641bab043f171fb7dfa.setIcon(icon_a18bfdafd2767085303f9f0ad06eb5eb);
+            
+    
+            var marker_bd096fc611917f211803779bea20833c = L.marker(
+                [26.1445, 91.7362],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_f610499ca43ebf4b912b034395790104 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_596a7a0c42656b4cc6f9510d11ea6d5c = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_1ba7544d65e8ba2212d346c6cbc20af7 = $(`<div id="html_1ba7544d65e8ba2212d346c6cbc20af7" style="width: 100.0%; height: 100.0%;">     <b>Guwahati, Assam</b><br>     Country: India<br>     Overall Risk: 64.38 (High)<br>     Most Likely Disaster: Earthquake (90.0)<br><br>     Earthquake: 90.0<br>     Flood: 81.49<br>     Drought: 43.25<br>     Cyclone / Storm: 66.9<br>     Heatwave: 45.43<br>     Landslide: 45.35     </div>`)[0];
+                popup_596a7a0c42656b4cc6f9510d11ea6d5c.setContent(html_1ba7544d65e8ba2212d346c6cbc20af7);
+            
+        
+
+        marker_bd096fc611917f211803779bea20833c.bindPopup(popup_596a7a0c42656b4cc6f9510d11ea6d5c)
+        ;
+
+        
+    
+    
+            marker_bd096fc611917f211803779bea20833c.bindTooltip(
+                `<div>
+                     Guwahati: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bd096fc611917f211803779bea20833c.setIcon(icon_f610499ca43ebf4b912b034395790104);
+            
+    
+            var marker_6540a5e78740f0350cbb752d3fc373fd = L.marker(
+                [27.041, 88.2663],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_9f1625b68bc6af9345623a914ad58122 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_54db62eb31a66db160e3f3ebc5daf5a7 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_a596c5d31b689223f85f10aab3bb9990 = $(`<div id="html_a596c5d31b689223f85f10aab3bb9990" style="width: 100.0%; height: 100.0%;">     <b>Darjeeling, West Bengal</b><br>     Country: India<br>     Overall Risk: 48.2 (Medium)<br>     Most Likely Disaster: Cyclone / Storm (89.5)<br><br>     Earthquake: 55.0<br>     Flood: 80.68<br>     Drought: 0.0<br>     Cyclone / Storm: 89.5<br>     Heatwave: 0.0<br>     Landslide: 76.42     </div>`)[0];
+                popup_54db62eb31a66db160e3f3ebc5daf5a7.setContent(html_a596c5d31b689223f85f10aab3bb9990);
+            
+        
+
+        marker_6540a5e78740f0350cbb752d3fc373fd.bindPopup(popup_54db62eb31a66db160e3f3ebc5daf5a7)
+        ;
+
+        
+    
+    
+            marker_6540a5e78740f0350cbb752d3fc373fd.bindTooltip(
+                `<div>
+                     Darjeeling: Cyclone / Storm - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6540a5e78740f0350cbb752d3fc373fd.setIcon(icon_9f1625b68bc6af9345623a914ad58122);
+            
+    
+            var marker_23447d7ca104530af17834fa9c20e406 = L.marker(
+                [26.2389, 73.0243],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_8bdca99f7f989f8777865f68694b8bdd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ddf9642f25948b4141dbd22cb6fef39e = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_e2464fb5b68379a10ab6fa7223418e05 = $(`<div id="html_e2464fb5b68379a10ab6fa7223418e05" style="width: 100.0%; height: 100.0%;">     <b>Jodhpur, Rajasthan</b><br>     Country: India<br>     Overall Risk: 63.41 (High)<br>     Most Likely Disaster: Heatwave (96.22)<br><br>     Earthquake: 55.0<br>     Flood: 47.97<br>     Drought: 92.44<br>     Cyclone / Storm: 52.78<br>     Heatwave: 96.22<br>     Landslide: 18.98     </div>`)[0];
+                popup_ddf9642f25948b4141dbd22cb6fef39e.setContent(html_e2464fb5b68379a10ab6fa7223418e05);
+            
+        
+
+        marker_23447d7ca104530af17834fa9c20e406.bindPopup(popup_ddf9642f25948b4141dbd22cb6fef39e)
+        ;
+
+        
+    
+    
+            marker_23447d7ca104530af17834fa9c20e406.bindTooltip(
+                `<div>
+                     Jodhpur: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_23447d7ca104530af17834fa9c20e406.setIcon(icon_8bdca99f7f989f8777865f68694b8bdd);
+            
+    
+            var marker_c70644701fb203d9ca3f66e60a56936c = L.marker(
+                [26.2183, 78.1828],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_eb7c7cedfa42dffabc760aa29f13a452 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ab9f0a4c23d8c1619254f7ac6a49b991 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_921e04a5ce65eaaf6b0d780d8cc56b72 = $(`<div id="html_921e04a5ce65eaaf6b0d780d8cc56b72" style="width: 100.0%; height: 100.0%;">     <b>Gwalior, Madhya Pradesh</b><br>     Country: India<br>     Overall Risk: 64.05 (High)<br>     Most Likely Disaster: Heatwave (88.85)<br><br>     Earthquake: 55.0<br>     Flood: 60.48<br>     Drought: 82.46<br>     Cyclone / Storm: 56.82<br>     Heatwave: 88.85<br>     Landslide: 24.83     </div>`)[0];
+                popup_ab9f0a4c23d8c1619254f7ac6a49b991.setContent(html_921e04a5ce65eaaf6b0d780d8cc56b72);
+            
+        
+
+        marker_c70644701fb203d9ca3f66e60a56936c.bindPopup(popup_ab9f0a4c23d8c1619254f7ac6a49b991)
+        ;
+
+        
+    
+    
+            marker_c70644701fb203d9ca3f66e60a56936c.bindTooltip(
+                `<div>
+                     Gwalior: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c70644701fb203d9ca3f66e60a56936c.setIcon(icon_eb7c7cedfa42dffabc760aa29f13a452);
+            
+    
+            var marker_60ea78af67134e5422dd7559b95e9a77 = L.marker(
+                [20.4625, 85.883],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_40ac71fe5827a4e55d8a25985b241adf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e9bef357cf484fa5063ac13a809d0d24 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_31ea39d156d7d2d70773f4d3ac0dacec = $(`<div id="html_31ea39d156d7d2d70773f4d3ac0dacec" style="width: 100.0%; height: 100.0%;">     <b>Cuttack, Odisha</b><br>     Country: India<br>     Overall Risk: 61.68 (High)<br>     Most Likely Disaster: Flood (77.05)<br><br>     Earthquake: 55.0<br>     Flood: 77.05<br>     Drought: 56.92<br>     Cyclone / Storm: 74.37<br>     Heatwave: 61.79<br>     Landslide: 33.67     </div>`)[0];
+                popup_e9bef357cf484fa5063ac13a809d0d24.setContent(html_31ea39d156d7d2d70773f4d3ac0dacec);
+            
+        
+
+        marker_60ea78af67134e5422dd7559b95e9a77.bindPopup(popup_e9bef357cf484fa5063ac13a809d0d24)
+        ;
+
+        
+    
+    
+            marker_60ea78af67134e5422dd7559b95e9a77.bindTooltip(
+                `<div>
+                     Cuttack: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_60ea78af67134e5422dd7559b95e9a77.setIcon(icon_40ac71fe5827a4e55d8a25985b241adf);
+            
+    
+            var marker_0f3025e5a7a6aaf18ac6af6f9a806e2d = L.marker(
+                [24.7914, 85.0002],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_13392b40c45fee713b6f16ed15649ce4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b6a9bbaba8b3f829b9597d87cc22fab1 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_0d5fcd26391667912c3f6747032a35a8 = $(`<div id="html_0d5fcd26391667912c3f6747032a35a8" style="width: 100.0%; height: 100.0%;">     <b>Gaya, Bihar</b><br>     Country: India<br>     Overall Risk: 62.73 (High)<br>     Most Likely Disaster: Heatwave (80.17)<br><br>     Earthquake: 55.0<br>     Flood: 65.8<br>     Drought: 74.62<br>     Cyclone / Storm: 58.83<br>     Heatwave: 80.17<br>     Landslide: 26.86     </div>`)[0];
+                popup_b6a9bbaba8b3f829b9597d87cc22fab1.setContent(html_0d5fcd26391667912c3f6747032a35a8);
+            
+        
+
+        marker_0f3025e5a7a6aaf18ac6af6f9a806e2d.bindPopup(popup_b6a9bbaba8b3f829b9597d87cc22fab1)
+        ;
+
+        
+    
+    
+            marker_0f3025e5a7a6aaf18ac6af6f9a806e2d.bindTooltip(
+                `<div>
+                     Gaya: Heatwave - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0f3025e5a7a6aaf18ac6af6f9a806e2d.setIcon(icon_13392b40c45fee713b6f16ed15649ce4);
+            
+    
+            var marker_7954bd11e98546789a87046b03a2f34d = L.marker(
+                [15.2832, 73.9862],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_dc8fea90a9029c4806b3f8a5111a384f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4fc65147b8865b687f03889387131d36 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_9fb4cb4e2c5e8f1af9e2e79e9686b7c6 = $(`<div id="html_9fb4cb4e2c5e8f1af9e2e79e9686b7c6" style="width: 100.0%; height: 100.0%;">     <b>Margao, Goa</b><br>     Country: India<br>     Overall Risk: 58.9 (High)<br>     Most Likely Disaster: Flood (95.39)<br><br>     Earthquake: 55.0<br>     Flood: 95.39<br>     Drought: 25.1<br>     Cyclone / Storm: 86.47<br>     Heatwave: 36.36<br>     Landslide: 51.56     </div>`)[0];
+                popup_4fc65147b8865b687f03889387131d36.setContent(html_9fb4cb4e2c5e8f1af9e2e79e9686b7c6);
+            
+        
+
+        marker_7954bd11e98546789a87046b03a2f34d.bindPopup(popup_4fc65147b8865b687f03889387131d36)
+        ;
+
+        
+    
+    
+            marker_7954bd11e98546789a87046b03a2f34d.bindTooltip(
+                `<div>
+                     Margao: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7954bd11e98546789a87046b03a2f34d.setIcon(icon_dc8fea90a9029c4806b3f8a5111a384f);
+            
+    
+            var marker_efef3ae9866ffa29de75e7a3761d72d7 = L.marker(
+                [34.0522, -118.2437],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_85d1924c653e936af4b1ba86cee9a802 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b6a723c5c0d4ede64b37923ab87617fb = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_7fc7ce4d47e302d73c30dc77cfbc0011 = $(`<div id="html_7fc7ce4d47e302d73c30dc77cfbc0011" style="width: 100.0%; height: 100.0%;">     <b>Los Angeles, California</b><br>     Country: United States<br>     Overall Risk: 50.57 (High)<br>     Most Likely Disaster: Drought (73.79)<br><br>     Earthquake: 55.0<br>     Flood: 29.86<br>     Drought: 73.79<br>     Cyclone / Storm: 52.58<br>     Heatwave: 63.09<br>     Landslide: 17.08     </div>`)[0];
+                popup_b6a723c5c0d4ede64b37923ab87617fb.setContent(html_7fc7ce4d47e302d73c30dc77cfbc0011);
+            
+        
+
+        marker_efef3ae9866ffa29de75e7a3761d72d7.bindPopup(popup_b6a723c5c0d4ede64b37923ab87617fb)
+        ;
+
+        
+    
+    
+            marker_efef3ae9866ffa29de75e7a3761d72d7.bindTooltip(
+                `<div>
+                     Los Angeles: Drought - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_efef3ae9866ffa29de75e7a3761d72d7.setIcon(icon_85d1924c653e936af4b1ba86cee9a802);
+            
+    
+            var marker_fb8ef6d762d1145afce8d4127159d1c3 = L.marker(
+                [40.7128, -74.006],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_3e48209435d6cece0c26e65832e12957 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4cda29b8ede57bf6a9696e39f43fe5a6 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_c4264c97511ffd31133ba05adade148b = $(`<div id="html_c4264c97511ffd31133ba05adade148b" style="width: 100.0%; height: 100.0%;">     <b>New York City, New York</b><br>     Country: United States<br>     Overall Risk: 56.27 (High)<br>     Most Likely Disaster: Flood (72.7)<br><br>     Earthquake: 55.0<br>     Flood: 72.7<br>     Drought: 55.35<br>     Cyclone / Storm: 60.85<br>     Heatwave: 51.48<br>     Landslide: 28.87     </div>`)[0];
+                popup_4cda29b8ede57bf6a9696e39f43fe5a6.setContent(html_c4264c97511ffd31133ba05adade148b);
+            
+        
+
+        marker_fb8ef6d762d1145afce8d4127159d1c3.bindPopup(popup_4cda29b8ede57bf6a9696e39f43fe5a6)
+        ;
+
+        
+    
+    
+            marker_fb8ef6d762d1145afce8d4127159d1c3.bindTooltip(
+                `<div>
+                     New York City: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fb8ef6d762d1145afce8d4127159d1c3.setIcon(icon_3e48209435d6cece0c26e65832e12957);
+            
+    
+            var marker_a7555e3120123c22f8cca4102cb8ad37 = L.marker(
+                [41.8781, -87.6298],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_5bc53620b3a56220dc70b41d87476b29 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_15e18029fdc15d3cd533b904625f212e = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_35ef2fb14fd8865c7eda675812bab5d2 = $(`<div id="html_35ef2fb14fd8865c7eda675812bab5d2" style="width: 100.0%; height: 100.0%;">     <b>Chicago, Illinois</b><br>     Country: United States<br>     Overall Risk: 55.15 (High)<br>     Most Likely Disaster: Flood (68.46)<br><br>     Earthquake: 55.0<br>     Flood: 68.46<br>     Drought: 57.48<br>     Cyclone / Storm: 58.83<br>     Heatwave: 50.17<br>     Landslide: 27.56     </div>`)[0];
+                popup_15e18029fdc15d3cd533b904625f212e.setContent(html_35ef2fb14fd8865c7eda675812bab5d2);
+            
+        
+
+        marker_a7555e3120123c22f8cca4102cb8ad37.bindPopup(popup_15e18029fdc15d3cd533b904625f212e)
+        ;
+
+        
+    
+    
+            marker_a7555e3120123c22f8cca4102cb8ad37.bindTooltip(
+                `<div>
+                     Chicago: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a7555e3120123c22f8cca4102cb8ad37.setIcon(icon_5bc53620b3a56220dc70b41d87476b29);
+            
+    
+            var marker_28d5064c9a6a3f582a176b94005e3e7f = L.marker(
+                [25.7617, -80.1918],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_7d699c0c88a5c91ed4e918bbb8525d90 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ad77c77ee90093ec3ba7d3254711511 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_a0e1359e198124c44f8a298a57129b17 = $(`<div id="html_a0e1359e198124c44f8a298a57129b17" style="width: 100.0%; height: 100.0%;">     <b>Miami, Florida</b><br>     Country: United States<br>     Overall Risk: 56.24 (High)<br>     Most Likely Disaster: Flood (77.23)<br><br>     Earthquake: 55.0<br>     Flood: 77.23<br>     Drought: 47.28<br>     Cyclone / Storm: 64.88<br>     Heatwave: 47.45<br>     Landslide: 34.84     </div>`)[0];
+                popup_9ad77c77ee90093ec3ba7d3254711511.setContent(html_a0e1359e198124c44f8a298a57129b17);
+            
+        
+
+        marker_28d5064c9a6a3f582a176b94005e3e7f.bindPopup(popup_9ad77c77ee90093ec3ba7d3254711511)
+        ;
+
+        
+    
+    
+            marker_28d5064c9a6a3f582a176b94005e3e7f.bindTooltip(
+                `<div>
+                     Miami: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_28d5064c9a6a3f582a176b94005e3e7f.setIcon(icon_7d699c0c88a5c91ed4e918bbb8525d90);
+            
+    
+            var marker_3765bde1dde0790f53cc119add44ae4b = L.marker(
+                [36.1699, -115.1398],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_13d27d2dcabc2d420c4f1fdce9683dc6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_de25c07f3d7b163eec1739b697cf432d = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_bd1ec38f279d567d3d2f68a33215e9bf = $(`<div id="html_bd1ec38f279d567d3d2f68a33215e9bf" style="width: 100.0%; height: 100.0%;">     <b>Las Vegas, Nevada</b><br>     Country: United States<br>     Overall Risk: 59.96 (High)<br>     Most Likely Disaster: Drought (94.48)<br><br>     Earthquake: 55.0<br>     Flood: 34.56<br>     Drought: 94.48<br>     Cyclone / Storm: 49.86<br>     Heatwave: 92.48<br>     Landslide: 18.39     </div>`)[0];
+                popup_de25c07f3d7b163eec1739b697cf432d.setContent(html_bd1ec38f279d567d3d2f68a33215e9bf);
+            
+        
+
+        marker_3765bde1dde0790f53cc119add44ae4b.bindPopup(popup_de25c07f3d7b163eec1739b697cf432d)
+        ;
+
+        
+    
+    
+            marker_3765bde1dde0790f53cc119add44ae4b.bindTooltip(
+                `<div>
+                     Las Vegas: Drought - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3765bde1dde0790f53cc119add44ae4b.setIcon(icon_13d27d2dcabc2d420c4f1fdce9683dc6);
+            
+    
+            var marker_9577f132862a9a471a3dec38f4a8df9b = L.marker(
+                [47.6062, -122.3321],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_7243e94f48a87fced14ab1898ce3f36c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb9f37abb4511b9b375fa5cb014f7171 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_2956615c17c792daad5cde73063e7fb0 = $(`<div id="html_2956615c17c792daad5cde73063e7fb0" style="width: 100.0%; height: 100.0%;">     <b>Seattle, Washington</b><br>     Country: United States<br>     Overall Risk: 52.12 (High)<br>     Most Likely Disaster: Flood (67.04)<br><br>     Earthquake: 55.0<br>     Flood: 67.04<br>     Drought: 52.77<br>     Cyclone / Storm: 58.33<br>     Heatwave: 40.67<br>     Landslide: 25.51     </div>`)[0];
+                popup_eb9f37abb4511b9b375fa5cb014f7171.setContent(html_2956615c17c792daad5cde73063e7fb0);
+            
+        
+
+        marker_9577f132862a9a471a3dec38f4a8df9b.bindPopup(popup_eb9f37abb4511b9b375fa5cb014f7171)
+        ;
+
+        
+    
+    
+            marker_9577f132862a9a471a3dec38f4a8df9b.bindTooltip(
+                `<div>
+                     Seattle: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9577f132862a9a471a3dec38f4a8df9b.setIcon(icon_7243e94f48a87fced14ab1898ce3f36c);
+            
+    
+            var marker_e4e005e9d457435b31a13d60b56115a9 = L.marker(
+                [43.6532, -79.3832],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_2f7cf170b4cc37b0954ab85a5f072818 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f33e2c11a91b515985dbea1800f8b948 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_4f2167e00f7f9536166ff7a356a651b2 = $(`<div id="html_4f2167e00f7f9536166ff7a356a651b2" style="width: 100.0%; height: 100.0%;">     <b>Toronto, Ontario</b><br>     Country: Canada<br>     Overall Risk: 40.49 (Medium)<br>     Most Likely Disaster: Flood (66.63)<br><br>     Earthquake: 25.0<br>     Flood: 66.63<br>     Drought: 55.19<br>     Cyclone / Storm: 22.12<br>     Heatwave: 41.88<br>     Landslide: 17.94     </div>`)[0];
+                popup_f33e2c11a91b515985dbea1800f8b948.setContent(html_4f2167e00f7f9536166ff7a356a651b2);
+            
+        
+
+        marker_e4e005e9d457435b31a13d60b56115a9.bindPopup(popup_f33e2c11a91b515985dbea1800f8b948)
+        ;
+
+        
+    
+    
+            marker_e4e005e9d457435b31a13d60b56115a9.bindTooltip(
+                `<div>
+                     Toronto: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e4e005e9d457435b31a13d60b56115a9.setIcon(icon_2f7cf170b4cc37b0954ab85a5f072818);
+            
+    
+            var marker_3c8bcdb6c3ee8d5701aecb9213f97ba9 = L.marker(
+                [49.2827, -123.1207],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_84be8ff60cdd169347c055820745b4a0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_26aad5aa82ef399550afe39fbd2420b3 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_bddcc0896ec087a7b6bd473e6d99801c = $(`<div id="html_bddcc0896ec087a7b6bd473e6d99801c" style="width: 100.0%; height: 100.0%;">     <b>Vancouver, British Columbia</b><br>     Country: Canada<br>     Overall Risk: 38.97 (Medium)<br>     Most Likely Disaster: Flood (72.76)<br><br>     Earthquake: 25.0<br>     Flood: 72.76<br>     Drought: 43.92<br>     Cyclone / Storm: 25.85<br>     Heatwave: 31.48<br>     Landslide: 22.79     </div>`)[0];
+                popup_26aad5aa82ef399550afe39fbd2420b3.setContent(html_bddcc0896ec087a7b6bd473e6d99801c);
+            
+        
+
+        marker_3c8bcdb6c3ee8d5701aecb9213f97ba9.bindPopup(popup_26aad5aa82ef399550afe39fbd2420b3)
+        ;
+
+        
+    
+    
+            marker_3c8bcdb6c3ee8d5701aecb9213f97ba9.bindTooltip(
+                `<div>
+                     Vancouver: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3c8bcdb6c3ee8d5701aecb9213f97ba9.setIcon(icon_84be8ff60cdd169347c055820745b4a0);
+            
+    
+            var marker_47263b274d7dd373780df23ae9c39a61 = L.marker(
+                [51.5074, -0.1278],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_b9963b0ea6b4212a7d7780ca284c64f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_419b48c6acd9aae148b14b3ed3c3c56d = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_0da9ee2faa7f59e63f519fedc7775dde = $(`<div id="html_0da9ee2faa7f59e63f519fedc7775dde" style="width: 100.0%; height: 100.0%;">     <b>London, England</b><br>     Country: United Kingdom<br>     Overall Risk: 40.37 (Medium)<br>     Most Likely Disaster: Flood (63.92)<br><br>     Earthquake: 25.0<br>     Flood: 63.92<br>     Drought: 59.43<br>     Cyclone / Storm: 20.0<br>     Heatwave: 44.0<br>     Landslide: 14.11     </div>`)[0];
+                popup_419b48c6acd9aae148b14b3ed3c3c56d.setContent(html_0da9ee2faa7f59e63f519fedc7775dde);
+            
+        
+
+        marker_47263b274d7dd373780df23ae9c39a61.bindPopup(popup_419b48c6acd9aae148b14b3ed3c3c56d)
+        ;
+
+        
+    
+    
+            marker_47263b274d7dd373780df23ae9c39a61.bindTooltip(
+                `<div>
+                     London: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47263b274d7dd373780df23ae9c39a61.setIcon(icon_b9963b0ea6b4212a7d7780ca284c64f3);
+            
+    
+            var marker_043aa1a5c4b908fd60eee790ac95ac06 = L.marker(
+                [48.8566, 2.3522],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_459519112225e00a2092a26309d06dff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_31ca9d4acc7278541e61ad052c33ccb5 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_2850208c8f448cf5f50376bafe1aa77b = $(`<div id="html_2850208c8f448cf5f50376bafe1aa77b" style="width: 100.0%; height: 100.0%;">     <b>Paris, Ile-de-France</b><br>     Country: France<br>     Overall Risk: 41.29 (Medium)<br>     Most Likely Disaster: Flood (64.2)<br><br>     Earthquake: 25.0<br>     Flood: 64.2<br>     Drought: 60.73<br>     Cyclone / Storm: 20.3<br>     Heatwave: 47.03<br>     Landslide: 14.8     </div>`)[0];
+                popup_31ca9d4acc7278541e61ad052c33ccb5.setContent(html_2850208c8f448cf5f50376bafe1aa77b);
+            
+        
+
+        marker_043aa1a5c4b908fd60eee790ac95ac06.bindPopup(popup_31ca9d4acc7278541e61ad052c33ccb5)
+        ;
+
+        
+    
+    
+            marker_043aa1a5c4b908fd60eee790ac95ac06.bindTooltip(
+                `<div>
+                     Paris: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_043aa1a5c4b908fd60eee790ac95ac06.setIcon(icon_459519112225e00a2092a26309d06dff);
+            
+    
+            var marker_200ff3e6f71ca4a092327ca2ec7bf12e = L.marker(
+                [52.52, 13.405],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_0424749e13faa24ee7fdf8610e1639d6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8f3175aaf8edc2029d747a9fceffb81 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_57779373a06819abab4edcce486c3112 = $(`<div id="html_57779373a06819abab4edcce486c3112" style="width: 100.0%; height: 100.0%;">     <b>Berlin, Berlin</b><br>     Country: Germany<br>     Overall Risk: 40.01 (Medium)<br>     Most Likely Disaster: Flood (61.42)<br><br>     Earthquake: 25.0<br>     Flood: 61.42<br>     Drought: 60.44<br>     Cyclone / Storm: 19.5<br>     Heatwave: 44.5<br>     Landslide: 13.58     </div>`)[0];
+                popup_f8f3175aaf8edc2029d747a9fceffb81.setContent(html_57779373a06819abab4edcce486c3112);
+            
+        
+
+        marker_200ff3e6f71ca4a092327ca2ec7bf12e.bindPopup(popup_f8f3175aaf8edc2029d747a9fceffb81)
+        ;
+
+        
+    
+    
+            marker_200ff3e6f71ca4a092327ca2ec7bf12e.bindTooltip(
+                `<div>
+                     Berlin: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_200ff3e6f71ca4a092327ca2ec7bf12e.setIcon(icon_0424749e13faa24ee7fdf8610e1639d6);
+            
+    
+            var marker_c7aa4c5a8e2962cd82a2b6a343599898 = L.marker(
+                [41.3874, 2.1686],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_2847307896dc9fb40bc506fc67890313 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d3410759744e8e93e5b5d9f20f426163 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_327d337596ec168acdc19091182339fb = $(`<div id="html_327d337596ec168acdc19091182339fb" style="width: 100.0%; height: 100.0%;">     <b>Barcelona, Catalonia</b><br>     Country: Spain<br>     Overall Risk: 42.2 (Medium)<br>     Most Likely Disaster: Flood (64.22)<br><br>     Earthquake: 25.0<br>     Flood: 64.22<br>     Drought: 62.83<br>     Cyclone / Storm: 20.2<br>     Heatwave: 50.46<br>     Landslide: 14.42     </div>`)[0];
+                popup_d3410759744e8e93e5b5d9f20f426163.setContent(html_327d337596ec168acdc19091182339fb);
+            
+        
+
+        marker_c7aa4c5a8e2962cd82a2b6a343599898.bindPopup(popup_d3410759744e8e93e5b5d9f20f426163)
+        ;
+
+        
+    
+    
+            marker_c7aa4c5a8e2962cd82a2b6a343599898.bindTooltip(
+                `<div>
+                     Barcelona: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c7aa4c5a8e2962cd82a2b6a343599898.setIcon(icon_2847307896dc9fb40bc506fc67890313);
+            
+    
+            var marker_108e9f7d04f82c6be61c088ca19cf16a = L.marker(
+                [41.9028, 12.4964],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_1c6512126ea405c586302bc5fcff7cca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_caeb1983d33ee55fdb609dc1456a650b = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_dadfd3da79223b87fcbed7d76fc3259c = $(`<div id="html_dadfd3da79223b87fcbed7d76fc3259c" style="width: 100.0%; height: 100.0%;">     <b>Rome, Lazio</b><br>     Country: Italy<br>     Overall Risk: 56.11 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 64.99<br>     Drought: 61.51<br>     Cyclone / Storm: 21.82<br>     Heatwave: 52.18<br>     Landslide: 28.93     </div>`)[0];
+                popup_caeb1983d33ee55fdb609dc1456a650b.setContent(html_dadfd3da79223b87fcbed7d76fc3259c);
+            
+        
+
+        marker_108e9f7d04f82c6be61c088ca19cf16a.bindPopup(popup_caeb1983d33ee55fdb609dc1456a650b)
+        ;
+
+        
+    
+    
+            marker_108e9f7d04f82c6be61c088ca19cf16a.bindTooltip(
+                `<div>
+                     Rome: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_108e9f7d04f82c6be61c088ca19cf16a.setIcon(icon_1c6512126ea405c586302bc5fcff7cca);
+            
+    
+            var marker_805f0f9baee6c3e015dcdbbd4f1f4909 = L.marker(
+                [25.2048, 55.2708],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_5e94881626454d404123ecc653a89f82 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_73f9c5d09e9709e1de1739e635eb5775 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_9ded7b13dcc5cc9ff0a9d067ef254d71 = $(`<div id="html_9ded7b13dcc5cc9ff0a9d067ef254d71" style="width: 100.0%; height: 100.0%;">     <b>Dubai, Dubai</b><br>     Country: United Arab Emirates<br>     Overall Risk: 50.28 (High)<br>     Most Likely Disaster: Drought (92.77)<br><br>     Earthquake: 25.0<br>     Flood: 52.86<br>     Drought: 92.77<br>     Cyclone / Storm: 14.76<br>     Heatwave: 89.24<br>     Landslide: 6.29     </div>`)[0];
+                popup_73f9c5d09e9709e1de1739e635eb5775.setContent(html_9ded7b13dcc5cc9ff0a9d067ef254d71);
+            
+        
+
+        marker_805f0f9baee6c3e015dcdbbd4f1f4909.bindPopup(popup_73f9c5d09e9709e1de1739e635eb5775)
+        ;
+
+        
+    
+    
+            marker_805f0f9baee6c3e015dcdbbd4f1f4909.bindTooltip(
+                `<div>
+                     Dubai: Drought - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_805f0f9baee6c3e015dcdbbd4f1f4909.setIcon(icon_5e94881626454d404123ecc653a89f82);
+            
+    
+            var marker_69c6fc44d0114b5c5b33dcae4c842b4e = L.marker(
+                [24.4539, 54.3773],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_14fe873f9252d89222c7b9666037043b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc767cfb3cf6b469c976dc62777c4f1e = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_be2026cb7935f2b2bd03a63dbd011ee0 = $(`<div id="html_be2026cb7935f2b2bd03a63dbd011ee0" style="width: 100.0%; height: 100.0%;">     <b>Abu Dhabi, Abu Dhabi</b><br>     Country: United Arab Emirates<br>     Overall Risk: 49.95 (Medium)<br>     Most Likely Disaster: Drought (93.18)<br><br>     Earthquake: 25.0<br>     Flood: 50.9<br>     Drought: 93.18<br>     Cyclone / Storm: 14.55<br>     Heatwave: 89.45<br>     Landslide: 6.1     </div>`)[0];
+                popup_dc767cfb3cf6b469c976dc62777c4f1e.setContent(html_be2026cb7935f2b2bd03a63dbd011ee0);
+            
+        
+
+        marker_69c6fc44d0114b5c5b33dcae4c842b4e.bindPopup(popup_dc767cfb3cf6b469c976dc62777c4f1e)
+        ;
+
+        
+    
+    
+            marker_69c6fc44d0114b5c5b33dcae4c842b4e.bindTooltip(
+                `<div>
+                     Abu Dhabi: Drought - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_69c6fc44d0114b5c5b33dcae4c842b4e.setIcon(icon_14fe873f9252d89222c7b9666037043b);
+            
+    
+            var marker_d5d2f8ad05101ad0c9202789312365dc = L.marker(
+                [1.3521, 103.8198],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_fe36486dfbacc9d9cb223867f69ca4c3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d06829afc212db93c98963dec0325914 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_917d0a8f0d8463a8ccf582560cd0ce81 = $(`<div id="html_917d0a8f0d8463a8ccf582560cd0ce81" style="width: 100.0%; height: 100.0%;">     <b>Singapore, Central Region</b><br>     Country: Singapore<br>     Overall Risk: 43.45 (Medium)<br>     Most Likely Disaster: Flood (90.82)<br><br>     Earthquake: 25.0<br>     Flood: 90.82<br>     Drought: 27.34<br>     Cyclone / Storm: 37.95<br>     Heatwave: 32.72<br>     Landslide: 41.07     </div>`)[0];
+                popup_d06829afc212db93c98963dec0325914.setContent(html_917d0a8f0d8463a8ccf582560cd0ce81);
+            
+        
+
+        marker_d5d2f8ad05101ad0c9202789312365dc.bindPopup(popup_d06829afc212db93c98963dec0325914)
+        ;
+
+        
+    
+    
+            marker_d5d2f8ad05101ad0c9202789312365dc.bindTooltip(
+                `<div>
+                     Singapore: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d5d2f8ad05101ad0c9202789312365dc.setIcon(icon_fe36486dfbacc9d9cb223867f69ca4c3);
+            
+    
+            var marker_d4387164317ef61ea017e39bfbd73e78 = L.marker(
+                [35.6762, 139.6503],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_64b18e3775b625dc1ad3d9ee4c937a87 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_422755ae40be542fe4a6ff22d080c0e7 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_69dddacd10eb6f6151eafd969d14b8de = $(`<div id="html_69dddacd10eb6f6151eafd969d14b8de" style="width: 100.0%; height: 100.0%;">     <b>Tokyo, Tokyo</b><br>     Country: Japan<br>     Overall Risk: 63.98 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 77.03<br>     Drought: 51.2<br>     Cyclone / Storm: 63.87<br>     Heatwave: 51.79<br>     Landslide: 39.71     </div>`)[0];
+                popup_422755ae40be542fe4a6ff22d080c0e7.setContent(html_69dddacd10eb6f6151eafd969d14b8de);
+            
+        
+
+        marker_d4387164317ef61ea017e39bfbd73e78.bindPopup(popup_422755ae40be542fe4a6ff22d080c0e7)
+        ;
+
+        
+    
+    
+            marker_d4387164317ef61ea017e39bfbd73e78.bindTooltip(
+                `<div>
+                     Tokyo: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d4387164317ef61ea017e39bfbd73e78.setIcon(icon_64b18e3775b625dc1ad3d9ee4c937a87);
+            
+    
+            var marker_4a2aa599511d51f6c890fbdf280730f3 = L.marker(
+                [34.6937, 135.5023],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_bb99cc59f30eb74f1ec9c42356a50dc9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7cfba164ee9504c9d5d2da966038dfed = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_76a5e7c3136d216db61781dbccdca9aa = $(`<div id="html_76a5e7c3136d216db61781dbccdca9aa" style="width: 100.0%; height: 100.0%;">     <b>Osaka, Osaka</b><br>     Country: Japan<br>     Overall Risk: 62.94 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 74.25<br>     Drought: 53.33<br>     Cyclone / Storm: 61.86<br>     Heatwave: 50.48<br>     Landslide: 36.34     </div>`)[0];
+                popup_7cfba164ee9504c9d5d2da966038dfed.setContent(html_76a5e7c3136d216db61781dbccdca9aa);
+            
+        
+
+        marker_4a2aa599511d51f6c890fbdf280730f3.bindPopup(popup_7cfba164ee9504c9d5d2da966038dfed)
+        ;
+
+        
+    
+    
+            marker_4a2aa599511d51f6c890fbdf280730f3.bindTooltip(
+                `<div>
+                     Osaka: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4a2aa599511d51f6c890fbdf280730f3.setIcon(icon_bb99cc59f30eb74f1ec9c42356a50dc9);
+            
+    
+            var marker_b522599f4439ee863b0fc5050bc653db = L.marker(
+                [37.5665, 126.978],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_3ccb687e9eb9020e23c36ff7ce40fb89 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f61580ea1f286df2298f01731f79e058 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_185037ac41e5af0de6c88bc4d3976b55 = $(`<div id="html_185037ac41e5af0de6c88bc4d3976b55" style="width: 100.0%; height: 100.0%;">     <b>Seoul, Seoul</b><br>     Country: South Korea<br>     Overall Risk: 44.55 (Medium)<br>     Most Likely Disaster: Flood (75.53)<br><br>     Earthquake: 25.0<br>     Flood: 75.53<br>     Drought: 51.32<br>     Cyclone / Storm: 27.87<br>     Heatwave: 49.47<br>     Landslide: 26.18     </div>`)[0];
+                popup_f61580ea1f286df2298f01731f79e058.setContent(html_185037ac41e5af0de6c88bc4d3976b55);
+            
+        
+
+        marker_b522599f4439ee863b0fc5050bc653db.bindPopup(popup_f61580ea1f286df2298f01731f79e058)
+        ;
+
+        
+    
+    
+            marker_b522599f4439ee863b0fc5050bc653db.bindTooltip(
+                `<div>
+                     Seoul: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b522599f4439ee863b0fc5050bc653db.setIcon(icon_3ccb687e9eb9020e23c36ff7ce40fb89);
+            
+    
+            var marker_0ce4970c5d48d850e5743f1edc96a42e = L.marker(
+                [39.9042, 116.4074],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_5ce6ec2d1738f1a456515220d7982eb5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_092240739c65ec80fef240ca5285f0d0 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_9971ca48f9ac79b0c5dd6a2209a9782c = $(`<div id="html_9971ca48f9ac79b0c5dd6a2209a9782c" style="width: 100.0%; height: 100.0%;">     <b>Beijing, Beijing</b><br>     Country: China<br>     Overall Risk: 63.62 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 60.23<br>     Drought: 71.26<br>     Cyclone / Storm: 54.8<br>     Heatwave: 64.2<br>     Landslide: 26.14     </div>`)[0];
+                popup_092240739c65ec80fef240ca5285f0d0.setContent(html_9971ca48f9ac79b0c5dd6a2209a9782c);
+            
+        
+
+        marker_0ce4970c5d48d850e5743f1edc96a42e.bindPopup(popup_092240739c65ec80fef240ca5285f0d0)
+        ;
+
+        
+    
+    
+            marker_0ce4970c5d48d850e5743f1edc96a42e.bindTooltip(
+                `<div>
+                     Beijing: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0ce4970c5d48d850e5743f1edc96a42e.setIcon(icon_5ce6ec2d1738f1a456515220d7982eb5);
+            
+    
+            var marker_5285857f8e7aa1c2102eafe89467dc80 = L.marker(
+                [31.2304, 121.4737],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_f39e82fef1cbc00a16a7d8bc31946a05 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d26079ef6a3e5159ffda982e15e1977f = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_16cb7b5c7fbd9ae03b729c037ea72033 = $(`<div id="html_16cb7b5c7fbd9ae03b729c037ea72033" style="width: 100.0%; height: 100.0%;">     <b>Shanghai, Shanghai</b><br>     Country: China<br>     Overall Risk: 63.78 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 72.74<br>     Drought: 57.25<br>     Cyclone / Storm: 60.85<br>     Heatwave: 54.82<br>     Landslide: 34.81     </div>`)[0];
+                popup_d26079ef6a3e5159ffda982e15e1977f.setContent(html_16cb7b5c7fbd9ae03b729c037ea72033);
+            
+        
+
+        marker_5285857f8e7aa1c2102eafe89467dc80.bindPopup(popup_d26079ef6a3e5159ffda982e15e1977f)
+        ;
+
+        
+    
+    
+            marker_5285857f8e7aa1c2102eafe89467dc80.bindTooltip(
+                `<div>
+                     Shanghai: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5285857f8e7aa1c2102eafe89467dc80.setIcon(icon_f39e82fef1cbc00a16a7d8bc31946a05);
+            
+    
+            var marker_47c8d601cda78828dfc8ca41cd56a78e = L.marker(
+                [-33.8688, 151.2093],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_fb7a6f1d1d2f8bf8902ef939133943ec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2ed959ac7fb5715a50751752cb096abb = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_727748d4fc76c21fb5390f08f92008be = $(`<div id="html_727748d4fc76c21fb5390f08f92008be" style="width: 100.0%; height: 100.0%;">     <b>Sydney, New South Wales</b><br>     Country: Australia<br>     Overall Risk: 51.15 (High)<br>     Most Likely Disaster: Flood (70.78)<br><br>     Earthquake: 25.0<br>     Flood: 70.78<br>     Drought: 59.16<br>     Cyclone / Storm: 60.85<br>     Heatwave: 58.15<br>     Landslide: 23.35     </div>`)[0];
+                popup_2ed959ac7fb5715a50751752cb096abb.setContent(html_727748d4fc76c21fb5390f08f92008be);
+            
+        
+
+        marker_47c8d601cda78828dfc8ca41cd56a78e.bindPopup(popup_2ed959ac7fb5715a50751752cb096abb)
+        ;
+
+        
+    
+    
+            marker_47c8d601cda78828dfc8ca41cd56a78e.bindTooltip(
+                `<div>
+                     Sydney: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47c8d601cda78828dfc8ca41cd56a78e.setIcon(icon_fb7a6f1d1d2f8bf8902ef939133943ec);
+            
+    
+            var marker_429c9986200ac0b3d03a0c2364a0a78a = L.marker(
+                [-37.8136, 144.9631],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_1020d3c9f8cd1a338289daaac1f92066 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec92dc128bd52692c171aa7099fbbe00 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_92bd677b8106d586707734093e3423ff = $(`<div id="html_92bd677b8106d586707734093e3423ff" style="width: 100.0%; height: 100.0%;">     <b>Melbourne, Victoria</b><br>     Country: Australia<br>     Overall Risk: 48.96 (Medium)<br>     Most Likely Disaster: Drought (66.44)<br><br>     Earthquake: 25.0<br>     Flood: 62.65<br>     Drought: 66.44<br>     Cyclone / Storm: 55.3<br>     Heatwave: 57.03<br>     Landslide: 14.76     </div>`)[0];
+                popup_ec92dc128bd52692c171aa7099fbbe00.setContent(html_92bd677b8106d586707734093e3423ff);
+            
+        
+
+        marker_429c9986200ac0b3d03a0c2364a0a78a.bindPopup(popup_ec92dc128bd52692c171aa7099fbbe00)
+        ;
+
+        
+    
+    
+            marker_429c9986200ac0b3d03a0c2364a0a78a.bindTooltip(
+                `<div>
+                     Melbourne: Drought - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_429c9986200ac0b3d03a0c2364a0a78a.setIcon(icon_1020d3c9f8cd1a338289daaac1f92066);
+            
+    
+            var marker_08d40cec737ed25abff3dead33a9b38d = L.marker(
+                [-22.9068, -43.1729],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_608df2931161fc4d86d7ad26301868af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e8dec83d78a21cac340c6953d3aa9bf4 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_72967f1ba9e3191236a9a98b5298145b = $(`<div id="html_72967f1ba9e3191236a9a98b5298145b" style="width: 100.0%; height: 100.0%;">     <b>Rio de Janeiro, Rio de Janeiro</b><br>     Country: Brazil<br>     Overall Risk: 45.33 (Medium)<br>     Most Likely Disaster: Flood (72.74)<br><br>     Earthquake: 25.0<br>     Flood: 72.74<br>     Drought: 57.25<br>     Cyclone / Storm: 25.85<br>     Heatwave: 54.82<br>     Landslide: 22.82     </div>`)[0];
+                popup_e8dec83d78a21cac340c6953d3aa9bf4.setContent(html_72967f1ba9e3191236a9a98b5298145b);
+            
+        
+
+        marker_08d40cec737ed25abff3dead33a9b38d.bindPopup(popup_e8dec83d78a21cac340c6953d3aa9bf4)
+        ;
+
+        
+    
+    
+            marker_08d40cec737ed25abff3dead33a9b38d.bindTooltip(
+                `<div>
+                     Rio de Janeiro: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_08d40cec737ed25abff3dead33a9b38d.setIcon(icon_608df2931161fc4d86d7ad26301868af);
+            
+    
+            var marker_9a03a1941be8dec69b8d5cc3ddb0509c = L.marker(
+                [-23.5505, -46.6333],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_4acb64320c9e7c44441401f57fcce68a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0eb4869730024a05ec194c351fa60583 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_02ff4ac0ebaa79bdc00272bc88027321 = $(`<div id="html_02ff4ac0ebaa79bdc00272bc88027321" style="width: 100.0%; height: 100.0%;">     <b>Sao Paulo, Sao Paulo</b><br>     Country: Brazil<br>     Overall Risk: 43.61 (Medium)<br>     Most Likely Disaster: Flood (67.21)<br><br>     Earthquake: 25.0<br>     Flood: 67.21<br>     Drought: 51.32<br>     Cyclone / Storm: 27.87<br>     Heatwave: 49.47<br>     Landslide: 33.4     </div>`)[0];
+                popup_0eb4869730024a05ec194c351fa60583.setContent(html_02ff4ac0ebaa79bdc00272bc88027321);
+            
+        
+
+        marker_9a03a1941be8dec69b8d5cc3ddb0509c.bindPopup(popup_0eb4869730024a05ec194c351fa60583)
+        ;
+
+        
+    
+    
+            marker_9a03a1941be8dec69b8d5cc3ddb0509c.bindTooltip(
+                `<div>
+                     Sao Paulo: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9a03a1941be8dec69b8d5cc3ddb0509c.setIcon(icon_4acb64320c9e7c44441401f57fcce68a);
+            
+    
+            var marker_6346fd693551e405c198adb6f5ebd982 = L.marker(
+                [-33.9249, 18.4241],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_c295e0a2f5f9a0446aba94a0908f1071 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0e5898cd23e504ee9291df078be57e1e = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_8ef68c47048ed904cd013e194e6efb7f = $(`<div id="html_8ef68c47048ed904cd013e194e6efb7f" style="width: 100.0%; height: 100.0%;">     <b>Cape Town, Western Cape</b><br>     Country: South Africa<br>     Overall Risk: 41.8 (Medium)<br>     Most Likely Disaster: Drought (65.25)<br><br>     Earthquake: 25.0<br>     Flood: 60.73<br>     Drought: 65.25<br>     Cyclone / Storm: 18.99<br>     Heatwave: 51.68<br>     Landslide: 12.74     </div>`)[0];
+                popup_0e5898cd23e504ee9291df078be57e1e.setContent(html_8ef68c47048ed904cd013e194e6efb7f);
+            
+        
+
+        marker_6346fd693551e405c198adb6f5ebd982.bindPopup(popup_0e5898cd23e504ee9291df078be57e1e)
+        ;
+
+        
+    
+    
+            marker_6346fd693551e405c198adb6f5ebd982.bindTooltip(
+                `<div>
+                     Cape Town: Drought - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6346fd693551e405c198adb6f5ebd982.setIcon(icon_c295e0a2f5f9a0446aba94a0908f1071);
+            
+    
+            var marker_0d34aae0571c98e7510b311f1f64a055 = L.marker(
+                [-26.2041, 28.0473],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_f87fa30b8f6ab2b20177c3bd6417177c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_38c3e6f32766f05f6e8c1b72326ce1ca = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_bf3a17e89b1a65577cd5ff138049e3b9 = $(`<div id="html_bf3a17e89b1a65577cd5ff138049e3b9" style="width: 100.0%; height: 100.0%;">     <b>Johannesburg, Gauteng</b><br>     Country: South Africa<br>     Overall Risk: 39.92 (Medium)<br>     Most Likely Disaster: Drought (61.62)<br><br>     Earthquake: 25.0<br>     Flood: 44.79<br>     Drought: 61.62<br>     Cyclone / Storm: 20.81<br>     Heatwave: 49.86<br>     Landslide: 32.74     </div>`)[0];
+                popup_38c3e6f32766f05f6e8c1b72326ce1ca.setContent(html_bf3a17e89b1a65577cd5ff138049e3b9);
+            
+        
+
+        marker_0d34aae0571c98e7510b311f1f64a055.bindPopup(popup_38c3e6f32766f05f6e8c1b72326ce1ca)
+        ;
+
+        
+    
+    
+            marker_0d34aae0571c98e7510b311f1f64a055.bindTooltip(
+                `<div>
+                     Johannesburg: Drought - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0d34aae0571c98e7510b311f1f64a055.setIcon(icon_f87fa30b8f6ab2b20177c3bd6417177c);
+            
+    
+            var marker_33c22fe01a202737061c79aff856d592 = L.marker(
+                [13.7563, 100.5018],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_b2d504815cba225a6cf9e1eca709ab14 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a2a79e72a967539c8785c8c0c0a0a090 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_019ab88913e78e1997b49adfc14656a8 = $(`<div id="html_019ab88913e78e1997b49adfc14656a8" style="width: 100.0%; height: 100.0%;">     <b>Bangkok, Bangkok</b><br>     Country: Thailand<br>     Overall Risk: 51.7 (High)<br>     Most Likely Disaster: Flood (77.3)<br><br>     Earthquake: 25.0<br>     Flood: 77.3<br>     Drought: 53.11<br>     Cyclone / Storm: 63.87<br>     Heatwave: 55.13<br>     Landslide: 27.32     </div>`)[0];
+                popup_a2a79e72a967539c8785c8c0c0a0a090.setContent(html_019ab88913e78e1997b49adfc14656a8);
+            
+        
+
+        marker_33c22fe01a202737061c79aff856d592.bindPopup(popup_a2a79e72a967539c8785c8c0c0a0a090)
+        ;
+
+        
+    
+    
+            marker_33c22fe01a202737061c79aff856d592.bindTooltip(
+                `<div>
+                     Bangkok: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_33c22fe01a202737061c79aff856d592.setIcon(icon_b2d504815cba225a6cf9e1eca709ab14);
+            
+    
+            var marker_77673b72385c9473961a7916495f48b8 = L.marker(
+                [3.139, 101.6869],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_56678a81dae90f9e796567d2908aeec7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ad99c356f1293cfa853011e9e16fde1 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_f23567427a8ec58c3cef2a970b240cb9 = $(`<div id="html_f23567427a8ec58c3cef2a970b240cb9" style="width: 100.0%; height: 100.0%;">     <b>Kuala Lumpur, Kuala Lumpur</b><br>     Country: Malaysia<br>     Overall Risk: 50.49 (High)<br>     Most Likely Disaster: Flood (90.45)<br><br>     Earthquake: 25.0<br>     Flood: 90.45<br>     Drought: 31.15<br>     Cyclone / Storm: 72.95<br>     Heatwave: 39.38<br>     Landslide: 41.58     </div>`)[0];
+                popup_3ad99c356f1293cfa853011e9e16fde1.setContent(html_f23567427a8ec58c3cef2a970b240cb9);
+            
+        
+
+        marker_77673b72385c9473961a7916495f48b8.bindPopup(popup_3ad99c356f1293cfa853011e9e16fde1)
+        ;
+
+        
+    
+    
+            marker_77673b72385c9473961a7916495f48b8.bindTooltip(
+                `<div>
+                     Kuala Lumpur: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_77673b72385c9473961a7916495f48b8.setIcon(icon_56678a81dae90f9e796567d2908aeec7);
+            
+    
+            var marker_283bbb903fbd5027963a7f4bc362005a = L.marker(
+                [-6.2088, 106.8456],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_62ad06b30b84b4815760f7eb33b5a96b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33fd9e65665347ed5b047c79da0c32e8 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_b25e91c68621842468b27c3d31731562 = $(`<div id="html_b25e91c68621842468b27c3d31731562" style="width: 100.0%; height: 100.0%;">     <b>Jakarta, Jakarta</b><br>     Country: Indonesia<br>     Overall Risk: 63.29 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 81.79<br>     Drought: 43.25<br>     Cyclone / Storm: 66.9<br>     Heatwave: 45.43<br>     Landslide: 43.93     </div>`)[0];
+                popup_33fd9e65665347ed5b047c79da0c32e8.setContent(html_b25e91c68621842468b27c3d31731562);
+            
+        
+
+        marker_283bbb903fbd5027963a7f4bc362005a.bindPopup(popup_33fd9e65665347ed5b047c79da0c32e8)
+        ;
+
+        
+    
+    
+            marker_283bbb903fbd5027963a7f4bc362005a.bindTooltip(
+                `<div>
+                     Jakarta: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_283bbb903fbd5027963a7f4bc362005a.setIcon(icon_62ad06b30b84b4815760f7eb33b5a96b);
+            
+    
+            var marker_c98a1cdb72e1f214d6109b6212ac0681 = L.marker(
+                [27.7172, 85.324],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_9ef1cc52a570662ea683dc78b6050b6f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9442ac342373372109cdec91911381db = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_70e85f0b6a2af54ffaea1251e02709ee = $(`<div id="html_70e85f0b6a2af54ffaea1251e02709ee" style="width: 100.0%; height: 100.0%;">     <b>Kathmandu, Bagmati</b><br>     Country: Nepal<br>     Overall Risk: 53.21 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 64.22<br>     Drought: 43.7<br>     Cyclone / Storm: 27.87<br>     Heatwave: 36.13<br>     Landslide: 51.8     </div>`)[0];
+                popup_9442ac342373372109cdec91911381db.setContent(html_70e85f0b6a2af54ffaea1251e02709ee);
+            
+        
+
+        marker_c98a1cdb72e1f214d6109b6212ac0681.bindPopup(popup_9442ac342373372109cdec91911381db)
+        ;
+
+        
+    
+    
+            marker_c98a1cdb72e1f214d6109b6212ac0681.bindTooltip(
+                `<div>
+                     Kathmandu: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c98a1cdb72e1f214d6109b6212ac0681.setIcon(icon_9ef1cc52a570662ea683dc78b6050b6f);
+            
+    
+            var marker_2529f97d16bc2e1f0363ea5202963bca = L.marker(
+                [6.9271, 79.8612],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_c3bfb84941b8809302a47a4dd5e5876a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d670bcb999c83110f0faee8c793b3c1e = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_44ad36609a9568e6b4dfa928bc55fe72 = $(`<div id="html_44ad36609a9568e6b4dfa928bc55fe72" style="width: 100.0%; height: 100.0%;">     <b>Colombo, Western Province</b><br>     Country: Sri Lanka<br>     Overall Risk: 48.77 (Medium)<br>     Most Likely Disaster: Flood (92.43)<br><br>     Earthquake: 25.0<br>     Flood: 92.43<br>     Drought: 25.32<br>     Cyclone / Storm: 73.96<br>     Heatwave: 31.71<br>     Landslide: 42.45     </div>`)[0];
+                popup_d670bcb999c83110f0faee8c793b3c1e.setContent(html_44ad36609a9568e6b4dfa928bc55fe72);
+            
+        
+
+        marker_2529f97d16bc2e1f0363ea5202963bca.bindPopup(popup_d670bcb999c83110f0faee8c793b3c1e)
+        ;
+
+        
+    
+    
+            marker_2529f97d16bc2e1f0363ea5202963bca.bindTooltip(
+                `<div>
+                     Colombo: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2529f97d16bc2e1f0363ea5202963bca.setIcon(icon_c3bfb84941b8809302a47a4dd5e5876a);
+            
+    
+            var marker_72f49965c37cf5309e35babf0161e7db = L.marker(
+                [23.8103, 90.4125],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_8dd9ee4b6ab21095ebfea7625779bf09 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d205b9b1e44627eca6a7e2dde9b2e7f = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_f26a83d666b878a7e9f57b3fd265110f = $(`<div id="html_f26a83d666b878a7e9f57b3fd265110f" style="width: 100.0%; height: 100.0%;">     <b>Dhaka, Dhaka</b><br>     Country: Bangladesh<br>     Overall Risk: 51.22 (High)<br>     Most Likely Disaster: Flood (86.36)<br><br>     Earthquake: 25.0<br>     Flood: 86.36<br>     Drought: 39.1<br>     Cyclone / Storm: 69.92<br>     Heatwave: 45.74<br>     Landslide: 36.43     </div>`)[0];
+                popup_3d205b9b1e44627eca6a7e2dde9b2e7f.setContent(html_f26a83d666b878a7e9f57b3fd265110f);
+            
+        
+
+        marker_72f49965c37cf5309e35babf0161e7db.bindPopup(popup_3d205b9b1e44627eca6a7e2dde9b2e7f)
+        ;
+
+        
+    
+    
+            marker_72f49965c37cf5309e35babf0161e7db.bindTooltip(
+                `<div>
+                     Dhaka: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_72f49965c37cf5309e35babf0161e7db.setIcon(icon_8dd9ee4b6ab21095ebfea7625779bf09);
+            
+    
+            var marker_05d56e23114d389ac0657b56d7f6c22b = L.marker(
+                [24.8607, 67.0011],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_e3e83ab53190225b9877772ec9b4f2fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_218e9304b741036f64a6dbc8e90e16ee = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_b7f928891fbb9e667a97ae8ef69f6bbb = $(`<div id="html_b7f928891fbb9e667a97ae8ef69f6bbb" style="width: 100.0%; height: 100.0%;">     <b>Karachi, Sindh</b><br>     Country: Pakistan<br>     Overall Risk: 55.49 (High)<br>     Most Likely Disaster: Drought (85.94)<br><br>     Earthquake: 55.0<br>     Flood: 56.77<br>     Drought: 85.94<br>     Cyclone / Storm: 16.27<br>     Heatwave: 81.06<br>     Landslide: 14.48     </div>`)[0];
+                popup_218e9304b741036f64a6dbc8e90e16ee.setContent(html_b7f928891fbb9e667a97ae8ef69f6bbb);
+            
+        
+
+        marker_05d56e23114d389ac0657b56d7f6c22b.bindPopup(popup_218e9304b741036f64a6dbc8e90e16ee)
+        ;
+
+        
+    
+    
+            marker_05d56e23114d389ac0657b56d7f6c22b.bindTooltip(
+                `<div>
+                     Karachi: Drought - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_05d56e23114d389ac0657b56d7f6c22b.setIcon(icon_e3e83ab53190225b9877772ec9b4f2fd);
+            
+    
+            var marker_4ccc27669c943b4a791d71191d3b009b = L.marker(
+                [24.7136, 46.6753],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_73eab26a06895d34da7837c29c605f0b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5a6de7a1f8bef858c1e66537e346f7f0 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_68a0dac43cf8f70471e5fed43be8b034 = $(`<div id="html_68a0dac43cf8f70471e5fed43be8b034" style="width: 100.0%; height: 100.0%;">     <b>Riyadh, Riyadh</b><br>     Country: Saudi Arabia<br>     Overall Risk: 49.92 (Medium)<br>     Most Likely Disaster: Heatwave (99.24)<br><br>     Earthquake: 25.0<br>     Flood: 34.39<br>     Drought: 98.49<br>     Cyclone / Storm: 14.76<br>     Heatwave: 99.24<br>     Landslide: 12.25     </div>`)[0];
+                popup_5a6de7a1f8bef858c1e66537e346f7f0.setContent(html_68a0dac43cf8f70471e5fed43be8b034);
+            
+        
+
+        marker_4ccc27669c943b4a791d71191d3b009b.bindPopup(popup_5a6de7a1f8bef858c1e66537e346f7f0)
+        ;
+
+        
+    
+    
+            marker_4ccc27669c943b4a791d71191d3b009b.bindTooltip(
+                `<div>
+                     Riyadh: Heatwave - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4ccc27669c943b4a791d71191d3b009b.setIcon(icon_73eab26a06895d34da7837c29c605f0b);
+            
+    
+            var marker_eda58b5a9ded3def0395a38ab116f413 = L.marker(
+                [21.4858, 39.1925],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_2d0659d12d6725c98ce6558f962c3b34 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b08ab97aab4589b1b6ef4a40823313e3 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_363a703e7c334f0a20d471ea9ac0d17c = $(`<div id="html_363a703e7c334f0a20d471ea9ac0d17c" style="width: 100.0%; height: 100.0%;">     <b>Jeddah, Makkah</b><br>     Country: Saudi Arabia<br>     Overall Risk: 49.66 (Medium)<br>     Most Likely Disaster: Drought (91.68)<br><br>     Earthquake: 25.0<br>     Flood: 53.86<br>     Drought: 91.68<br>     Cyclone / Storm: 14.35<br>     Heatwave: 86.31<br>     Landslide: 5.65     </div>`)[0];
+                popup_b08ab97aab4589b1b6ef4a40823313e3.setContent(html_363a703e7c334f0a20d471ea9ac0d17c);
+            
+        
+
+        marker_eda58b5a9ded3def0395a38ab116f413.bindPopup(popup_b08ab97aab4589b1b6ef4a40823313e3)
+        ;
+
+        
+    
+    
+            marker_eda58b5a9ded3def0395a38ab116f413.bindTooltip(
+                `<div>
+                     Jeddah: Drought - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eda58b5a9ded3def0395a38ab116f413.setIcon(icon_2d0659d12d6725c98ce6558f962c3b34);
+            
+    
+            var marker_fac461fb8d81ef9a9011eb70f1c3ca4b = L.marker(
+                [25.2854, 51.531],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_cd2bb950ffcbb65b153e52ae39def246 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_49951c20c4471437b3747ed7db17428a = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_89e0e785a81e0c2123c940788e247af2 = $(`<div id="html_89e0e785a81e0c2123c940788e247af2" style="width: 100.0%; height: 100.0%;">     <b>Doha, Doha</b><br>     Country: Qatar<br>     Overall Risk: 51.5 (High)<br>     Most Likely Disaster: Drought (95.18)<br><br>     Earthquake: 25.0<br>     Flood: 54.11<br>     Drought: 95.18<br>     Cyclone / Storm: 14.5<br>     Heatwave: 92.83<br>     Landslide: 5.86     </div>`)[0];
+                popup_49951c20c4471437b3747ed7db17428a.setContent(html_89e0e785a81e0c2123c940788e247af2);
+            
+        
+
+        marker_fac461fb8d81ef9a9011eb70f1c3ca4b.bindPopup(popup_49951c20c4471437b3747ed7db17428a)
+        ;
+
+        
+    
+    
+            marker_fac461fb8d81ef9a9011eb70f1c3ca4b.bindTooltip(
+                `<div>
+                     Doha: Drought - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fac461fb8d81ef9a9011eb70f1c3ca4b.setIcon(icon_cd2bb950ffcbb65b153e52ae39def246);
+            
+    
+            var marker_cf91f54af21739931fb489388d425e86 = L.marker(
+                [41.0082, 28.9784],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_62fa87eddaaae369c21cb0296121c5c0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5902074ab98567d6c6b27af1eced574 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_419db5cda7fab76a9243d77e9a4f161c = $(`<div id="html_419db5cda7fab76a9243d77e9a4f161c" style="width: 100.0%; height: 100.0%;">     <b>Istanbul, Istanbul</b><br>     Country: Turkey<br>     Overall Risk: 55.54 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 67.19<br>     Drought: 58.6<br>     Cyclone / Storm: 22.32<br>     Heatwave: 48.35<br>     Landslide: 29.88     </div>`)[0];
+                popup_b5902074ab98567d6c6b27af1eced574.setContent(html_419db5cda7fab76a9243d77e9a4f161c);
+            
+        
+
+        marker_cf91f54af21739931fb489388d425e86.bindPopup(popup_b5902074ab98567d6c6b27af1eced574)
+        ;
+
+        
+    
+    
+            marker_cf91f54af21739931fb489388d425e86.bindTooltip(
+                `<div>
+                     Istanbul: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cf91f54af21739931fb489388d425e86.setIcon(icon_62fa87eddaaae369c21cb0296121c5c0);
+            
+    
+            var marker_22a9e3fdc1b57aa9675eaaf3affb0d5a = L.marker(
+                [19.4326, -99.1332],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_da243565150f74340b1a56d46c7a2eab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7dfb54c1de09d7370338c471ec48f89c = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_ea2ff26e06476684944127e732810803 = $(`<div id="html_ea2ff26e06476684944127e732810803" style="width: 100.0%; height: 100.0%;">     <b>Mexico City, Mexico City</b><br>     Country: Mexico<br>     Overall Risk: 57.33 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 42.83<br>     Drought: 57.7<br>     Cyclone / Storm: 56.82<br>     Heatwave: 45.52<br>     Landslide: 51.12     </div>`)[0];
+                popup_7dfb54c1de09d7370338c471ec48f89c.setContent(html_ea2ff26e06476684944127e732810803);
+            
+        
+
+        marker_22a9e3fdc1b57aa9675eaaf3affb0d5a.bindPopup(popup_7dfb54c1de09d7370338c471ec48f89c)
+        ;
+
+        
+    
+    
+            marker_22a9e3fdc1b57aa9675eaaf3affb0d5a.bindTooltip(
+                `<div>
+                     Mexico City: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_22a9e3fdc1b57aa9675eaaf3affb0d5a.setIcon(icon_da243565150f74340b1a56d46c7a2eab);
+            
+    
+            var marker_8968aa48813a51c8d314cd60ef21367d = L.marker(
+                [30.0444, 31.2357],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_3d6760ecc30ec75b31044c593ce53263 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_07788c4bc5f53ac8a46eff6d52aab21d = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_7f301627e5de139d801a76e30663360b = $(`<div id="html_7f301627e5de139d801a76e30663360b" style="width: 100.0%; height: 100.0%;">     <b>Cairo, Cairo</b><br>     Country: Egypt<br>     Overall Risk: 49.04 (Medium)<br>     Most Likely Disaster: Drought (90.48)<br><br>     Earthquake: 25.0<br>     Flood: 54.84<br>     Drought: 90.48<br>     Cyclone / Storm: 14.0<br>     Heatwave: 83.33<br>     Landslide: 5.23     </div>`)[0];
+                popup_07788c4bc5f53ac8a46eff6d52aab21d.setContent(html_7f301627e5de139d801a76e30663360b);
+            
+        
+
+        marker_8968aa48813a51c8d314cd60ef21367d.bindPopup(popup_07788c4bc5f53ac8a46eff6d52aab21d)
+        ;
+
+        
+    
+    
+            marker_8968aa48813a51c8d314cd60ef21367d.bindTooltip(
+                `<div>
+                     Cairo: Drought - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8968aa48813a51c8d314cd60ef21367d.setIcon(icon_3d6760ecc30ec75b31044c593ce53263);
+            
+    
+            var marker_f3629e6f4fca3a017341b564f2f0cc01 = L.marker(
+                [-1.2921, 36.8219],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_8ad3c08fab12cb30eb64dc4b9c7c04ba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f88965624d9cd56798ea3685d2bbce56 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_4dcc0b010b78fa9546d3203b7387be93 = $(`<div id="html_4dcc0b010b78fa9546d3203b7387be93" style="width: 100.0%; height: 100.0%;">     <b>Nairobi, Nairobi</b><br>     Country: Kenya<br>     Overall Risk: 38.27 (Medium)<br>     Most Likely Disaster: Flood (52.26)<br><br>     Earthquake: 25.0<br>     Flood: 52.26<br>     Drought: 51.88<br>     Cyclone / Storm: 22.82<br>     Heatwave: 37.84<br>     Landslide: 36.19     </div>`)[0];
+                popup_f88965624d9cd56798ea3685d2bbce56.setContent(html_4dcc0b010b78fa9546d3203b7387be93);
+            
+        
+
+        marker_f3629e6f4fca3a017341b564f2f0cc01.bindPopup(popup_f88965624d9cd56798ea3685d2bbce56)
+        ;
+
+        
+    
+    
+            marker_f3629e6f4fca3a017341b564f2f0cc01.bindTooltip(
+                `<div>
+                     Nairobi: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f3629e6f4fca3a017341b564f2f0cc01.setIcon(icon_8ad3c08fab12cb30eb64dc4b9c7c04ba);
+            
+    
+            var marker_fc67a9e59aa23b8228371737382a6f3b = L.marker(
+                [55.7558, 37.6173],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_d9ef2ba65f810266573fa6897b594de1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9045b5cbf9ff837060a75087b77fcb53 = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_ece7722b805790d291477a611a2a9b74 = $(`<div id="html_ece7722b805790d291477a611a2a9b74" style="width: 100.0%; height: 100.0%;">     <b>Moscow, Moscow</b><br>     Country: Russia<br>     Overall Risk: 46.65 (Medium)<br>     Most Likely Disaster: Flood (62.52)<br><br>     Earthquake: 55.0<br>     Flood: 62.52<br>     Drought: 57.82<br>     Cyclone / Storm: 20.81<br>     Heatwave: 43.19<br>     Landslide: 22.77     </div>`)[0];
+                popup_9045b5cbf9ff837060a75087b77fcb53.setContent(html_ece7722b805790d291477a611a2a9b74);
+            
+        
+
+        marker_fc67a9e59aa23b8228371737382a6f3b.bindPopup(popup_9045b5cbf9ff837060a75087b77fcb53)
+        ;
+
+        
+    
+    
+            marker_fc67a9e59aa23b8228371737382a6f3b.bindTooltip(
+                `<div>
+                     Moscow: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fc67a9e59aa23b8228371737382a6f3b.setIcon(icon_d9ef2ba65f810266573fa6897b594de1);
+            
+    
+            var marker_ba8289023efa7cc6e063ea7a060dc18c = L.marker(
+                [52.3676, 4.9041],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_ed10d2f320ed278833210da00cb04852 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b9be0ae62185bb2d32e2556ce12fff5b = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_dad035ce5fe410d8c60bfd1856af95c5 = $(`<div id="html_dad035ce5fe410d8c60bfd1856af95c5" style="width: 100.0%; height: 100.0%;">     <b>Amsterdam, North Holland</b><br>     Country: Netherlands<br>     Overall Risk: 39.63 (Medium)<br>     Most Likely Disaster: Flood (67.46)<br><br>     Earthquake: 25.0<br>     Flood: 67.46<br>     Drought: 52.89<br>     Cyclone / Storm: 22.32<br>     Heatwave: 38.35<br>     Landslide: 17.5     </div>`)[0];
+                popup_b9be0ae62185bb2d32e2556ce12fff5b.setContent(html_dad035ce5fe410d8c60bfd1856af95c5);
+            
+        
+
+        marker_ba8289023efa7cc6e063ea7a060dc18c.bindPopup(popup_b9be0ae62185bb2d32e2556ce12fff5b)
+        ;
+
+        
+    
+    
+            marker_ba8289023efa7cc6e063ea7a060dc18c.bindTooltip(
+                `<div>
+                     Amsterdam: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ba8289023efa7cc6e063ea7a060dc18c.setIcon(icon_ed10d2f320ed278833210da00cb04852);
+            
+    
+            var marker_5d6137a622af2d5846fbfe6dc6be90cc = L.marker(
+                [47.3769, 8.5417],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_3eae46f2b7fe3279d5f1ed14607e0a0f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_260da38bfdb983c6de2c0d6aa59e440a = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_ea3b47e2da86f90bb4d39f8aa1fbe4f2 = $(`<div id="html_ea3b47e2da86f90bb4d39f8aa1fbe4f2" style="width: 100.0%; height: 100.0%;">     <b>Zurich, Zurich</b><br>     Country: Switzerland<br>     Overall Risk: 39.63 (Medium)<br>     Most Likely Disaster: Flood (68.35)<br><br>     Earthquake: 25.0<br>     Flood: 68.35<br>     Drought: 47.84<br>     Cyclone / Storm: 24.84<br>     Heatwave: 35.83<br>     Landslide: 25.34     </div>`)[0];
+                popup_260da38bfdb983c6de2c0d6aa59e440a.setContent(html_ea3b47e2da86f90bb4d39f8aa1fbe4f2);
+            
+        
+
+        marker_5d6137a622af2d5846fbfe6dc6be90cc.bindPopup(popup_260da38bfdb983c6de2c0d6aa59e440a)
+        ;
+
+        
+    
+    
+            marker_5d6137a622af2d5846fbfe6dc6be90cc.bindTooltip(
+                `<div>
+                     Zurich: Flood - Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5d6137a622af2d5846fbfe6dc6be90cc.setIcon(icon_3eae46f2b7fe3279d5f1ed14607e0a0f);
+            
+    
+            var marker_5fc86f73a835d72ba0743145349d9b21 = L.marker(
+                [37.9838, 23.7275],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_c726eefd42d8a04e82efc653da850a33 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_763bcd669807d8b4a7896633b17ed33f = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_aac55255f766ec3f77f6f19b73e2cd08 = $(`<div id="html_aac55255f766ec3f77f6f19b73e2cd08" style="width: 100.0%; height: 100.0%;">     <b>Athens, Attica</b><br>     Country: Greece<br>     Overall Risk: 57.31 (High)<br>     Most Likely Disaster: Earthquake (85.0)<br><br>     Earthquake: 85.0<br>     Flood: 57.01<br>     Drought: 73.39<br>     Cyclone / Storm: 17.78<br>     Heatwave: 62.89<br>     Landslide: 23.37     </div>`)[0];
+                popup_763bcd669807d8b4a7896633b17ed33f.setContent(html_aac55255f766ec3f77f6f19b73e2cd08);
+            
+        
+
+        marker_5fc86f73a835d72ba0743145349d9b21.bindPopup(popup_763bcd669807d8b4a7896633b17ed33f)
+        ;
+
+        
+    
+    
+            marker_5fc86f73a835d72ba0743145349d9b21.bindTooltip(
+                `<div>
+                     Athens: Earthquake - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5fc86f73a835d72ba0743145349d9b21.setIcon(icon_c726eefd42d8a04e82efc653da850a33);
+            
+    
+            var marker_018a7400af34ab5d3dc88b907323f73d = L.marker(
+                [-34.6037, -58.3816],
+                {
+}
+            ).addTo(marker_cluster_0c52f4eee2c36d4cd470f970df313d5d);
+        
+    
+            var icon_f02cdb0eeea17754bc8bae9d7e5496e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "warning-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3e6c287ef500424758ce232ed72a1ced = L.popup({
+  "maxWidth": 330,
+});
+
+        
+            
+                var html_cd108e6f1549dd107c345f795df0311c = $(`<div id="html_cd108e6f1549dd107c345f795df0311c" style="width: 100.0%; height: 100.0%;">     <b>Buenos Aires, Buenos Aires</b><br>     Country: Argentina<br>     Overall Risk: 51.01 (High)<br>     Most Likely Disaster: Flood (72.59)<br><br>     Earthquake: 55.0<br>     Flood: 72.59<br>     Drought: 55.35<br>     Cyclone / Storm: 25.85<br>     Heatwave: 51.48<br>     Landslide: 29.02     </div>`)[0];
+                popup_3e6c287ef500424758ce232ed72a1ced.setContent(html_cd108e6f1549dd107c345f795df0311c);
+            
+        
+
+        marker_018a7400af34ab5d3dc88b907323f73d.bindPopup(popup_3e6c287ef500424758ce232ed72a1ced)
+        ;
+
+        
+    
+    
+            marker_018a7400af34ab5d3dc88b907323f73d.bindTooltip(
+                `<div>
+                     Buenos Aires: Flood - High
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_018a7400af34ab5d3dc88b907323f73d.setIcon(icon_f02cdb0eeea17754bc8bae9d7e5496e1);
+            
+    
+            marker_cluster_0c52f4eee2c36d4cd470f970df313d5d.addTo(map_20c4d32b0dff8cfc798a1f11464365dd);
+        
+    
+            var layer_control_56031606bfce68bebfc3fdc525f72370_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_098cc58181053e34356ccea6a7de66b7,
+                },
+                overlays :  {
+                    "Disaster Risk Predictions" : marker_cluster_0c52f4eee2c36d4cd470f970df313d5d,
+                },
+            };
+            let layer_control_56031606bfce68bebfc3fdc525f72370 = L.control.layers(
+                layer_control_56031606bfce68bebfc3fdc525f72370_layers.base_layers,
+                layer_control_56031606bfce68bebfc3fdc525f72370_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_20c4d32b0dff8cfc798a1f11464365dd);
+
+        
+</script>
+</html>

@@ -1,0 +1,5392 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_83ac21a7bc2d88b327850b07033c8a9f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_83ac21a7bc2d88b327850b07033c8a9f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_83ac21a7bc2d88b327850b07033c8a9f = L.map(
+                "map_83ac21a7bc2d88b327850b07033c8a9f",
+                {
+                    center: [20.0, 20.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d9476896c7eb02be9f752d868929067c = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d9476896c7eb02be9f752d868929067c.addTo(map_83ac21a7bc2d88b327850b07033c8a9f);
+        
+    
+            var marker_cluster_d09841bfe8dfbf691f70902cc3a20763 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_f9c3891e8d4b43f95778d9e9e7c72149 = L.marker(
+                [16.5062, 80.648],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_72d54d38f1829df8d0c0559af2633006 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a06e66401fab5ba16afd9e9d5ca1bca4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_17eb567b3e7119cbd642bb179adfae13 = $(`<div id="html_17eb567b3e7119cbd642bb179adfae13" style="width: 100.0%; height: 100.0%;">     <b>Amaravati</b><br>     Country: India<br>     State/Province: Andhra Pradesh<br>     Threat Index: 33.14<br>     Risk Level: Medium<br>     Rainfall: 950 mm<br>     Temperature: 39 C<br>     Elevation: 49 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_a06e66401fab5ba16afd9e9d5ca1bca4.setContent(html_17eb567b3e7119cbd642bb179adfae13);
+            
+        
+
+        marker_f9c3891e8d4b43f95778d9e9e7c72149.bindPopup(popup_a06e66401fab5ba16afd9e9d5ca1bca4)
+        ;
+
+        
+    
+    
+            marker_f9c3891e8d4b43f95778d9e9e7c72149.bindTooltip(
+                `<div>
+                     Amaravati, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f9c3891e8d4b43f95778d9e9e7c72149.setIcon(icon_72d54d38f1829df8d0c0559af2633006);
+            
+    
+            var marker_d4eda2c82df3e03ef181df7b326baf7f = L.marker(
+                [27.0844, 93.6053],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_7229285341adf612b2ba137fc231d7ea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a95102ccfff0267fc0b456a9c6ad0c91 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b6fbc0a6d7407566cbd40ce4f5b69018 = $(`<div id="html_b6fbc0a6d7407566cbd40ce4f5b69018" style="width: 100.0%; height: 100.0%;">     <b>Itanagar</b><br>     Country: India<br>     State/Province: Arunachal Pradesh<br>     Threat Index: 37.95<br>     Risk Level: Medium<br>     Rainfall: 2200 mm<br>     Temperature: 30 C<br>     Elevation: 750 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_a95102ccfff0267fc0b456a9c6ad0c91.setContent(html_b6fbc0a6d7407566cbd40ce4f5b69018);
+            
+        
+
+        marker_d4eda2c82df3e03ef181df7b326baf7f.bindPopup(popup_a95102ccfff0267fc0b456a9c6ad0c91)
+        ;
+
+        
+    
+    
+            marker_d4eda2c82df3e03ef181df7b326baf7f.bindTooltip(
+                `<div>
+                     Itanagar, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d4eda2c82df3e03ef181df7b326baf7f.setIcon(icon_7229285341adf612b2ba137fc231d7ea);
+            
+    
+            var marker_086ac1670c56597f531d875568cc5a51 = L.marker(
+                [26.1433, 91.7898],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_6f151d0fe5d6a6ea1b2deff3d3d8f4df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_92d48830708ace612537005a5670aca0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a78a8b8b7f8eca43a59da05aae1394cd = $(`<div id="html_a78a8b8b7f8eca43a59da05aae1394cd" style="width: 100.0%; height: 100.0%;">     <b>Dispur</b><br>     Country: India<br>     State/Province: Assam<br>     Threat Index: 32.54<br>     Risk Level: Medium<br>     Rainfall: 1700 mm<br>     Temperature: 34 C<br>     Elevation: 55 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_92d48830708ace612537005a5670aca0.setContent(html_a78a8b8b7f8eca43a59da05aae1394cd);
+            
+        
+
+        marker_086ac1670c56597f531d875568cc5a51.bindPopup(popup_92d48830708ace612537005a5670aca0)
+        ;
+
+        
+    
+    
+            marker_086ac1670c56597f531d875568cc5a51.bindTooltip(
+                `<div>
+                     Dispur, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_086ac1670c56597f531d875568cc5a51.setIcon(icon_6f151d0fe5d6a6ea1b2deff3d3d8f4df);
+            
+    
+            var marker_3b2efa5a812e79c0f65228916a42729e = L.marker(
+                [25.5941, 85.1376],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_3c9b56dd810bb757f6b492f27091e84f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cf4914d61c4a3b2eeb446acd0dc17fb8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e03b258f6f8eb08e43b14b1234d62945 = $(`<div id="html_e03b258f6f8eb08e43b14b1234d62945" style="width: 100.0%; height: 100.0%;">     <b>Patna</b><br>     Country: India<br>     State/Province: Bihar<br>     Threat Index: 32.57<br>     Risk Level: Medium<br>     Rainfall: 1100 mm<br>     Temperature: 39 C<br>     Elevation: 53 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_cf4914d61c4a3b2eeb446acd0dc17fb8.setContent(html_e03b258f6f8eb08e43b14b1234d62945);
+            
+        
+
+        marker_3b2efa5a812e79c0f65228916a42729e.bindPopup(popup_cf4914d61c4a3b2eeb446acd0dc17fb8)
+        ;
+
+        
+    
+    
+            marker_3b2efa5a812e79c0f65228916a42729e.bindTooltip(
+                `<div>
+                     Patna, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3b2efa5a812e79c0f65228916a42729e.setIcon(icon_3c9b56dd810bb757f6b492f27091e84f);
+            
+    
+            var marker_4a90f2d9948ea81988c9826e1ccd3e22 = L.marker(
+                [21.2514, 81.6296],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_5871501b61fab9793ee560e620671218 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f43b0ef6ad8ed5831a35d71d1baa5b1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_df5571f9a3c55e64f784ca126d079679 = $(`<div id="html_df5571f9a3c55e64f784ca126d079679" style="width: 100.0%; height: 100.0%;">     <b>Raipur</b><br>     Country: India<br>     State/Province: Chhattisgarh<br>     Threat Index: 41.63<br>     Risk Level: Medium<br>     Rainfall: 1300 mm<br>     Temperature: 40 C<br>     Elevation: 298 m<br>     Distance to River: 5 km     </div>`)[0];
+                popup_8f43b0ef6ad8ed5831a35d71d1baa5b1.setContent(html_df5571f9a3c55e64f784ca126d079679);
+            
+        
+
+        marker_4a90f2d9948ea81988c9826e1ccd3e22.bindPopup(popup_8f43b0ef6ad8ed5831a35d71d1baa5b1)
+        ;
+
+        
+    
+    
+            marker_4a90f2d9948ea81988c9826e1ccd3e22.bindTooltip(
+                `<div>
+                     Raipur, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4a90f2d9948ea81988c9826e1ccd3e22.setIcon(icon_5871501b61fab9793ee560e620671218);
+            
+    
+            var marker_0279aa5a0200d1d9695baacf87fbed66 = L.marker(
+                [15.4909, 73.8278],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_ceba8db9810ed0725426572f84a67cc4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f933006f98c645ca5f368f1a8e28d0e6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c565d01dbb102fe35981a7fb689bf326 = $(`<div id="html_c565d01dbb102fe35981a7fb689bf326" style="width: 100.0%; height: 100.0%;">     <b>Panaji</b><br>     Country: India<br>     State/Province: Goa<br>     Threat Index: 40.88<br>     Risk Level: Medium<br>     Rainfall: 2800 mm<br>     Temperature: 33 C<br>     Elevation: 7 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_f933006f98c645ca5f368f1a8e28d0e6.setContent(html_c565d01dbb102fe35981a7fb689bf326);
+            
+        
+
+        marker_0279aa5a0200d1d9695baacf87fbed66.bindPopup(popup_f933006f98c645ca5f368f1a8e28d0e6)
+        ;
+
+        
+    
+    
+            marker_0279aa5a0200d1d9695baacf87fbed66.bindTooltip(
+                `<div>
+                     Panaji, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0279aa5a0200d1d9695baacf87fbed66.setIcon(icon_ceba8db9810ed0725426572f84a67cc4);
+            
+    
+            var marker_6e0ec15a5b6de2cbbb6339cf447e319a = L.marker(
+                [23.2156, 72.6369],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_75cef1f2cb5ec9d45f6664cf39801ea1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b4cca2ebedc823e49414b2160bdeaea = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_33c33623feabfff716d589fe5e89610b = $(`<div id="html_33c33623feabfff716d589fe5e89610b" style="width: 100.0%; height: 100.0%;">     <b>Gandhinagar</b><br>     Country: India<br>     State/Province: Gujarat<br>     Threat Index: 37.15<br>     Risk Level: Medium<br>     Rainfall: 800 mm<br>     Temperature: 42 C<br>     Elevation: 81 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_3b4cca2ebedc823e49414b2160bdeaea.setContent(html_33c33623feabfff716d589fe5e89610b);
+            
+        
+
+        marker_6e0ec15a5b6de2cbbb6339cf447e319a.bindPopup(popup_3b4cca2ebedc823e49414b2160bdeaea)
+        ;
+
+        
+    
+    
+            marker_6e0ec15a5b6de2cbbb6339cf447e319a.bindTooltip(
+                `<div>
+                     Gandhinagar, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6e0ec15a5b6de2cbbb6339cf447e319a.setIcon(icon_75cef1f2cb5ec9d45f6664cf39801ea1);
+            
+    
+            var marker_3239aebad9b3360831b74a3dd6bd969d = L.marker(
+                [30.7333, 76.7794],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_c3117997929feb19183cd6ed4e1c8f4f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_355758438ff947953a61fa508fdfe169 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ffff22b2de9115eee211ae73d39578b9 = $(`<div id="html_ffff22b2de9115eee211ae73d39578b9" style="width: 100.0%; height: 100.0%;">     <b>Chandigarh</b><br>     Country: India<br>     State/Province: Haryana<br>     Threat Index: 39.07<br>     Risk Level: Medium<br>     Rainfall: 1100 mm<br>     Temperature: 41 C<br>     Elevation: 321 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_355758438ff947953a61fa508fdfe169.setContent(html_ffff22b2de9115eee211ae73d39578b9);
+            
+        
+
+        marker_3239aebad9b3360831b74a3dd6bd969d.bindPopup(popup_355758438ff947953a61fa508fdfe169)
+        ;
+
+        
+    
+    
+            marker_3239aebad9b3360831b74a3dd6bd969d.bindTooltip(
+                `<div>
+                     Chandigarh, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3239aebad9b3360831b74a3dd6bd969d.setIcon(icon_c3117997929feb19183cd6ed4e1c8f4f);
+            
+    
+            var marker_47ebcab255b270f346d679a8ecb63c92 = L.marker(
+                [31.1048, 77.1734],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_ac7ce94d3b87f2d88265ea0e3a0eeb99 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e4ea54ea171eb5132694bba5c36ab078 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_59079713c4fcea8ea28dd8d1e9bbaf3d = $(`<div id="html_59079713c4fcea8ea28dd8d1e9bbaf3d" style="width: 100.0%; height: 100.0%;">     <b>Shimla</b><br>     Country: India<br>     State/Province: Himachal Pradesh<br>     Threat Index: 38.46<br>     Risk Level: Medium<br>     Rainfall: 1500 mm<br>     Temperature: 28 C<br>     Elevation: 2206 m<br>     Distance to River: 6 km     </div>`)[0];
+                popup_e4ea54ea171eb5132694bba5c36ab078.setContent(html_59079713c4fcea8ea28dd8d1e9bbaf3d);
+            
+        
+
+        marker_47ebcab255b270f346d679a8ecb63c92.bindPopup(popup_e4ea54ea171eb5132694bba5c36ab078)
+        ;
+
+        
+    
+    
+            marker_47ebcab255b270f346d679a8ecb63c92.bindTooltip(
+                `<div>
+                     Shimla, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47ebcab255b270f346d679a8ecb63c92.setIcon(icon_ac7ce94d3b87f2d88265ea0e3a0eeb99);
+            
+    
+            var marker_50ec2d13cce695932ce30fa6794bf53b = L.marker(
+                [23.3441, 85.3096],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_101e2ee5cd9d8b5375c596b08ca79166 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f769031d285cdb0e1bdfa0718cae5e3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0e5898a8b68c57a70275da3655fb444d = $(`<div id="html_0e5898a8b68c57a70275da3655fb444d" style="width: 100.0%; height: 100.0%;">     <b>Ranchi</b><br>     Country: India<br>     State/Province: Jharkhand<br>     Threat Index: 40.37<br>     Risk Level: Medium<br>     Rainfall: 1400 mm<br>     Temperature: 37 C<br>     Elevation: 651 m<br>     Distance to River: 5 km     </div>`)[0];
+                popup_5f769031d285cdb0e1bdfa0718cae5e3.setContent(html_0e5898a8b68c57a70275da3655fb444d);
+            
+        
+
+        marker_50ec2d13cce695932ce30fa6794bf53b.bindPopup(popup_5f769031d285cdb0e1bdfa0718cae5e3)
+        ;
+
+        
+    
+    
+            marker_50ec2d13cce695932ce30fa6794bf53b.bindTooltip(
+                `<div>
+                     Ranchi, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_50ec2d13cce695932ce30fa6794bf53b.setIcon(icon_101e2ee5cd9d8b5375c596b08ca79166);
+            
+    
+            var marker_4aa1bddf5c2d50fc5470771071450d82 = L.marker(
+                [12.9716, 77.5946],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_6187eab3c334555e1a852857b2774b7b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f6ccbc752cf9e6189972c6cc09f633f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d127f778e189f7e01655d28c502c7ee9 = $(`<div id="html_d127f778e189f7e01655d28c502c7ee9" style="width: 100.0%; height: 100.0%;">     <b>Bengaluru</b><br>     Country: India<br>     State/Province: Karnataka<br>     Threat Index: 34.34<br>     Risk Level: Medium<br>     Rainfall: 970 mm<br>     Temperature: 34 C<br>     Elevation: 920 m<br>     Distance to River: 6 km     </div>`)[0];
+                popup_8f6ccbc752cf9e6189972c6cc09f633f.setContent(html_d127f778e189f7e01655d28c502c7ee9);
+            
+        
+
+        marker_4aa1bddf5c2d50fc5470771071450d82.bindPopup(popup_8f6ccbc752cf9e6189972c6cc09f633f)
+        ;
+
+        
+    
+    
+            marker_4aa1bddf5c2d50fc5470771071450d82.bindTooltip(
+                `<div>
+                     Bengaluru, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4aa1bddf5c2d50fc5470771071450d82.setIcon(icon_6187eab3c334555e1a852857b2774b7b);
+            
+    
+            var marker_6f039af58613e799a5a00bf278140854 = L.marker(
+                [8.5241, 76.9366],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_75cf2f4019f1830a8ecff4f8dc886b55 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6b8d6bef28372e8eb07039b632a1e19b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e2bcb6796af7b8f38e12d4e3db66e661 = $(`<div id="html_e2bcb6796af7b8f38e12d4e3db66e661" style="width: 100.0%; height: 100.0%;">     <b>Thiruvananthapuram</b><br>     Country: India<br>     State/Province: Kerala<br>     Threat Index: 31.87<br>     Risk Level: Medium<br>     Rainfall: 1800 mm<br>     Temperature: 33 C<br>     Elevation: 10 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_6b8d6bef28372e8eb07039b632a1e19b.setContent(html_e2bcb6796af7b8f38e12d4e3db66e661);
+            
+        
+
+        marker_6f039af58613e799a5a00bf278140854.bindPopup(popup_6b8d6bef28372e8eb07039b632a1e19b)
+        ;
+
+        
+    
+    
+            marker_6f039af58613e799a5a00bf278140854.bindTooltip(
+                `<div>
+                     Thiruvananthapuram, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6f039af58613e799a5a00bf278140854.setIcon(icon_75cf2f4019f1830a8ecff4f8dc886b55);
+            
+    
+            var marker_5856171991023f14fbe07279e3899cfb = L.marker(
+                [23.2599, 77.4126],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_19c27e3e937201cc67ff1683c9769b70 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e692d82b6aef3ef947ac93747f63916 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3a5b153fc04752c45bca5468fe12dc9c = $(`<div id="html_3a5b153fc04752c45bca5468fe12dc9c" style="width: 100.0%; height: 100.0%;">     <b>Bhopal</b><br>     Country: India<br>     State/Province: Madhya Pradesh<br>     Threat Index: 41.3<br>     Risk Level: Medium<br>     Rainfall: 1100 mm<br>     Temperature: 41 C<br>     Elevation: 527 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_9e692d82b6aef3ef947ac93747f63916.setContent(html_3a5b153fc04752c45bca5468fe12dc9c);
+            
+        
+
+        marker_5856171991023f14fbe07279e3899cfb.bindPopup(popup_9e692d82b6aef3ef947ac93747f63916)
+        ;
+
+        
+    
+    
+            marker_5856171991023f14fbe07279e3899cfb.bindTooltip(
+                `<div>
+                     Bhopal, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5856171991023f14fbe07279e3899cfb.setIcon(icon_19c27e3e937201cc67ff1683c9769b70);
+            
+    
+            var marker_e58f8e282acfaf22fe051a738c0c8ac9 = L.marker(
+                [19.076, 72.8777],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_583ff09f40e2d18b8238f29f3f1de162 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_02603085aeb2f66ad2609604ff51a9f6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6092704bdda1ce611b5dc7ebae5283be = $(`<div id="html_6092704bdda1ce611b5dc7ebae5283be" style="width: 100.0%; height: 100.0%;">     <b>Mumbai</b><br>     Country: India<br>     State/Province: Maharashtra<br>     Threat Index: 40.8<br>     Risk Level: Medium<br>     Rainfall: 2400 mm<br>     Temperature: 35 C<br>     Elevation: 14 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_02603085aeb2f66ad2609604ff51a9f6.setContent(html_6092704bdda1ce611b5dc7ebae5283be);
+            
+        
+
+        marker_e58f8e282acfaf22fe051a738c0c8ac9.bindPopup(popup_02603085aeb2f66ad2609604ff51a9f6)
+        ;
+
+        
+    
+    
+            marker_e58f8e282acfaf22fe051a738c0c8ac9.bindTooltip(
+                `<div>
+                     Mumbai, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e58f8e282acfaf22fe051a738c0c8ac9.setIcon(icon_583ff09f40e2d18b8238f29f3f1de162);
+            
+    
+            var marker_7528295ac31377213247c6b5cdc2ee24 = L.marker(
+                [24.817, 93.9368],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_389605f8989d12a6de9579193554561a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d46f7a7563ebe5a90efdfc329b688745 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_829aba8318f46e104df110dc5572be92 = $(`<div id="html_829aba8318f46e104df110dc5572be92" style="width: 100.0%; height: 100.0%;">     <b>Imphal</b><br>     Country: India<br>     State/Province: Manipur<br>     Threat Index: 30.04<br>     Risk Level: Medium<br>     Rainfall: 1500 mm<br>     Temperature: 30 C<br>     Elevation: 786 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_d46f7a7563ebe5a90efdfc329b688745.setContent(html_829aba8318f46e104df110dc5572be92);
+            
+        
+
+        marker_7528295ac31377213247c6b5cdc2ee24.bindPopup(popup_d46f7a7563ebe5a90efdfc329b688745)
+        ;
+
+        
+    
+    
+            marker_7528295ac31377213247c6b5cdc2ee24.bindTooltip(
+                `<div>
+                     Imphal, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7528295ac31377213247c6b5cdc2ee24.setIcon(icon_389605f8989d12a6de9579193554561a);
+            
+    
+            var marker_1cec29b0f94dbf1c4c0ac129aaebe5df = L.marker(
+                [25.5788, 91.8933],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_480e8c7382da8272240be3b0a90ca636 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb54cd7aa66f8bf3e2a0d98685b732ac = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6bf6b6585eef6dd9c1d0b5f89fd9768d = $(`<div id="html_6bf6b6585eef6dd9c1d0b5f89fd9768d" style="width: 100.0%; height: 100.0%;">     <b>Shillong</b><br>     Country: India<br>     State/Province: Meghalaya<br>     Threat Index: 36.12<br>     Risk Level: Medium<br>     Rainfall: 2200 mm<br>     Temperature: 25 C<br>     Elevation: 1496 m<br>     Distance to River: 5 km     </div>`)[0];
+                popup_fb54cd7aa66f8bf3e2a0d98685b732ac.setContent(html_6bf6b6585eef6dd9c1d0b5f89fd9768d);
+            
+        
+
+        marker_1cec29b0f94dbf1c4c0ac129aaebe5df.bindPopup(popup_fb54cd7aa66f8bf3e2a0d98685b732ac)
+        ;
+
+        
+    
+    
+            marker_1cec29b0f94dbf1c4c0ac129aaebe5df.bindTooltip(
+                `<div>
+                     Shillong, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1cec29b0f94dbf1c4c0ac129aaebe5df.setIcon(icon_480e8c7382da8272240be3b0a90ca636);
+            
+    
+            var marker_00337eaf5e02525a78003e4db033e42e = L.marker(
+                [23.7271, 92.7176],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_7376c929694f7b3a012ed00cc0c4ab91 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0cb7f154abf286256a4bcc505ba233c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_92a975a4626025bcc8c6e3d1ead052b6 = $(`<div id="html_92a975a4626025bcc8c6e3d1ead052b6" style="width: 100.0%; height: 100.0%;">     <b>Aizawl</b><br>     Country: India<br>     State/Province: Mizoram<br>     Threat Index: 39.71<br>     Risk Level: Medium<br>     Rainfall: 2300 mm<br>     Temperature: 29 C<br>     Elevation: 1132 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_a0cb7f154abf286256a4bcc505ba233c.setContent(html_92a975a4626025bcc8c6e3d1ead052b6);
+            
+        
+
+        marker_00337eaf5e02525a78003e4db033e42e.bindPopup(popup_a0cb7f154abf286256a4bcc505ba233c)
+        ;
+
+        
+    
+    
+            marker_00337eaf5e02525a78003e4db033e42e.bindTooltip(
+                `<div>
+                     Aizawl, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_00337eaf5e02525a78003e4db033e42e.setIcon(icon_7376c929694f7b3a012ed00cc0c4ab91);
+            
+    
+            var marker_8b0094bd952dbe9e79ecbaeed365b400 = L.marker(
+                [25.6751, 94.1086],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_46feb5f4066e74e7bc41b606bd6c369c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a1e5186c5550142b206bd40700cdf6d0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_639b62b9dfbeabe9e2c40755cbf87aae = $(`<div id="html_639b62b9dfbeabe9e2c40755cbf87aae" style="width: 100.0%; height: 100.0%;">     <b>Kohima</b><br>     Country: India<br>     State/Province: Nagaland<br>     Threat Index: 36.08<br>     Risk Level: Medium<br>     Rainfall: 1800 mm<br>     Temperature: 28 C<br>     Elevation: 1444 m<br>     Distance to River: 5 km     </div>`)[0];
+                popup_a1e5186c5550142b206bd40700cdf6d0.setContent(html_639b62b9dfbeabe9e2c40755cbf87aae);
+            
+        
+
+        marker_8b0094bd952dbe9e79ecbaeed365b400.bindPopup(popup_a1e5186c5550142b206bd40700cdf6d0)
+        ;
+
+        
+    
+    
+            marker_8b0094bd952dbe9e79ecbaeed365b400.bindTooltip(
+                `<div>
+                     Kohima, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8b0094bd952dbe9e79ecbaeed365b400.setIcon(icon_46feb5f4066e74e7bc41b606bd6c369c);
+            
+    
+            var marker_22f379d7ced3485e3718e376665c4b69 = L.marker(
+                [20.2961, 85.8245],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_34db7c50eca26d5541a53d40d51e6c15 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9f69af78f774d4df9caf453c46633623 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_038b84f6d8a59ae3d260f71574f42d43 = $(`<div id="html_038b84f6d8a59ae3d260f71574f42d43" style="width: 100.0%; height: 100.0%;">     <b>Bhubaneswar</b><br>     Country: India<br>     State/Province: Odisha<br>     Threat Index: 37.24<br>     Risk Level: Medium<br>     Rainfall: 1500 mm<br>     Temperature: 38 C<br>     Elevation: 45 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_9f69af78f774d4df9caf453c46633623.setContent(html_038b84f6d8a59ae3d260f71574f42d43);
+            
+        
+
+        marker_22f379d7ced3485e3718e376665c4b69.bindPopup(popup_9f69af78f774d4df9caf453c46633623)
+        ;
+
+        
+    
+    
+            marker_22f379d7ced3485e3718e376665c4b69.bindTooltip(
+                `<div>
+                     Bhubaneswar, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_22f379d7ced3485e3718e376665c4b69.setIcon(icon_34db7c50eca26d5541a53d40d51e6c15);
+            
+    
+            var marker_7377960c3501ca7e3fd3fbdc9849987e = L.marker(
+                [30.7333, 76.7794],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_b60ff2f1385aa632a5dd166b35cce749 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a338f4b923712278b1979a9ce50fece = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c906b21c28ef98971d1087a921f8655a = $(`<div id="html_c906b21c28ef98971d1087a921f8655a" style="width: 100.0%; height: 100.0%;">     <b>Chandigarh</b><br>     Country: India<br>     State/Province: Punjab<br>     Threat Index: 36.46<br>     Risk Level: Medium<br>     Rainfall: 700 mm<br>     Temperature: 42 C<br>     Elevation: 321 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_4a338f4b923712278b1979a9ce50fece.setContent(html_c906b21c28ef98971d1087a921f8655a);
+            
+        
+
+        marker_7377960c3501ca7e3fd3fbdc9849987e.bindPopup(popup_4a338f4b923712278b1979a9ce50fece)
+        ;
+
+        
+    
+    
+            marker_7377960c3501ca7e3fd3fbdc9849987e.bindTooltip(
+                `<div>
+                     Chandigarh, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7377960c3501ca7e3fd3fbdc9849987e.setIcon(icon_b60ff2f1385aa632a5dd166b35cce749);
+            
+    
+            var marker_b7c47cfd931637a018947748995dd6cf = L.marker(
+                [26.9124, 75.7873],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_e6ffde8c48817e61354e08e1b0ce7ea9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_06a1b86b67ad5a6d8a6e38d30709a700 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_650177bb587a435811678120e7bf2bf8 = $(`<div id="html_650177bb587a435811678120e7bf2bf8" style="width: 100.0%; height: 100.0%;">     <b>Jaipur</b><br>     Country: India<br>     State/Province: Rajasthan<br>     Threat Index: 45.08<br>     Risk Level: Medium<br>     Rainfall: 650 mm<br>     Temperature: 45 C<br>     Elevation: 431 m<br>     Distance to River: 7 km     </div>`)[0];
+                popup_06a1b86b67ad5a6d8a6e38d30709a700.setContent(html_650177bb587a435811678120e7bf2bf8);
+            
+        
+
+        marker_b7c47cfd931637a018947748995dd6cf.bindPopup(popup_06a1b86b67ad5a6d8a6e38d30709a700)
+        ;
+
+        
+    
+    
+            marker_b7c47cfd931637a018947748995dd6cf.bindTooltip(
+                `<div>
+                     Jaipur, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b7c47cfd931637a018947748995dd6cf.setIcon(icon_e6ffde8c48817e61354e08e1b0ce7ea9);
+            
+    
+            var marker_de732c497795d150b04b759d1f5fb1fb = L.marker(
+                [27.3314, 88.6138],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_e1712c14c5575de88a5a0098136fd94f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_190db5719eae3471ba0199ffd51bf872 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_47c76099db4f41a81a841e0c132412ac = $(`<div id="html_47c76099db4f41a81a841e0c132412ac" style="width: 100.0%; height: 100.0%;">     <b>Gangtok</b><br>     Country: India<br>     State/Province: Sikkim<br>     Threat Index: 39.61<br>     Risk Level: Medium<br>     Rainfall: 2600 mm<br>     Temperature: 24 C<br>     Elevation: 1650 m<br>     Distance to River: 5 km     </div>`)[0];
+                popup_190db5719eae3471ba0199ffd51bf872.setContent(html_47c76099db4f41a81a841e0c132412ac);
+            
+        
+
+        marker_de732c497795d150b04b759d1f5fb1fb.bindPopup(popup_190db5719eae3471ba0199ffd51bf872)
+        ;
+
+        
+    
+    
+            marker_de732c497795d150b04b759d1f5fb1fb.bindTooltip(
+                `<div>
+                     Gangtok, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_de732c497795d150b04b759d1f5fb1fb.setIcon(icon_e1712c14c5575de88a5a0098136fd94f);
+            
+    
+            var marker_ca646e12295426ce51f4bbaf107bd295 = L.marker(
+                [13.0827, 80.2707],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_733dce9e10e249f8c18b8813939f39e0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6aab9727ee8646e4c787b283fce1002c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2f85feba91f0238123393b6e9371d62a = $(`<div id="html_2f85feba91f0238123393b6e9371d62a" style="width: 100.0%; height: 100.0%;">     <b>Chennai</b><br>     Country: India<br>     State/Province: Tamil Nadu<br>     Threat Index: 36.01<br>     Risk Level: Medium<br>     Rainfall: 1400 mm<br>     Temperature: 38 C<br>     Elevation: 6 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_6aab9727ee8646e4c787b283fce1002c.setContent(html_2f85feba91f0238123393b6e9371d62a);
+            
+        
+
+        marker_ca646e12295426ce51f4bbaf107bd295.bindPopup(popup_6aab9727ee8646e4c787b283fce1002c)
+        ;
+
+        
+    
+    
+            marker_ca646e12295426ce51f4bbaf107bd295.bindTooltip(
+                `<div>
+                     Chennai, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ca646e12295426ce51f4bbaf107bd295.setIcon(icon_733dce9e10e249f8c18b8813939f39e0);
+            
+    
+            var marker_4fb432ec12e80310179a38638f99b76c = L.marker(
+                [17.385, 78.4867],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_8112797280153c6a2e48e6debdfaa28e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e0a3c4066ce484ee6c12d8cafac7e003 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cdca5e9d90fbe54b2b09e8bca68c7b33 = $(`<div id="html_cdca5e9d90fbe54b2b09e8bca68c7b33" style="width: 100.0%; height: 100.0%;">     <b>Hyderabad</b><br>     Country: India<br>     State/Province: Telangana<br>     Threat Index: 38.99<br>     Risk Level: Medium<br>     Rainfall: 900 mm<br>     Temperature: 40 C<br>     Elevation: 542 m<br>     Distance to River: 5 km     </div>`)[0];
+                popup_e0a3c4066ce484ee6c12d8cafac7e003.setContent(html_cdca5e9d90fbe54b2b09e8bca68c7b33);
+            
+        
+
+        marker_4fb432ec12e80310179a38638f99b76c.bindPopup(popup_e0a3c4066ce484ee6c12d8cafac7e003)
+        ;
+
+        
+    
+    
+            marker_4fb432ec12e80310179a38638f99b76c.bindTooltip(
+                `<div>
+                     Hyderabad, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4fb432ec12e80310179a38638f99b76c.setIcon(icon_8112797280153c6a2e48e6debdfaa28e);
+            
+    
+            var marker_0ad4431108657a0cc3647d77d0fc616e = L.marker(
+                [23.8315, 91.2868],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_fabf43d0d1a55ac1b8cca71d8cf74782 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b0037d3a5d5440cb660174d05361a01 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6fcdb8fab499f03874652e2b764192ea = $(`<div id="html_6fcdb8fab499f03874652e2b764192ea" style="width: 100.0%; height: 100.0%;">     <b>Agartala</b><br>     Country: India<br>     State/Province: Tripura<br>     Threat Index: 34.48<br>     Risk Level: Medium<br>     Rainfall: 2200 mm<br>     Temperature: 32 C<br>     Elevation: 12 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_3b0037d3a5d5440cb660174d05361a01.setContent(html_6fcdb8fab499f03874652e2b764192ea);
+            
+        
+
+        marker_0ad4431108657a0cc3647d77d0fc616e.bindPopup(popup_3b0037d3a5d5440cb660174d05361a01)
+        ;
+
+        
+    
+    
+            marker_0ad4431108657a0cc3647d77d0fc616e.bindTooltip(
+                `<div>
+                     Agartala, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0ad4431108657a0cc3647d77d0fc616e.setIcon(icon_fabf43d0d1a55ac1b8cca71d8cf74782);
+            
+    
+            var marker_33bf50a48c7791fb5d22f9c977fe5f8c = L.marker(
+                [26.8467, 80.9462],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_607933c4928ca4c838c34d263b59b25c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7df1c86f0adf8351b2ec7a126cb6ff85 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e239f5a4d791c4dcd95f5c0fa13f07c6 = $(`<div id="html_e239f5a4d791c4dcd95f5c0fa13f07c6" style="width: 100.0%; height: 100.0%;">     <b>Lucknow</b><br>     Country: India<br>     State/Province: Uttar Pradesh<br>     Threat Index: 40.84<br>     Risk Level: Medium<br>     Rainfall: 1000 mm<br>     Temperature: 43 C<br>     Elevation: 123 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_7df1c86f0adf8351b2ec7a126cb6ff85.setContent(html_e239f5a4d791c4dcd95f5c0fa13f07c6);
+            
+        
+
+        marker_33bf50a48c7791fb5d22f9c977fe5f8c.bindPopup(popup_7df1c86f0adf8351b2ec7a126cb6ff85)
+        ;
+
+        
+    
+    
+            marker_33bf50a48c7791fb5d22f9c977fe5f8c.bindTooltip(
+                `<div>
+                     Lucknow, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_33bf50a48c7791fb5d22f9c977fe5f8c.setIcon(icon_607933c4928ca4c838c34d263b59b25c);
+            
+    
+            var marker_21d3d7e475af947f08b380e92dc5cf9e = L.marker(
+                [30.3165, 78.0322],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_0f84b7630f9f76333d83c4ed143bace1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0eac7e6a94a10066393f3bfca18ac453 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8597575dea6f393c0b270d69ae674bbd = $(`<div id="html_8597575dea6f393c0b270d69ae674bbd" style="width: 100.0%; height: 100.0%;">     <b>Dehradun</b><br>     Country: India<br>     State/Province: Uttarakhand<br>     Threat Index: 40.18<br>     Risk Level: Medium<br>     Rainfall: 2100 mm<br>     Temperature: 35 C<br>     Elevation: 435 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_0eac7e6a94a10066393f3bfca18ac453.setContent(html_8597575dea6f393c0b270d69ae674bbd);
+            
+        
+
+        marker_21d3d7e475af947f08b380e92dc5cf9e.bindPopup(popup_0eac7e6a94a10066393f3bfca18ac453)
+        ;
+
+        
+    
+    
+            marker_21d3d7e475af947f08b380e92dc5cf9e.bindTooltip(
+                `<div>
+                     Dehradun, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_21d3d7e475af947f08b380e92dc5cf9e.setIcon(icon_0f84b7630f9f76333d83c4ed143bace1);
+            
+    
+            var marker_13a2a8cfdda1cbe9b8c17a2aa04e99fe = L.marker(
+                [22.5726, 88.3639],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_101db5b95c47e6632c4c15adc7f0e2ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f3253ff29736bf11f33bca87e669cda = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e26e16131eb9ba5cbf1f8075a7408d3a = $(`<div id="html_e26e16131eb9ba5cbf1f8075a7408d3a" style="width: 100.0%; height: 100.0%;">     <b>Kolkata</b><br>     Country: India<br>     State/Province: West Bengal<br>     Threat Index: 33.08<br>     Risk Level: Medium<br>     Rainfall: 1600 mm<br>     Temperature: 36 C<br>     Elevation: 9 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_7f3253ff29736bf11f33bca87e669cda.setContent(html_e26e16131eb9ba5cbf1f8075a7408d3a);
+            
+        
+
+        marker_13a2a8cfdda1cbe9b8c17a2aa04e99fe.bindPopup(popup_7f3253ff29736bf11f33bca87e669cda)
+        ;
+
+        
+    
+    
+            marker_13a2a8cfdda1cbe9b8c17a2aa04e99fe.bindTooltip(
+                `<div>
+                     Kolkata, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_13a2a8cfdda1cbe9b8c17a2aa04e99fe.setIcon(icon_101db5b95c47e6632c4c15adc7f0e2ab);
+            
+    
+            var marker_925bf90d33c7fc8f63d121290957713d = L.marker(
+                [11.6234, 92.7265],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_8cf38574c58ebb0bc2e9b1e57adfc355 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f71c93317b520976732196379ae3af8b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_823fc3497d6ddf40259eb4dd99c61969 = $(`<div id="html_823fc3497d6ddf40259eb4dd99c61969" style="width: 100.0%; height: 100.0%;">     <b>Port Blair</b><br>     Country: India<br>     State/Province: Andaman and Nicobar Islands<br>     Threat Index: 40.09<br>     Risk Level: Medium<br>     Rainfall: 3000 mm<br>     Temperature: 31 C<br>     Elevation: 16 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_f71c93317b520976732196379ae3af8b.setContent(html_823fc3497d6ddf40259eb4dd99c61969);
+            
+        
+
+        marker_925bf90d33c7fc8f63d121290957713d.bindPopup(popup_f71c93317b520976732196379ae3af8b)
+        ;
+
+        
+    
+    
+            marker_925bf90d33c7fc8f63d121290957713d.bindTooltip(
+                `<div>
+                     Port Blair, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_925bf90d33c7fc8f63d121290957713d.setIcon(icon_8cf38574c58ebb0bc2e9b1e57adfc355);
+            
+    
+            var marker_afa3e18edf1277833db66ad84414169e = L.marker(
+                [30.7333, 76.7794],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_f641ad454fcab147eebe06c355c85326 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c2da85730d6bca3ae47a672a215f0a77 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5ec17275bf4ec14e13bd8914b3df2118 = $(`<div id="html_5ec17275bf4ec14e13bd8914b3df2118" style="width: 100.0%; height: 100.0%;">     <b>Chandigarh</b><br>     Country: India<br>     State/Province: Chandigarh<br>     Threat Index: 39.07<br>     Risk Level: Medium<br>     Rainfall: 1100 mm<br>     Temperature: 41 C<br>     Elevation: 321 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_c2da85730d6bca3ae47a672a215f0a77.setContent(html_5ec17275bf4ec14e13bd8914b3df2118);
+            
+        
+
+        marker_afa3e18edf1277833db66ad84414169e.bindPopup(popup_c2da85730d6bca3ae47a672a215f0a77)
+        ;
+
+        
+    
+    
+            marker_afa3e18edf1277833db66ad84414169e.bindTooltip(
+                `<div>
+                     Chandigarh, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_afa3e18edf1277833db66ad84414169e.setIcon(icon_f641ad454fcab147eebe06c355c85326);
+            
+    
+            var marker_4a4bde4ff4869a8fd46dd91e0a2b4be8 = L.marker(
+                [20.3974, 72.8328],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_8d39389253a3da5af753a300d9e71019 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_77f51647f1f6c54153548a7c355807d8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3aaede78a76b8a2b2247842a44d605e8 = $(`<div id="html_3aaede78a76b8a2b2247842a44d605e8" style="width: 100.0%; height: 100.0%;">     <b>Daman</b><br>     Country: India<br>     State/Province: Dadra and Nagar Haveli and Daman and Diu<br>     Threat Index: 33.26<br>     Risk Level: Medium<br>     Rainfall: 1900 mm<br>     Temperature: 34 C<br>     Elevation: 12 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_77f51647f1f6c54153548a7c355807d8.setContent(html_3aaede78a76b8a2b2247842a44d605e8);
+            
+        
+
+        marker_4a4bde4ff4869a8fd46dd91e0a2b4be8.bindPopup(popup_77f51647f1f6c54153548a7c355807d8)
+        ;
+
+        
+    
+    
+            marker_4a4bde4ff4869a8fd46dd91e0a2b4be8.bindTooltip(
+                `<div>
+                     Daman, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4a4bde4ff4869a8fd46dd91e0a2b4be8.setIcon(icon_8d39389253a3da5af753a300d9e71019);
+            
+    
+            var marker_655fdd751a219a5c7b64d88112411960 = L.marker(
+                [28.6139, 77.209],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_20bb2d71a396db4e1b83a883b5fd3b1b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8094c40862f512baf8f20fdfadec26b8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8c9179b3b472e779a5f1e652e20e6130 = $(`<div id="html_8c9179b3b472e779a5f1e652e20e6130" style="width: 100.0%; height: 100.0%;">     <b>New Delhi</b><br>     Country: India<br>     State/Province: Delhi<br>     Threat Index: 47.09<br>     Risk Level: Medium<br>     Rainfall: 800 mm<br>     Temperature: 44 C<br>     Elevation: 216 m<br>     Distance to River: 10 km     </div>`)[0];
+                popup_8094c40862f512baf8f20fdfadec26b8.setContent(html_8c9179b3b472e779a5f1e652e20e6130);
+            
+        
+
+        marker_655fdd751a219a5c7b64d88112411960.bindPopup(popup_8094c40862f512baf8f20fdfadec26b8)
+        ;
+
+        
+    
+    
+            marker_655fdd751a219a5c7b64d88112411960.bindTooltip(
+                `<div>
+                     New Delhi, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_655fdd751a219a5c7b64d88112411960.setIcon(icon_20bb2d71a396db4e1b83a883b5fd3b1b);
+            
+    
+            var marker_0dabc5edcf43dfc555dc859b0aaa40cb = L.marker(
+                [34.0837, 74.7973],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_0ece5d45eb45b2f81217967c56282e24 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8ab5a913c1d0cc410419f81ad7ba00db = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d7fd814771b2d7e8e44d663ccbe44898 = $(`<div id="html_d7fd814771b2d7e8e44d663ccbe44898" style="width: 100.0%; height: 100.0%;">     <b>Srinagar</b><br>     Country: India<br>     State/Province: Jammu and Kashmir<br>     Threat Index: 25.49<br>     Risk Level: Medium<br>     Rainfall: 700 mm<br>     Temperature: 30 C<br>     Elevation: 1585 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_8ab5a913c1d0cc410419f81ad7ba00db.setContent(html_d7fd814771b2d7e8e44d663ccbe44898);
+            
+        
+
+        marker_0dabc5edcf43dfc555dc859b0aaa40cb.bindPopup(popup_8ab5a913c1d0cc410419f81ad7ba00db)
+        ;
+
+        
+    
+    
+            marker_0dabc5edcf43dfc555dc859b0aaa40cb.bindTooltip(
+                `<div>
+                     Srinagar, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0dabc5edcf43dfc555dc859b0aaa40cb.setIcon(icon_0ece5d45eb45b2f81217967c56282e24);
+            
+    
+            var marker_5681408984e5d25fa7c8307fd095c6e6 = L.marker(
+                [32.7266, 74.857],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_bb47a7ea7487f9ab3c78f268a0067a88 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f55be188215eff085caa3aefa0da9734 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_283b448dd56793f1a884571accbd2d09 = $(`<div id="html_283b448dd56793f1a884571accbd2d09" style="width: 100.0%; height: 100.0%;">     <b>Jammu</b><br>     Country: India<br>     State/Province: Jammu and Kashmir<br>     Threat Index: 37.63<br>     Risk Level: Medium<br>     Rainfall: 1200 mm<br>     Temperature: 40 C<br>     Elevation: 327 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_f55be188215eff085caa3aefa0da9734.setContent(html_283b448dd56793f1a884571accbd2d09);
+            
+        
+
+        marker_5681408984e5d25fa7c8307fd095c6e6.bindPopup(popup_f55be188215eff085caa3aefa0da9734)
+        ;
+
+        
+    
+    
+            marker_5681408984e5d25fa7c8307fd095c6e6.bindTooltip(
+                `<div>
+                     Jammu, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5681408984e5d25fa7c8307fd095c6e6.setIcon(icon_bb47a7ea7487f9ab3c78f268a0067a88);
+            
+    
+            var marker_2ede07daaca2215ac25a686f1c410581 = L.marker(
+                [34.1526, 77.5771],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_ee172469cd1ae1d9f161fd569405e4f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cb6aa0f5423d4d4465e0996b653802ff = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d1015e544b078d8112de6adb647c19af = $(`<div id="html_d1015e544b078d8112de6adb647c19af" style="width: 100.0%; height: 100.0%;">     <b>Leh</b><br>     Country: India<br>     State/Province: Ladakh<br>     Threat Index: 28.12<br>     Risk Level: Medium<br>     Rainfall: 100 mm<br>     Temperature: 24 C<br>     Elevation: 3500 m<br>     Distance to River: 8 km     </div>`)[0];
+                popup_cb6aa0f5423d4d4465e0996b653802ff.setContent(html_d1015e544b078d8112de6adb647c19af);
+            
+        
+
+        marker_2ede07daaca2215ac25a686f1c410581.bindPopup(popup_cb6aa0f5423d4d4465e0996b653802ff)
+        ;
+
+        
+    
+    
+            marker_2ede07daaca2215ac25a686f1c410581.bindTooltip(
+                `<div>
+                     Leh, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2ede07daaca2215ac25a686f1c410581.setIcon(icon_ee172469cd1ae1d9f161fd569405e4f3);
+            
+    
+            var marker_fc7bb985a54f63f48185a487a36b6c0d = L.marker(
+                [10.5593, 72.6358],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_10b83a0e23b0b7ac0b8cba05a9430731 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7435fea435990aa1974409f5ab02f786 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3b0e850da1e0398508bfa89735bbc1ae = $(`<div id="html_3b0e850da1e0398508bfa89735bbc1ae" style="width: 100.0%; height: 100.0%;">     <b>Kavaratti</b><br>     Country: India<br>     State/Province: Lakshadweep<br>     Threat Index: 25.89<br>     Risk Level: Medium<br>     Rainfall: 1600 mm<br>     Temperature: 31 C<br>     Elevation: 1 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_7435fea435990aa1974409f5ab02f786.setContent(html_3b0e850da1e0398508bfa89735bbc1ae);
+            
+        
+
+        marker_fc7bb985a54f63f48185a487a36b6c0d.bindPopup(popup_7435fea435990aa1974409f5ab02f786)
+        ;
+
+        
+    
+    
+            marker_fc7bb985a54f63f48185a487a36b6c0d.bindTooltip(
+                `<div>
+                     Kavaratti, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fc7bb985a54f63f48185a487a36b6c0d.setIcon(icon_10b83a0e23b0b7ac0b8cba05a9430731);
+            
+    
+            var marker_3d2114ad6f8bbf85e765070a72447317 = L.marker(
+                [11.9416, 79.8083],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_2627a097edb4e36fa88a7c81e2b1ba02 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d48c34555e2a97cdbd7cf13d9e9a022e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e9bfa2af903a3d4b9b02b7e31d9f814f = $(`<div id="html_e9bfa2af903a3d4b9b02b7e31d9f814f" style="width: 100.0%; height: 100.0%;">     <b>Puducherry</b><br>     Country: India<br>     State/Province: Puducherry<br>     Threat Index: 31.07<br>     Risk Level: Medium<br>     Rainfall: 1300 mm<br>     Temperature: 36 C<br>     Elevation: 3 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_d48c34555e2a97cdbd7cf13d9e9a022e.setContent(html_e9bfa2af903a3d4b9b02b7e31d9f814f);
+            
+        
+
+        marker_3d2114ad6f8bbf85e765070a72447317.bindPopup(popup_d48c34555e2a97cdbd7cf13d9e9a022e)
+        ;
+
+        
+    
+    
+            marker_3d2114ad6f8bbf85e765070a72447317.bindTooltip(
+                `<div>
+                     Puducherry, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d2114ad6f8bbf85e765070a72447317.setIcon(icon_2627a097edb4e36fa88a7c81e2b1ba02);
+            
+    
+            var marker_b7e16ae223f9a76df81d94f4246fbf1b = L.marker(
+                [18.5204, 73.8567],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_4769f551ca706096150f24a661ff098e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f25b55ad49ab0d838183a94df4697850 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fa3b8eab925c5fd68a33a40778f6c0d1 = $(`<div id="html_fa3b8eab925c5fd68a33a40778f6c0d1" style="width: 100.0%; height: 100.0%;">     <b>Pune</b><br>     Country: India<br>     State/Province: Maharashtra<br>     Threat Index: 33.16<br>     Risk Level: Medium<br>     Rainfall: 700 mm<br>     Temperature: 38 C<br>     Elevation: 560 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_f25b55ad49ab0d838183a94df4697850.setContent(html_fa3b8eab925c5fd68a33a40778f6c0d1);
+            
+        
+
+        marker_b7e16ae223f9a76df81d94f4246fbf1b.bindPopup(popup_f25b55ad49ab0d838183a94df4697850)
+        ;
+
+        
+    
+    
+            marker_b7e16ae223f9a76df81d94f4246fbf1b.bindTooltip(
+                `<div>
+                     Pune, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b7e16ae223f9a76df81d94f4246fbf1b.setIcon(icon_4769f551ca706096150f24a661ff098e);
+            
+    
+            var marker_146da4cc9b0a7a35812958b319f96f82 = L.marker(
+                [21.1458, 79.0882],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_e939f5cf1d423a4253ab697418281f72 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_43cee91ab86eac579ab1490980b210af = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5bdf8e13f3802a847e67985b9e180718 = $(`<div id="html_5bdf8e13f3802a847e67985b9e180718" style="width: 100.0%; height: 100.0%;">     <b>Nagpur</b><br>     Country: India<br>     State/Province: Maharashtra<br>     Threat Index: 42.54<br>     Risk Level: Medium<br>     Rainfall: 1100 mm<br>     Temperature: 42 C<br>     Elevation: 310 m<br>     Distance to River: 5 km     </div>`)[0];
+                popup_43cee91ab86eac579ab1490980b210af.setContent(html_5bdf8e13f3802a847e67985b9e180718);
+            
+        
+
+        marker_146da4cc9b0a7a35812958b319f96f82.bindPopup(popup_43cee91ab86eac579ab1490980b210af)
+        ;
+
+        
+    
+    
+            marker_146da4cc9b0a7a35812958b319f96f82.bindTooltip(
+                `<div>
+                     Nagpur, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_146da4cc9b0a7a35812958b319f96f82.setIcon(icon_e939f5cf1d423a4253ab697418281f72);
+            
+    
+            var marker_b6b6ccbd316d7b8b269c073379b46c97 = L.marker(
+                [23.0225, 72.5714],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_0c9f29c2407efb12fdea2105db7a4ad7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_167dc222863d036bdd22fafc8644fe5d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_17d736e5a08a84a0ea88f88c385c3823 = $(`<div id="html_17d736e5a08a84a0ea88f88c385c3823" style="width: 100.0%; height: 100.0%;">     <b>Ahmedabad</b><br>     Country: India<br>     State/Province: Gujarat<br>     Threat Index: 37.74<br>     Risk Level: Medium<br>     Rainfall: 800 mm<br>     Temperature: 44 C<br>     Elevation: 53 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_167dc222863d036bdd22fafc8644fe5d.setContent(html_17d736e5a08a84a0ea88f88c385c3823);
+            
+        
+
+        marker_b6b6ccbd316d7b8b269c073379b46c97.bindPopup(popup_167dc222863d036bdd22fafc8644fe5d)
+        ;
+
+        
+    
+    
+            marker_b6b6ccbd316d7b8b269c073379b46c97.bindTooltip(
+                `<div>
+                     Ahmedabad, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b6b6ccbd316d7b8b269c073379b46c97.setIcon(icon_0c9f29c2407efb12fdea2105db7a4ad7);
+            
+    
+            var marker_bd73009ba9144c6db9342d25f30a0fd1 = L.marker(
+                [21.1702, 72.8311],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_a0941c5eadf2d9e20d01c0d712e240e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad44ed777b32c928b3f9eb962fe2f031 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ed304b47a965aa93d06e5a6dc4ad0ff2 = $(`<div id="html_ed304b47a965aa93d06e5a6dc4ad0ff2" style="width: 100.0%; height: 100.0%;">     <b>Surat</b><br>     Country: India<br>     State/Province: Gujarat<br>     Threat Index: 34.78<br>     Risk Level: Medium<br>     Rainfall: 1200 mm<br>     Temperature: 40 C<br>     Elevation: 13 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_ad44ed777b32c928b3f9eb962fe2f031.setContent(html_ed304b47a965aa93d06e5a6dc4ad0ff2);
+            
+        
+
+        marker_bd73009ba9144c6db9342d25f30a0fd1.bindPopup(popup_ad44ed777b32c928b3f9eb962fe2f031)
+        ;
+
+        
+    
+    
+            marker_bd73009ba9144c6db9342d25f30a0fd1.bindTooltip(
+                `<div>
+                     Surat, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bd73009ba9144c6db9342d25f30a0fd1.setIcon(icon_a0941c5eadf2d9e20d01c0d712e240e9);
+            
+    
+            var marker_ee2a63cf445597a138b3c891d6173ac0 = L.marker(
+                [24.5854, 73.7125],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_e17118fd673c2ebc57dfcaf6930305fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_875218264130d6528e3b3e2e672ddc4d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9a8d37168d4f5810cb72617ce3ae43ca = $(`<div id="html_9a8d37168d4f5810cb72617ce3ae43ca" style="width: 100.0%; height: 100.0%;">     <b>Udaipur</b><br>     Country: India<br>     State/Province: Rajasthan<br>     Threat Index: 37.17<br>     Risk Level: Medium<br>     Rainfall: 650 mm<br>     Temperature: 41 C<br>     Elevation: 600 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_875218264130d6528e3b3e2e672ddc4d.setContent(html_9a8d37168d4f5810cb72617ce3ae43ca);
+            
+        
+
+        marker_ee2a63cf445597a138b3c891d6173ac0.bindPopup(popup_875218264130d6528e3b3e2e672ddc4d)
+        ;
+
+        
+    
+    
+            marker_ee2a63cf445597a138b3c891d6173ac0.bindTooltip(
+                `<div>
+                     Udaipur, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ee2a63cf445597a138b3c891d6173ac0.setIcon(icon_e17118fd673c2ebc57dfcaf6930305fb);
+            
+    
+            var marker_eec4ecc0e33b68ef4534fecb0ad8ffb7 = L.marker(
+                [26.4499, 80.3319],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_b6a4ac118fab0f2dd0bf0568b74be8ce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_be87ed7ba89409f5561e272edb62ccd6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2db74d9225815d4231d378aadc073fda = $(`<div id="html_2db74d9225815d4231d378aadc073fda" style="width: 100.0%; height: 100.0%;">     <b>Kanpur</b><br>     Country: India<br>     State/Province: Uttar Pradesh<br>     Threat Index: 42.75<br>     Risk Level: Medium<br>     Rainfall: 800 mm<br>     Temperature: 45 C<br>     Elevation: 126 m<br>     Distance to River: 5 km     </div>`)[0];
+                popup_be87ed7ba89409f5561e272edb62ccd6.setContent(html_2db74d9225815d4231d378aadc073fda);
+            
+        
+
+        marker_eec4ecc0e33b68ef4534fecb0ad8ffb7.bindPopup(popup_be87ed7ba89409f5561e272edb62ccd6)
+        ;
+
+        
+    
+    
+            marker_eec4ecc0e33b68ef4534fecb0ad8ffb7.bindTooltip(
+                `<div>
+                     Kanpur, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eec4ecc0e33b68ef4534fecb0ad8ffb7.setIcon(icon_b6a4ac118fab0f2dd0bf0568b74be8ce);
+            
+    
+            var marker_bcdad58e2524c449d918d341ecb66294 = L.marker(
+                [25.3176, 82.9739],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_881f297c4bf8c03c0c21aff113afd12f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_86848f88f0f5fdca675d9e643bb7261a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_122120b63083b9ec271833278e7b2f52 = $(`<div id="html_122120b63083b9ec271833278e7b2f52" style="width: 100.0%; height: 100.0%;">     <b>Varanasi</b><br>     Country: India<br>     State/Province: Uttar Pradesh<br>     Threat Index: 37.02<br>     Risk Level: Medium<br>     Rainfall: 1100 mm<br>     Temperature: 42 C<br>     Elevation: 81 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_86848f88f0f5fdca675d9e643bb7261a.setContent(html_122120b63083b9ec271833278e7b2f52);
+            
+        
+
+        marker_bcdad58e2524c449d918d341ecb66294.bindPopup(popup_86848f88f0f5fdca675d9e643bb7261a)
+        ;
+
+        
+    
+    
+            marker_bcdad58e2524c449d918d341ecb66294.bindTooltip(
+                `<div>
+                     Varanasi, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bcdad58e2524c449d918d341ecb66294.setIcon(icon_881f297c4bf8c03c0c21aff113afd12f);
+            
+    
+            var marker_7d93af44689b61803f9a6fd75a67e53d = L.marker(
+                [27.1767, 78.0081],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_c5d7716c10e294b23faddb23cc35627e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5698bc9fbadaeb9f55ea966b2457ed72 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b519d376a8b11ddb63f6d79e97817e78 = $(`<div id="html_b519d376a8b11ddb63f6d79e97817e78" style="width: 100.0%; height: 100.0%;">     <b>Agra</b><br>     Country: India<br>     State/Province: Uttar Pradesh<br>     Threat Index: 37.41<br>     Risk Level: Medium<br>     Rainfall: 700 mm<br>     Temperature: 44 C<br>     Elevation: 171 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_5698bc9fbadaeb9f55ea966b2457ed72.setContent(html_b519d376a8b11ddb63f6d79e97817e78);
+            
+        
+
+        marker_7d93af44689b61803f9a6fd75a67e53d.bindPopup(popup_5698bc9fbadaeb9f55ea966b2457ed72)
+        ;
+
+        
+    
+    
+            marker_7d93af44689b61803f9a6fd75a67e53d.bindTooltip(
+                `<div>
+                     Agra, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7d93af44689b61803f9a6fd75a67e53d.setIcon(icon_c5d7716c10e294b23faddb23cc35627e);
+            
+    
+            var marker_1caa700a73dd82e27932743dd0b54052 = L.marker(
+                [11.0168, 76.9558],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_3a0d668e7ecabd020c26d1d3ef2a2ea6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_56287d6a6142759e47357b4a4aefe04f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b8e94ecf144f41c34064282334f6ab7f = $(`<div id="html_b8e94ecf144f41c34064282334f6ab7f" style="width: 100.0%; height: 100.0%;">     <b>Coimbatore</b><br>     Country: India<br>     State/Province: Tamil Nadu<br>     Threat Index: 30.51<br>     Risk Level: Medium<br>     Rainfall: 700 mm<br>     Temperature: 36 C<br>     Elevation: 411 m<br>     Distance to River: 5 km     </div>`)[0];
+                popup_56287d6a6142759e47357b4a4aefe04f.setContent(html_b8e94ecf144f41c34064282334f6ab7f);
+            
+        
+
+        marker_1caa700a73dd82e27932743dd0b54052.bindPopup(popup_56287d6a6142759e47357b4a4aefe04f)
+        ;
+
+        
+    
+    
+            marker_1caa700a73dd82e27932743dd0b54052.bindTooltip(
+                `<div>
+                     Coimbatore, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1caa700a73dd82e27932743dd0b54052.setIcon(icon_3a0d668e7ecabd020c26d1d3ef2a2ea6);
+            
+    
+            var marker_85c1773a7199fe3a193927b848e2aaf8 = L.marker(
+                [9.9312, 76.2673],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_c7057daaa75256a75575c9306e860a0c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d49f72c52994d220052436302b7446e7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cbd28dbf7da884f0700a9b350c150c1e = $(`<div id="html_cbd28dbf7da884f0700a9b350c150c1e" style="width: 100.0%; height: 100.0%;">     <b>Kochi</b><br>     Country: India<br>     State/Province: Kerala<br>     Threat Index: 42.86<br>     Risk Level: Medium<br>     Rainfall: 3000 mm<br>     Temperature: 33 C<br>     Elevation: 0 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_d49f72c52994d220052436302b7446e7.setContent(html_cbd28dbf7da884f0700a9b350c150c1e);
+            
+        
+
+        marker_85c1773a7199fe3a193927b848e2aaf8.bindPopup(popup_d49f72c52994d220052436302b7446e7)
+        ;
+
+        
+    
+    
+            marker_85c1773a7199fe3a193927b848e2aaf8.bindTooltip(
+                `<div>
+                     Kochi, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_85c1773a7199fe3a193927b848e2aaf8.setIcon(icon_c7057daaa75256a75575c9306e860a0c);
+            
+    
+            var marker_25d58694c94b6f391e7bd8ee1e5b1936 = L.marker(
+                [12.2958, 76.6394],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_3481d55395cac9599e8aa68c65e08e0b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08f8f7317acd87e9e571a8d900e2d459 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f478c1dd497825b4609dfcd3d2769345 = $(`<div id="html_f478c1dd497825b4609dfcd3d2769345" style="width: 100.0%; height: 100.0%;">     <b>Mysuru</b><br>     Country: India<br>     State/Province: Karnataka<br>     Threat Index: 29.66<br>     Risk Level: Medium<br>     Rainfall: 800 mm<br>     Temperature: 34 C<br>     Elevation: 770 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_08f8f7317acd87e9e571a8d900e2d459.setContent(html_f478c1dd497825b4609dfcd3d2769345);
+            
+        
+
+        marker_25d58694c94b6f391e7bd8ee1e5b1936.bindPopup(popup_08f8f7317acd87e9e571a8d900e2d459)
+        ;
+
+        
+    
+    
+            marker_25d58694c94b6f391e7bd8ee1e5b1936.bindTooltip(
+                `<div>
+                     Mysuru, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_25d58694c94b6f391e7bd8ee1e5b1936.setIcon(icon_3481d55395cac9599e8aa68c65e08e0b);
+            
+    
+            var marker_57ccb2b4ac200fa4dd12ee9e24b70ca3 = L.marker(
+                [17.6868, 83.2185],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_5d6ebe0d187ce4e43ab640737047c343 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d78602b89a2f931a7ef2fd6ec71dc04 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7f9ec51bcaba32faba4f20c1bef8aa99 = $(`<div id="html_7f9ec51bcaba32faba4f20c1bef8aa99" style="width: 100.0%; height: 100.0%;">     <b>Visakhapatnam</b><br>     Country: India<br>     State/Province: Andhra Pradesh<br>     Threat Index: 28.24<br>     Risk Level: Medium<br>     Rainfall: 1100 mm<br>     Temperature: 36 C<br>     Elevation: 45 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_7d78602b89a2f931a7ef2fd6ec71dc04.setContent(html_7f9ec51bcaba32faba4f20c1bef8aa99);
+            
+        
+
+        marker_57ccb2b4ac200fa4dd12ee9e24b70ca3.bindPopup(popup_7d78602b89a2f931a7ef2fd6ec71dc04)
+        ;
+
+        
+    
+    
+            marker_57ccb2b4ac200fa4dd12ee9e24b70ca3.bindTooltip(
+                `<div>
+                     Visakhapatnam, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_57ccb2b4ac200fa4dd12ee9e24b70ca3.setIcon(icon_5d6ebe0d187ce4e43ab640737047c343);
+            
+    
+            var marker_d8b90b00ac4d1e0c10366646d5550e42 = L.marker(
+                [22.7196, 75.8577],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_79570cbe0b3fa176a54e1c393df309f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_299b458251773dc6e01283626197eb86 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ecf6e244a845fb283542a83f17efccb0 = $(`<div id="html_ecf6e244a845fb283542a83f17efccb0" style="width: 100.0%; height: 100.0%;">     <b>Indore</b><br>     Country: India<br>     State/Province: Madhya Pradesh<br>     Threat Index: 39.93<br>     Risk Level: Medium<br>     Rainfall: 950 mm<br>     Temperature: 41 C<br>     Elevation: 553 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_299b458251773dc6e01283626197eb86.setContent(html_ecf6e244a845fb283542a83f17efccb0);
+            
+        
+
+        marker_d8b90b00ac4d1e0c10366646d5550e42.bindPopup(popup_299b458251773dc6e01283626197eb86)
+        ;
+
+        
+    
+    
+            marker_d8b90b00ac4d1e0c10366646d5550e42.bindTooltip(
+                `<div>
+                     Indore, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d8b90b00ac4d1e0c10366646d5550e42.setIcon(icon_79570cbe0b3fa176a54e1c393df309f3);
+            
+    
+            var marker_4eb8dbb1a9c5304112c744d6d20ab6a8 = L.marker(
+                [26.1445, 91.7362],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_305fb443c6e62c974ebca7154513e077 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_59493fff4053149bd0363e8d4e2cb2bd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ac42227ab97dc9a9d49d43bab1f7750b = $(`<div id="html_ac42227ab97dc9a9d49d43bab1f7750b" style="width: 100.0%; height: 100.0%;">     <b>Guwahati</b><br>     Country: India<br>     State/Province: Assam<br>     Threat Index: 32.47<br>     Risk Level: Medium<br>     Rainfall: 1800 mm<br>     Temperature: 34 C<br>     Elevation: 50 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_59493fff4053149bd0363e8d4e2cb2bd.setContent(html_ac42227ab97dc9a9d49d43bab1f7750b);
+            
+        
+
+        marker_4eb8dbb1a9c5304112c744d6d20ab6a8.bindPopup(popup_59493fff4053149bd0363e8d4e2cb2bd)
+        ;
+
+        
+    
+    
+            marker_4eb8dbb1a9c5304112c744d6d20ab6a8.bindTooltip(
+                `<div>
+                     Guwahati, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4eb8dbb1a9c5304112c744d6d20ab6a8.setIcon(icon_305fb443c6e62c974ebca7154513e077);
+            
+    
+            var marker_c81acfcc4e589f1af12ea3c2bdd46b08 = L.marker(
+                [27.041, 88.2663],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_8199f12e1fafb3767ab1b1e75da1927a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_03b41ccce48257c81f9e96148bf026bc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_032f0b1353223f0798e8a167dfd35dce = $(`<div id="html_032f0b1353223f0798e8a167dfd35dce" style="width: 100.0%; height: 100.0%;">     <b>Darjeeling</b><br>     Country: India<br>     State/Province: West Bengal<br>     Threat Index: 44.83<br>     Risk Level: Medium<br>     Rainfall: 3000 mm<br>     Temperature: 24 C<br>     Elevation: 2042 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_03b41ccce48257c81f9e96148bf026bc.setContent(html_032f0b1353223f0798e8a167dfd35dce);
+            
+        
+
+        marker_c81acfcc4e589f1af12ea3c2bdd46b08.bindPopup(popup_03b41ccce48257c81f9e96148bf026bc)
+        ;
+
+        
+    
+    
+            marker_c81acfcc4e589f1af12ea3c2bdd46b08.bindTooltip(
+                `<div>
+                     Darjeeling, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c81acfcc4e589f1af12ea3c2bdd46b08.setIcon(icon_8199f12e1fafb3767ab1b1e75da1927a);
+            
+    
+            var marker_ba8480a1caceab03ad0bbb0456195153 = L.marker(
+                [26.2389, 73.0243],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_a59159743b55b822020e9d0cf9afa540 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_070f9e5fd8a427cd9e583e71a7dfba89 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_10428de090fa90a04723accbeec9e901 = $(`<div id="html_10428de090fa90a04723accbeec9e901" style="width: 100.0%; height: 100.0%;">     <b>Jodhpur</b><br>     Country: India<br>     State/Province: Rajasthan<br>     Threat Index: 42.47<br>     Risk Level: Medium<br>     Rainfall: 400 mm<br>     Temperature: 45 C<br>     Elevation: 231 m<br>     Distance to River: 8 km     </div>`)[0];
+                popup_070f9e5fd8a427cd9e583e71a7dfba89.setContent(html_10428de090fa90a04723accbeec9e901);
+            
+        
+
+        marker_ba8480a1caceab03ad0bbb0456195153.bindPopup(popup_070f9e5fd8a427cd9e583e71a7dfba89)
+        ;
+
+        
+    
+    
+            marker_ba8480a1caceab03ad0bbb0456195153.bindTooltip(
+                `<div>
+                     Jodhpur, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ba8480a1caceab03ad0bbb0456195153.setIcon(icon_a59159743b55b822020e9d0cf9afa540);
+            
+    
+            var marker_f0b86a15e2defae7f2a02f4a1242c806 = L.marker(
+                [26.2183, 78.1828],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_7bab6d3edfb589a948fae5c80b3f3f66 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b6cb1739c22daa82b8c27f56040a7bc7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fd37f19fe1ca64688060f6de9e569732 = $(`<div id="html_fd37f19fe1ca64688060f6de9e569732" style="width: 100.0%; height: 100.0%;">     <b>Gwalior</b><br>     Country: India<br>     State/Province: Madhya Pradesh<br>     Threat Index: 40.75<br>     Risk Level: Medium<br>     Rainfall: 800 mm<br>     Temperature: 44 C<br>     Elevation: 211 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_b6cb1739c22daa82b8c27f56040a7bc7.setContent(html_fd37f19fe1ca64688060f6de9e569732);
+            
+        
+
+        marker_f0b86a15e2defae7f2a02f4a1242c806.bindPopup(popup_b6cb1739c22daa82b8c27f56040a7bc7)
+        ;
+
+        
+    
+    
+            marker_f0b86a15e2defae7f2a02f4a1242c806.bindTooltip(
+                `<div>
+                     Gwalior, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f0b86a15e2defae7f2a02f4a1242c806.setIcon(icon_7bab6d3edfb589a948fae5c80b3f3f66);
+            
+    
+            var marker_eacb618fedd8eef4a5e7abd2d486d95c = L.marker(
+                [20.4625, 85.883],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_3180c97776820368ec2a3d22b3824bad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1cca1603f1c69d6517e1d3bc4929c12d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1f43a0f937ad68a2344a53e8020f1f5a = $(`<div id="html_1f43a0f937ad68a2344a53e8020f1f5a" style="width: 100.0%; height: 100.0%;">     <b>Cuttack</b><br>     Country: India<br>     State/Province: Odisha<br>     Threat Index: 35.08<br>     Risk Level: Medium<br>     Rainfall: 1500 mm<br>     Temperature: 38 C<br>     Elevation: 36 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_1cca1603f1c69d6517e1d3bc4929c12d.setContent(html_1f43a0f937ad68a2344a53e8020f1f5a);
+            
+        
+
+        marker_eacb618fedd8eef4a5e7abd2d486d95c.bindPopup(popup_1cca1603f1c69d6517e1d3bc4929c12d)
+        ;
+
+        
+    
+    
+            marker_eacb618fedd8eef4a5e7abd2d486d95c.bindTooltip(
+                `<div>
+                     Cuttack, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eacb618fedd8eef4a5e7abd2d486d95c.setIcon(icon_3180c97776820368ec2a3d22b3824bad);
+            
+    
+            var marker_3671898ca29ecf3539dfd0a230f836f8 = L.marker(
+                [24.7914, 85.0002],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_62b71cb51a6017ae89e7367907259b70 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a2430c1461d51a54c36b1e05295b9313 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4b1b837223182645df3577dd8c353143 = $(`<div id="html_4b1b837223182645df3577dd8c353143" style="width: 100.0%; height: 100.0%;">     <b>Gaya</b><br>     Country: India<br>     State/Province: Bihar<br>     Threat Index: 38.29<br>     Risk Level: Medium<br>     Rainfall: 1000 mm<br>     Temperature: 42 C<br>     Elevation: 111 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_a2430c1461d51a54c36b1e05295b9313.setContent(html_4b1b837223182645df3577dd8c353143);
+            
+        
+
+        marker_3671898ca29ecf3539dfd0a230f836f8.bindPopup(popup_a2430c1461d51a54c36b1e05295b9313)
+        ;
+
+        
+    
+    
+            marker_3671898ca29ecf3539dfd0a230f836f8.bindTooltip(
+                `<div>
+                     Gaya, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3671898ca29ecf3539dfd0a230f836f8.setIcon(icon_62b71cb51a6017ae89e7367907259b70);
+            
+    
+            var marker_fe6a35ba3727abd465517bcce7dcd1ab = L.marker(
+                [15.2832, 73.9862],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_6f2fe3017485c9a118c56e021ad704df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ea8b765559ffecc9120628835eb2dcb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2017d84e1742e62f8c36dadc93a2ad2b = $(`<div id="html_2017d84e1742e62f8c36dadc93a2ad2b" style="width: 100.0%; height: 100.0%;">     <b>Margao</b><br>     Country: India<br>     State/Province: Goa<br>     Threat Index: 41.32<br>     Risk Level: Medium<br>     Rainfall: 2700 mm<br>     Temperature: 34 C<br>     Elevation: 10 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_9ea8b765559ffecc9120628835eb2dcb.setContent(html_2017d84e1742e62f8c36dadc93a2ad2b);
+            
+        
+
+        marker_fe6a35ba3727abd465517bcce7dcd1ab.bindPopup(popup_9ea8b765559ffecc9120628835eb2dcb)
+        ;
+
+        
+    
+    
+            marker_fe6a35ba3727abd465517bcce7dcd1ab.bindTooltip(
+                `<div>
+                     Margao, India: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fe6a35ba3727abd465517bcce7dcd1ab.setIcon(icon_6f2fe3017485c9a118c56e021ad704df);
+            
+    
+            var marker_f9cfea7afeed7cdadc18c6e73be011eb = L.marker(
+                [34.0522, -118.2437],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_17660aa1536fd8e81fba6de83fd7808a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6b4571d2cf1768c9d62285ae01ae6c61 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_745e8567d24d6b82be9ef61fb56b1a45 = $(`<div id="html_745e8567d24d6b82be9ef61fb56b1a45" style="width: 100.0%; height: 100.0%;">     <b>Los Angeles</b><br>     Country: United States<br>     State/Province: California<br>     Threat Index: 39.7<br>     Risk Level: Medium<br>     Rainfall: 380 mm<br>     Temperature: 35 C<br>     Elevation: 71 m<br>     Distance to River: 20 km     </div>`)[0];
+                popup_6b4571d2cf1768c9d62285ae01ae6c61.setContent(html_745e8567d24d6b82be9ef61fb56b1a45);
+            
+        
+
+        marker_f9cfea7afeed7cdadc18c6e73be011eb.bindPopup(popup_6b4571d2cf1768c9d62285ae01ae6c61)
+        ;
+
+        
+    
+    
+            marker_f9cfea7afeed7cdadc18c6e73be011eb.bindTooltip(
+                `<div>
+                     Los Angeles, United States: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f9cfea7afeed7cdadc18c6e73be011eb.setIcon(icon_17660aa1536fd8e81fba6de83fd7808a);
+            
+    
+            var marker_403e295c1d311b06d63626ab36d2541b = L.marker(
+                [40.7128, -74.006],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_ceef6755b700abb3b69fe5ef046e5b32 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_041b71a081c1fcdefe9832f8e371bb72 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_368fcac9048c1965582c9f1cad33f303 = $(`<div id="html_368fcac9048c1965582c9f1cad33f303" style="width: 100.0%; height: 100.0%;">     <b>New York City</b><br>     Country: United States<br>     State/Province: New York<br>     Threat Index: 26.19<br>     Risk Level: Medium<br>     Rainfall: 1200 mm<br>     Temperature: 34 C<br>     Elevation: 10 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_041b71a081c1fcdefe9832f8e371bb72.setContent(html_368fcac9048c1965582c9f1cad33f303);
+            
+        
+
+        marker_403e295c1d311b06d63626ab36d2541b.bindPopup(popup_041b71a081c1fcdefe9832f8e371bb72)
+        ;
+
+        
+    
+    
+            marker_403e295c1d311b06d63626ab36d2541b.bindTooltip(
+                `<div>
+                     New York City, United States: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_403e295c1d311b06d63626ab36d2541b.setIcon(icon_ceef6755b700abb3b69fe5ef046e5b32);
+            
+    
+            var marker_b2fa270cd465c7f80d1b600a96942a80 = L.marker(
+                [41.8781, -87.6298],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_b9b33fa4f31f790b42a86cb93e2100aa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_df03bd4941f3916efc35ae77e01cbe98 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_12dbc3b1d193672b135640263a31f47f = $(`<div id="html_12dbc3b1d193672b135640263a31f47f" style="width: 100.0%; height: 100.0%;">     <b>Chicago</b><br>     Country: United States<br>     State/Province: Illinois<br>     Threat Index: 23.72<br>     Risk Level: Low<br>     Rainfall: 1000 mm<br>     Temperature: 33 C<br>     Elevation: 181 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_df03bd4941f3916efc35ae77e01cbe98.setContent(html_12dbc3b1d193672b135640263a31f47f);
+            
+        
+
+        marker_b2fa270cd465c7f80d1b600a96942a80.bindPopup(popup_df03bd4941f3916efc35ae77e01cbe98)
+        ;
+
+        
+    
+    
+            marker_b2fa270cd465c7f80d1b600a96942a80.bindTooltip(
+                `<div>
+                     Chicago, United States: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b2fa270cd465c7f80d1b600a96942a80.setIcon(icon_b9b33fa4f31f790b42a86cb93e2100aa);
+            
+    
+            var marker_4244439d1ca29090dc837fdd1472d082 = L.marker(
+                [25.7617, -80.1918],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_c25a82f4c0368913fc5456ee7ef396e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4808babfa094a2270906ea0efe7e2b4c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8cdca08db4aedc3e263b5b1763d90c95 = $(`<div id="html_8cdca08db4aedc3e263b5b1763d90c95" style="width: 100.0%; height: 100.0%;">     <b>Miami</b><br>     Country: United States<br>     State/Province: Florida<br>     Threat Index: 31.23<br>     Risk Level: Medium<br>     Rainfall: 1600 mm<br>     Temperature: 34 C<br>     Elevation: 2 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_4808babfa094a2270906ea0efe7e2b4c.setContent(html_8cdca08db4aedc3e263b5b1763d90c95);
+            
+        
+
+        marker_4244439d1ca29090dc837fdd1472d082.bindPopup(popup_4808babfa094a2270906ea0efe7e2b4c)
+        ;
+
+        
+    
+    
+            marker_4244439d1ca29090dc837fdd1472d082.bindTooltip(
+                `<div>
+                     Miami, United States: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4244439d1ca29090dc837fdd1472d082.setIcon(icon_c25a82f4c0368913fc5456ee7ef396e9);
+            
+    
+            var marker_4805595cac1a18dd982632ce17092cb4 = L.marker(
+                [36.1699, -115.1398],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_162d382460263f9242b7d9cf4131c0a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f3f85a78ab361dd37159b1a4849418e9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d2f6ec9c30a3b7e413a3790ceed7b765 = $(`<div id="html_d2f6ec9c30a3b7e413a3790ceed7b765" style="width: 100.0%; height: 100.0%;">     <b>Las Vegas</b><br>     Country: United States<br>     State/Province: Nevada<br>     Threat Index: 43.06<br>     Risk Level: Medium<br>     Rainfall: 110 mm<br>     Temperature: 43 C<br>     Elevation: 610 m<br>     Distance to River: 12 km     </div>`)[0];
+                popup_f3f85a78ab361dd37159b1a4849418e9.setContent(html_d2f6ec9c30a3b7e413a3790ceed7b765);
+            
+        
+
+        marker_4805595cac1a18dd982632ce17092cb4.bindPopup(popup_f3f85a78ab361dd37159b1a4849418e9)
+        ;
+
+        
+    
+    
+            marker_4805595cac1a18dd982632ce17092cb4.bindTooltip(
+                `<div>
+                     Las Vegas, United States: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4805595cac1a18dd982632ce17092cb4.setIcon(icon_162d382460263f9242b7d9cf4131c0a1);
+            
+    
+            var marker_50467e06512db467b660df9f0af9e520 = L.marker(
+                [47.6062, -122.3321],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_4a10f9a5ef2e5342c7a88505145e161b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_defb2ea2ac2fadf66264db2d1ba652fc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0c7ccbac07e9a546f1501c0daea17036 = $(`<div id="html_0c7ccbac07e9a546f1501c0daea17036" style="width: 100.0%; height: 100.0%;">     <b>Seattle</b><br>     Country: United States<br>     State/Province: Washington<br>     Threat Index: 19.25<br>     Risk Level: Low<br>     Rainfall: 950 mm<br>     Temperature: 30 C<br>     Elevation: 52 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_defb2ea2ac2fadf66264db2d1ba652fc.setContent(html_0c7ccbac07e9a546f1501c0daea17036);
+            
+        
+
+        marker_50467e06512db467b660df9f0af9e520.bindPopup(popup_defb2ea2ac2fadf66264db2d1ba652fc)
+        ;
+
+        
+    
+    
+            marker_50467e06512db467b660df9f0af9e520.bindTooltip(
+                `<div>
+                     Seattle, United States: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_50467e06512db467b660df9f0af9e520.setIcon(icon_4a10f9a5ef2e5342c7a88505145e161b);
+            
+    
+            var marker_f1ea485cf43adadd1c5f6147b5adfd60 = L.marker(
+                [43.6532, -79.3832],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_f440ed4d26b8f3a2b4f5143d10932bda = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a36982b78f72cc7fe934fb0f5ebd44eb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2bf4ff3b96342187d26792e55689e3ab = $(`<div id="html_2bf4ff3b96342187d26792e55689e3ab" style="width: 100.0%; height: 100.0%;">     <b>Toronto</b><br>     Country: Canada<br>     State/Province: Ontario<br>     Threat Index: 17.12<br>     Risk Level: Low<br>     Rainfall: 830 mm<br>     Temperature: 30 C<br>     Elevation: 76 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_a36982b78f72cc7fe934fb0f5ebd44eb.setContent(html_2bf4ff3b96342187d26792e55689e3ab);
+            
+        
+
+        marker_f1ea485cf43adadd1c5f6147b5adfd60.bindPopup(popup_a36982b78f72cc7fe934fb0f5ebd44eb)
+        ;
+
+        
+    
+    
+            marker_f1ea485cf43adadd1c5f6147b5adfd60.bindTooltip(
+                `<div>
+                     Toronto, Canada: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f1ea485cf43adadd1c5f6147b5adfd60.setIcon(icon_f440ed4d26b8f3a2b4f5143d10932bda);
+            
+    
+            var marker_a1102a4c2aa39db62003d4865f86498b = L.marker(
+                [49.2827, -123.1207],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_6dfdf8e53f1fdeb6945bb0b42ce5c8e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b441f7fac60531bad750d17c4410caa3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_33563367f9fbedfe3f07d44b089a3071 = $(`<div id="html_33563367f9fbedfe3f07d44b089a3071" style="width: 100.0%; height: 100.0%;">     <b>Vancouver</b><br>     Country: Canada<br>     State/Province: British Columbia<br>     Threat Index: 17.57<br>     Risk Level: Low<br>     Rainfall: 1200 mm<br>     Temperature: 28 C<br>     Elevation: 2 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_b441f7fac60531bad750d17c4410caa3.setContent(html_33563367f9fbedfe3f07d44b089a3071);
+            
+        
+
+        marker_a1102a4c2aa39db62003d4865f86498b.bindPopup(popup_b441f7fac60531bad750d17c4410caa3)
+        ;
+
+        
+    
+    
+            marker_a1102a4c2aa39db62003d4865f86498b.bindTooltip(
+                `<div>
+                     Vancouver, Canada: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a1102a4c2aa39db62003d4865f86498b.setIcon(icon_6dfdf8e53f1fdeb6945bb0b42ce5c8e9);
+            
+    
+            var marker_885547962a054864934e96a9b379cb04 = L.marker(
+                [51.5074, -0.1278],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_7b08f9e877612b5e7abd11ec22b80ad4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e0282cb20ec47b441717240b45b96453 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_274911b93e5ec1d96c6f4a88179b45d8 = $(`<div id="html_274911b93e5ec1d96c6f4a88179b45d8" style="width: 100.0%; height: 100.0%;">     <b>London</b><br>     Country: United Kingdom<br>     State/Province: England<br>     Threat Index: 14.63<br>     Risk Level: Low<br>     Rainfall: 620 mm<br>     Temperature: 30 C<br>     Elevation: 11 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_e0282cb20ec47b441717240b45b96453.setContent(html_274911b93e5ec1d96c6f4a88179b45d8);
+            
+        
+
+        marker_885547962a054864934e96a9b379cb04.bindPopup(popup_e0282cb20ec47b441717240b45b96453)
+        ;
+
+        
+    
+    
+            marker_885547962a054864934e96a9b379cb04.bindTooltip(
+                `<div>
+                     London, United Kingdom: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_885547962a054864934e96a9b379cb04.setIcon(icon_7b08f9e877612b5e7abd11ec22b80ad4);
+            
+    
+            var marker_ef1791e7ef862213ae9272d49a3072f9 = L.marker(
+                [48.8566, 2.3522],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_91f4cef40c966356f602792e8e230730 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f256fb05b8fe0fa77bd486f6b3f1f0a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9d69b73864d43eae1b0f3bde95e752d4 = $(`<div id="html_9d69b73864d43eae1b0f3bde95e752d4" style="width: 100.0%; height: 100.0%;">     <b>Paris</b><br>     Country: France<br>     State/Province: Ile-de-France<br>     Threat Index: 16.5<br>     Risk Level: Low<br>     Rainfall: 650 mm<br>     Temperature: 31 C<br>     Elevation: 35 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_1f256fb05b8fe0fa77bd486f6b3f1f0a.setContent(html_9d69b73864d43eae1b0f3bde95e752d4);
+            
+        
+
+        marker_ef1791e7ef862213ae9272d49a3072f9.bindPopup(popup_1f256fb05b8fe0fa77bd486f6b3f1f0a)
+        ;
+
+        
+    
+    
+            marker_ef1791e7ef862213ae9272d49a3072f9.bindTooltip(
+                `<div>
+                     Paris, France: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ef1791e7ef862213ae9272d49a3072f9.setIcon(icon_91f4cef40c966356f602792e8e230730);
+            
+    
+            var marker_da485bb4b6e22eab888cca509ded84bb = L.marker(
+                [52.52, 13.405],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_d5b7a01dac095c9bede56a894e093fa4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_94173b05d68af74e94bdb17deb390d29 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9f63c42a74061a12964cec2a8dbb28fb = $(`<div id="html_9f63c42a74061a12964cec2a8dbb28fb" style="width: 100.0%; height: 100.0%;">     <b>Berlin</b><br>     Country: Germany<br>     State/Province: Berlin<br>     Threat Index: 15.31<br>     Risk Level: Low<br>     Rainfall: 570 mm<br>     Temperature: 30 C<br>     Elevation: 34 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_94173b05d68af74e94bdb17deb390d29.setContent(html_9f63c42a74061a12964cec2a8dbb28fb);
+            
+        
+
+        marker_da485bb4b6e22eab888cca509ded84bb.bindPopup(popup_94173b05d68af74e94bdb17deb390d29)
+        ;
+
+        
+    
+    
+            marker_da485bb4b6e22eab888cca509ded84bb.bindTooltip(
+                `<div>
+                     Berlin, Germany: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_da485bb4b6e22eab888cca509ded84bb.setIcon(icon_d5b7a01dac095c9bede56a894e093fa4);
+            
+    
+            var marker_f91d6a793bbb66ba19a14b7af5f3ee39 = L.marker(
+                [41.3874, 2.1686],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_601f3b28f19104d632734afa8104c9fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a982bf952ee9c6ce5d982acb79adcdab = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e1f0cafbaab18ba1d3bef07ce745c708 = $(`<div id="html_e1f0cafbaab18ba1d3bef07ce745c708" style="width: 100.0%; height: 100.0%;">     <b>Barcelona</b><br>     Country: Spain<br>     State/Province: Catalonia<br>     Threat Index: 17.7<br>     Risk Level: Low<br>     Rainfall: 640 mm<br>     Temperature: 32 C<br>     Elevation: 12 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_a982bf952ee9c6ce5d982acb79adcdab.setContent(html_e1f0cafbaab18ba1d3bef07ce745c708);
+            
+        
+
+        marker_f91d6a793bbb66ba19a14b7af5f3ee39.bindPopup(popup_a982bf952ee9c6ce5d982acb79adcdab)
+        ;
+
+        
+    
+    
+            marker_f91d6a793bbb66ba19a14b7af5f3ee39.bindTooltip(
+                `<div>
+                     Barcelona, Spain: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f91d6a793bbb66ba19a14b7af5f3ee39.setIcon(icon_601f3b28f19104d632734afa8104c9fd);
+            
+    
+            var marker_0d0ebe03afb41e09cfd73553c53b2553 = L.marker(
+                [41.9028, 12.4964],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_6b5f226e54f1c8007a5844c3fb3bb0fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fcff7d71c0d437c7691933144bc40886 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ccfac794e98a5a4467925ab99efe3ebc = $(`<div id="html_ccfac794e98a5a4467925ab99efe3ebc" style="width: 100.0%; height: 100.0%;">     <b>Rome</b><br>     Country: Italy<br>     State/Province: Lazio<br>     Threat Index: 21.84<br>     Risk Level: Low<br>     Rainfall: 800 mm<br>     Temperature: 33 C<br>     Elevation: 21 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_fcff7d71c0d437c7691933144bc40886.setContent(html_ccfac794e98a5a4467925ab99efe3ebc);
+            
+        
+
+        marker_0d0ebe03afb41e09cfd73553c53b2553.bindPopup(popup_fcff7d71c0d437c7691933144bc40886)
+        ;
+
+        
+    
+    
+            marker_0d0ebe03afb41e09cfd73553c53b2553.bindTooltip(
+                `<div>
+                     Rome, Italy: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0d0ebe03afb41e09cfd73553c53b2553.setIcon(icon_6b5f226e54f1c8007a5844c3fb3bb0fd);
+            
+    
+            var marker_3543b83714dcb0901f1da31e523b3907 = L.marker(
+                [25.2048, 55.2708],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_e8d4628fb1025034707638f06d2f4cf2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9f79692a62576e2fc3951b46d6bc82b5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4104118a1e9166be8951ba7a0ec67e69 = $(`<div id="html_4104118a1e9166be8951ba7a0ec67e69" style="width: 100.0%; height: 100.0%;">     <b>Dubai</b><br>     Country: United Arab Emirates<br>     State/Province: Dubai<br>     Threat Index: 28.67<br>     Risk Level: Medium<br>     Rainfall: 100 mm<br>     Temperature: 42 C<br>     Elevation: 16 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_9f79692a62576e2fc3951b46d6bc82b5.setContent(html_4104118a1e9166be8951ba7a0ec67e69);
+            
+        
+
+        marker_3543b83714dcb0901f1da31e523b3907.bindPopup(popup_9f79692a62576e2fc3951b46d6bc82b5)
+        ;
+
+        
+    
+    
+            marker_3543b83714dcb0901f1da31e523b3907.bindTooltip(
+                `<div>
+                     Dubai, United Arab Emirates: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3543b83714dcb0901f1da31e523b3907.setIcon(icon_e8d4628fb1025034707638f06d2f4cf2);
+            
+    
+            var marker_c335872025c2a1ff76abfb644b2ed1c3 = L.marker(
+                [24.4539, 54.3773],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_aed04da682a15a6c549feb61af93f064 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_77eceef665c51ad1a2c316bcb2f13714 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_434be3f2d2b6a739fb6bce3d023cf5dd = $(`<div id="html_434be3f2d2b6a739fb6bce3d023cf5dd" style="width: 100.0%; height: 100.0%;">     <b>Abu Dhabi</b><br>     Country: United Arab Emirates<br>     State/Province: Abu Dhabi<br>     Threat Index: 29.58<br>     Risk Level: Medium<br>     Rainfall: 80 mm<br>     Temperature: 42 C<br>     Elevation: 27 m<br>     Distance to River: 4 km     </div>`)[0];
+                popup_77eceef665c51ad1a2c316bcb2f13714.setContent(html_434be3f2d2b6a739fb6bce3d023cf5dd);
+            
+        
+
+        marker_c335872025c2a1ff76abfb644b2ed1c3.bindPopup(popup_77eceef665c51ad1a2c316bcb2f13714)
+        ;
+
+        
+    
+    
+            marker_c335872025c2a1ff76abfb644b2ed1c3.bindTooltip(
+                `<div>
+                     Abu Dhabi, United Arab Emirates: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c335872025c2a1ff76abfb644b2ed1c3.setIcon(icon_aed04da682a15a6c549feb61af93f064);
+            
+    
+            var marker_9558732b5b991fcce45342df0a552e28 = L.marker(
+                [1.3521, 103.8198],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_d2d24247a8e8d1e331f760d87c140e60 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_548cb46a33598f7193eef76333c80411 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_565f824ff5aab3bd0e21d29e01e325e0 = $(`<div id="html_565f824ff5aab3bd0e21d29e01e325e0" style="width: 100.0%; height: 100.0%;">     <b>Singapore</b><br>     Country: Singapore<br>     State/Province: Central Region<br>     Threat Index: 35.46<br>     Risk Level: Medium<br>     Rainfall: 2400 mm<br>     Temperature: 32 C<br>     Elevation: 15 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_548cb46a33598f7193eef76333c80411.setContent(html_565f824ff5aab3bd0e21d29e01e325e0);
+            
+        
+
+        marker_9558732b5b991fcce45342df0a552e28.bindPopup(popup_548cb46a33598f7193eef76333c80411)
+        ;
+
+        
+    
+    
+            marker_9558732b5b991fcce45342df0a552e28.bindTooltip(
+                `<div>
+                     Singapore, Singapore: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9558732b5b991fcce45342df0a552e28.setIcon(icon_d2d24247a8e8d1e331f760d87c140e60);
+            
+    
+            var marker_806c0d7adc29de4bc38050af51769c4d = L.marker(
+                [35.6762, 139.6503],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_64d81779be0dba97b0e49030c6ca80ca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_19647af7197aee7cbedcba5664a54171 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0aa25732d7a4cfb53e12627ff2664489 = $(`<div id="html_0aa25732d7a4cfb53e12627ff2664489" style="width: 100.0%; height: 100.0%;">     <b>Tokyo</b><br>     Country: Japan<br>     State/Province: Tokyo<br>     Threat Index: 30.82<br>     Risk Level: Medium<br>     Rainfall: 1500 mm<br>     Temperature: 35 C<br>     Elevation: 40 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_19647af7197aee7cbedcba5664a54171.setContent(html_0aa25732d7a4cfb53e12627ff2664489);
+            
+        
+
+        marker_806c0d7adc29de4bc38050af51769c4d.bindPopup(popup_19647af7197aee7cbedcba5664a54171)
+        ;
+
+        
+    
+    
+            marker_806c0d7adc29de4bc38050af51769c4d.bindTooltip(
+                `<div>
+                     Tokyo, Japan: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_806c0d7adc29de4bc38050af51769c4d.setIcon(icon_64d81779be0dba97b0e49030c6ca80ca);
+            
+    
+            var marker_a92eb53c2e7bb4d03bd9f48ae8b48019 = L.marker(
+                [34.6937, 135.5023],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_e08fd1d4dd0e40edca7de5a6dfdd95ba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_509ebcbc02995facff5ccbbf2cb5dafa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f3f4428479ccaa9c26744a9b61ee82b2 = $(`<div id="html_f3f4428479ccaa9c26744a9b61ee82b2" style="width: 100.0%; height: 100.0%;">     <b>Osaka</b><br>     Country: Japan<br>     State/Province: Osaka<br>     Threat Index: 27.17<br>     Risk Level: Medium<br>     Rainfall: 1300 mm<br>     Temperature: 34 C<br>     Elevation: 5 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_509ebcbc02995facff5ccbbf2cb5dafa.setContent(html_f3f4428479ccaa9c26744a9b61ee82b2);
+            
+        
+
+        marker_a92eb53c2e7bb4d03bd9f48ae8b48019.bindPopup(popup_509ebcbc02995facff5ccbbf2cb5dafa)
+        ;
+
+        
+    
+    
+            marker_a92eb53c2e7bb4d03bd9f48ae8b48019.bindTooltip(
+                `<div>
+                     Osaka, Japan: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a92eb53c2e7bb4d03bd9f48ae8b48019.setIcon(icon_e08fd1d4dd0e40edca7de5a6dfdd95ba);
+            
+    
+            var marker_24c1dd1cb28c4eaa891a918cee6cbf36 = L.marker(
+                [37.5665, 126.978],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_4f50d89b03e87643d1aa4003f5c2f76c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eaf002904f0ef4e05c27bb6c16b62e58 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b59c9ed0edf0dc0466cac45f5a40ca0e = $(`<div id="html_b59c9ed0edf0dc0466cac45f5a40ca0e" style="width: 100.0%; height: 100.0%;">     <b>Seoul</b><br>     Country: South Korea<br>     State/Province: Seoul<br>     Threat Index: 28.37<br>     Risk Level: Medium<br>     Rainfall: 1400 mm<br>     Temperature: 34 C<br>     Elevation: 38 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_eaf002904f0ef4e05c27bb6c16b62e58.setContent(html_b59c9ed0edf0dc0466cac45f5a40ca0e);
+            
+        
+
+        marker_24c1dd1cb28c4eaa891a918cee6cbf36.bindPopup(popup_eaf002904f0ef4e05c27bb6c16b62e58)
+        ;
+
+        
+    
+    
+            marker_24c1dd1cb28c4eaa891a918cee6cbf36.bindTooltip(
+                `<div>
+                     Seoul, South Korea: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_24c1dd1cb28c4eaa891a918cee6cbf36.setIcon(icon_4f50d89b03e87643d1aa4003f5c2f76c);
+            
+    
+            var marker_13e354d2ac28281555ec8213fcfa1fcd = L.marker(
+                [39.9042, 116.4074],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_1182a39d19f4249de68c2c17f465ea68 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90f9a6f9634b5517f441ebd8997870c1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ad3cba028970e4fced2dfd7e8af4535c = $(`<div id="html_ad3cba028970e4fced2dfd7e8af4535c" style="width: 100.0%; height: 100.0%;">     <b>Beijing</b><br>     Country: China<br>     State/Province: Beijing<br>     Threat Index: 25.3<br>     Risk Level: Medium<br>     Rainfall: 600 mm<br>     Temperature: 36 C<br>     Elevation: 44 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_90f9a6f9634b5517f441ebd8997870c1.setContent(html_ad3cba028970e4fced2dfd7e8af4535c);
+            
+        
+
+        marker_13e354d2ac28281555ec8213fcfa1fcd.bindPopup(popup_90f9a6f9634b5517f441ebd8997870c1)
+        ;
+
+        
+    
+    
+            marker_13e354d2ac28281555ec8213fcfa1fcd.bindTooltip(
+                `<div>
+                     Beijing, China: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_13e354d2ac28281555ec8213fcfa1fcd.setIcon(icon_1182a39d19f4249de68c2c17f465ea68);
+            
+    
+            var marker_cee03aace513ff13d11cb171a2dcbe81 = L.marker(
+                [31.2304, 121.4737],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_ed8cb66f924456d2a2aa3b1eecced331 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1c2ecca9c873cb9ea639a983d6b8482f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7fd4335128f33e32c7184c9de4dc2fd8 = $(`<div id="html_7fd4335128f33e32c7184c9de4dc2fd8" style="width: 100.0%; height: 100.0%;">     <b>Shanghai</b><br>     Country: China<br>     State/Province: Shanghai<br>     Threat Index: 27.59<br>     Risk Level: Medium<br>     Rainfall: 1200 mm<br>     Temperature: 35 C<br>     Elevation: 4 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_1c2ecca9c873cb9ea639a983d6b8482f.setContent(html_7fd4335128f33e32c7184c9de4dc2fd8);
+            
+        
+
+        marker_cee03aace513ff13d11cb171a2dcbe81.bindPopup(popup_1c2ecca9c873cb9ea639a983d6b8482f)
+        ;
+
+        
+    
+    
+            marker_cee03aace513ff13d11cb171a2dcbe81.bindTooltip(
+                `<div>
+                     Shanghai, China: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cee03aace513ff13d11cb171a2dcbe81.setIcon(icon_ed8cb66f924456d2a2aa3b1eecced331);
+            
+    
+            var marker_0be11a627c5a49b5501f9440cd99974b = L.marker(
+                [-33.8688, 151.2093],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_a1fd236e6b73dd6bc48c9aa56e37497c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d0dc63d8e0a08ba2aa74677f5593d732 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f6827b9d970d812153e88f89a6f5fcca = $(`<div id="html_f6827b9d970d812153e88f89a6f5fcca" style="width: 100.0%; height: 100.0%;">     <b>Sydney</b><br>     Country: Australia<br>     State/Province: New South Wales<br>     Threat Index: 30.38<br>     Risk Level: Medium<br>     Rainfall: 1200 mm<br>     Temperature: 36 C<br>     Elevation: 58 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_d0dc63d8e0a08ba2aa74677f5593d732.setContent(html_f6827b9d970d812153e88f89a6f5fcca);
+            
+        
+
+        marker_0be11a627c5a49b5501f9440cd99974b.bindPopup(popup_d0dc63d8e0a08ba2aa74677f5593d732)
+        ;
+
+        
+    
+    
+            marker_0be11a627c5a49b5501f9440cd99974b.bindTooltip(
+                `<div>
+                     Sydney, Australia: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0be11a627c5a49b5501f9440cd99974b.setIcon(icon_a1fd236e6b73dd6bc48c9aa56e37497c);
+            
+    
+            var marker_eb8ad17d4d6ad97e778bce6880fc695f = L.marker(
+                [-37.8136, 144.9631],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_1792c4182320400406955840b8464675 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_129caa5ab64384267ad9d64b01314169 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_22db845683e674e8b5bdfeb10570239c = $(`<div id="html_22db845683e674e8b5bdfeb10570239c" style="width: 100.0%; height: 100.0%;">     <b>Melbourne</b><br>     Country: Australia<br>     State/Province: Victoria<br>     Threat Index: 21.82<br>     Risk Level: Low<br>     Rainfall: 650 mm<br>     Temperature: 34 C<br>     Elevation: 31 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_129caa5ab64384267ad9d64b01314169.setContent(html_22db845683e674e8b5bdfeb10570239c);
+            
+        
+
+        marker_eb8ad17d4d6ad97e778bce6880fc695f.bindPopup(popup_129caa5ab64384267ad9d64b01314169)
+        ;
+
+        
+    
+    
+            marker_eb8ad17d4d6ad97e778bce6880fc695f.bindTooltip(
+                `<div>
+                     Melbourne, Australia: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eb8ad17d4d6ad97e778bce6880fc695f.setIcon(icon_1792c4182320400406955840b8464675);
+            
+    
+            var marker_64e93608c26b233a2e03bf40b07ca0aa = L.marker(
+                [-22.9068, -43.1729],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_f9a07c65e950d1b7c32b9446a20ef863 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9d0da7dd19b6ecc549d02ce394472e0d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ab3d92eac3a966ec3371e882f3ed78d1 = $(`<div id="html_ab3d92eac3a966ec3371e882f3ed78d1" style="width: 100.0%; height: 100.0%;">     <b>Rio de Janeiro</b><br>     Country: Brazil<br>     State/Province: Rio de Janeiro<br>     Threat Index: 27.59<br>     Risk Level: Medium<br>     Rainfall: 1200 mm<br>     Temperature: 35 C<br>     Elevation: 5 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_9d0da7dd19b6ecc549d02ce394472e0d.setContent(html_ab3d92eac3a966ec3371e882f3ed78d1);
+            
+        
+
+        marker_64e93608c26b233a2e03bf40b07ca0aa.bindPopup(popup_9d0da7dd19b6ecc549d02ce394472e0d)
+        ;
+
+        
+    
+    
+            marker_64e93608c26b233a2e03bf40b07ca0aa.bindTooltip(
+                `<div>
+                     Rio de Janeiro, Brazil: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_64e93608c26b233a2e03bf40b07ca0aa.setIcon(icon_f9a07c65e950d1b7c32b9446a20ef863);
+            
+    
+            var marker_be59e5cbeb203167dfa4f69b5d70d681 = L.marker(
+                [-23.5505, -46.6333],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_9f49c1564410333c6e7627bcd75be43b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_820b79d62c998e42e958a0f0fb2169bc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9b57705950607a4746f55c1fa0e25f74 = $(`<div id="html_9b57705950607a4746f55c1fa0e25f74" style="width: 100.0%; height: 100.0%;">     <b>Sao Paulo</b><br>     Country: Brazil<br>     State/Province: Sao Paulo<br>     Threat Index: 34.6<br>     Risk Level: Medium<br>     Rainfall: 1400 mm<br>     Temperature: 34 C<br>     Elevation: 760 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_820b79d62c998e42e958a0f0fb2169bc.setContent(html_9b57705950607a4746f55c1fa0e25f74);
+            
+        
+
+        marker_be59e5cbeb203167dfa4f69b5d70d681.bindPopup(popup_820b79d62c998e42e958a0f0fb2169bc)
+        ;
+
+        
+    
+    
+            marker_be59e5cbeb203167dfa4f69b5d70d681.bindTooltip(
+                `<div>
+                     Sao Paulo, Brazil: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_be59e5cbeb203167dfa4f69b5d70d681.setIcon(icon_9f49c1564410333c6e7627bcd75be43b);
+            
+    
+            var marker_f403f2991e23b137bc508068fcbdca00 = L.marker(
+                [-33.9249, 18.4241],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_7f13980942ea7936c5971b528ff71233 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c295607486111946d99a315bf5d1e9c2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_efca992f21043e15721af164a051a4bb = $(`<div id="html_efca992f21043e15721af164a051a4bb" style="width: 100.0%; height: 100.0%;">     <b>Cape Town</b><br>     Country: South Africa<br>     State/Province: Western Cape<br>     Threat Index: 17.62<br>     Risk Level: Low<br>     Rainfall: 520 mm<br>     Temperature: 32 C<br>     Elevation: 25 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_c295607486111946d99a315bf5d1e9c2.setContent(html_efca992f21043e15721af164a051a4bb);
+            
+        
+
+        marker_f403f2991e23b137bc508068fcbdca00.bindPopup(popup_c295607486111946d99a315bf5d1e9c2)
+        ;
+
+        
+    
+    
+            marker_f403f2991e23b137bc508068fcbdca00.bindTooltip(
+                `<div>
+                     Cape Town, South Africa: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f403f2991e23b137bc508068fcbdca00.setIcon(icon_7f13980942ea7936c5971b528ff71233);
+            
+    
+            var marker_3a6106ccdc668ee44b317ef72fb9932e = L.marker(
+                [-26.2041, 28.0473],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_0bc53046c7af46fb3b3aeaf9e1c2903f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3beb58ead73c24b0838c0e0b43e2e348 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b4b95f095f7f2c7c5ebe3df697620207 = $(`<div id="html_b4b95f095f7f2c7c5ebe3df697620207" style="width: 100.0%; height: 100.0%;">     <b>Johannesburg</b><br>     Country: South Africa<br>     State/Province: Gauteng<br>     Threat Index: 33.52<br>     Risk Level: Medium<br>     Rainfall: 700 mm<br>     Temperature: 32 C<br>     Elevation: 1753 m<br>     Distance to River: 6 km     </div>`)[0];
+                popup_3beb58ead73c24b0838c0e0b43e2e348.setContent(html_b4b95f095f7f2c7c5ebe3df697620207);
+            
+        
+
+        marker_3a6106ccdc668ee44b317ef72fb9932e.bindPopup(popup_3beb58ead73c24b0838c0e0b43e2e348)
+        ;
+
+        
+    
+    
+            marker_3a6106ccdc668ee44b317ef72fb9932e.bindTooltip(
+                `<div>
+                     Johannesburg, South Africa: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3a6106ccdc668ee44b317ef72fb9932e.setIcon(icon_0bc53046c7af46fb3b3aeaf9e1c2903f);
+            
+    
+            var marker_d524d31cdbe22c0a587f068563e1b71d = L.marker(
+                [13.7563, 100.5018],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_32e85850d3d240fe81992abf15914775 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3a09077ade0bfc2575558ca8e54322ec = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8ba04a53209659e5e7b7f0863fd053d2 = $(`<div id="html_8ba04a53209659e5e7b7f0863fd053d2" style="width: 100.0%; height: 100.0%;">     <b>Bangkok</b><br>     Country: Thailand<br>     State/Province: Bangkok<br>     Threat Index: 32.02<br>     Risk Level: Medium<br>     Rainfall: 1500 mm<br>     Temperature: 36 C<br>     Elevation: 1 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_3a09077ade0bfc2575558ca8e54322ec.setContent(html_8ba04a53209659e5e7b7f0863fd053d2);
+            
+        
+
+        marker_d524d31cdbe22c0a587f068563e1b71d.bindPopup(popup_3a09077ade0bfc2575558ca8e54322ec)
+        ;
+
+        
+    
+    
+            marker_d524d31cdbe22c0a587f068563e1b71d.bindTooltip(
+                `<div>
+                     Bangkok, Thailand: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d524d31cdbe22c0a587f068563e1b71d.setIcon(icon_32e85850d3d240fe81992abf15914775);
+            
+    
+            var marker_824567adff85eb6b4f54a2613cbeb2cd = L.marker(
+                [3.139, 101.6869],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_ae5bd472b819c90a43f385819a1fb141 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08a601f08907990a0e2b400ef4e839a4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb9b24bc0a00613aedfc75c97dc93d3e = $(`<div id="html_eb9b24bc0a00613aedfc75c97dc93d3e" style="width: 100.0%; height: 100.0%;">     <b>Kuala Lumpur</b><br>     Country: Malaysia<br>     State/Province: Kuala Lumpur<br>     Threat Index: 38.61<br>     Risk Level: Medium<br>     Rainfall: 2400 mm<br>     Temperature: 34 C<br>     Elevation: 66 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_08a601f08907990a0e2b400ef4e839a4.setContent(html_eb9b24bc0a00613aedfc75c97dc93d3e);
+            
+        
+
+        marker_824567adff85eb6b4f54a2613cbeb2cd.bindPopup(popup_08a601f08907990a0e2b400ef4e839a4)
+        ;
+
+        
+    
+    
+            marker_824567adff85eb6b4f54a2613cbeb2cd.bindTooltip(
+                `<div>
+                     Kuala Lumpur, Malaysia: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_824567adff85eb6b4f54a2613cbeb2cd.setIcon(icon_ae5bd472b819c90a43f385819a1fb141);
+            
+    
+            var marker_82d506207ffa93efdd30fc0ea1f49695 = L.marker(
+                [-6.2088, 106.8456],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_cac1b16a55a612037c7e7f3c6476ab5a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98ae74e5a4a2e7071c8a74d8fb3c1094 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_18bd9fd87e6c62ac906150f2731f95c5 = $(`<div id="html_18bd9fd87e6c62ac906150f2731f95c5" style="width: 100.0%; height: 100.0%;">     <b>Jakarta</b><br>     Country: Indonesia<br>     State/Province: Jakarta<br>     Threat Index: 32.23<br>     Risk Level: Medium<br>     Rainfall: 1800 mm<br>     Temperature: 34 C<br>     Elevation: 8 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_98ae74e5a4a2e7071c8a74d8fb3c1094.setContent(html_18bd9fd87e6c62ac906150f2731f95c5);
+            
+        
+
+        marker_82d506207ffa93efdd30fc0ea1f49695.bindPopup(popup_98ae74e5a4a2e7071c8a74d8fb3c1094)
+        ;
+
+        
+    
+    
+            marker_82d506207ffa93efdd30fc0ea1f49695.bindTooltip(
+                `<div>
+                     Jakarta, Indonesia: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_82d506207ffa93efdd30fc0ea1f49695.setIcon(icon_cac1b16a55a612037c7e7f3c6476ab5a);
+            
+    
+            var marker_e9c25474237576a979e87ae273b6d5cb = L.marker(
+                [27.7172, 85.324],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_1262978a4da2672037d78ff0abff2c45 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ff13b8f72e06582bb1cdc4b38c2df970 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3450dfb1afb314913546b39d0f9fe976 = $(`<div id="html_3450dfb1afb314913546b39d0f9fe976" style="width: 100.0%; height: 100.0%;">     <b>Kathmandu</b><br>     Country: Nepal<br>     State/Province: Bagmati<br>     Threat Index: 31.49<br>     Risk Level: Medium<br>     Rainfall: 1400 mm<br>     Temperature: 30 C<br>     Elevation: 1400 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_ff13b8f72e06582bb1cdc4b38c2df970.setContent(html_3450dfb1afb314913546b39d0f9fe976);
+            
+        
+
+        marker_e9c25474237576a979e87ae273b6d5cb.bindPopup(popup_ff13b8f72e06582bb1cdc4b38c2df970)
+        ;
+
+        
+    
+    
+            marker_e9c25474237576a979e87ae273b6d5cb.bindTooltip(
+                `<div>
+                     Kathmandu, Nepal: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e9c25474237576a979e87ae273b6d5cb.setIcon(icon_1262978a4da2672037d78ff0abff2c45);
+            
+    
+            var marker_e79232a46231cc88e46b8218e029f369 = L.marker(
+                [6.9271, 79.8612],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_54a3286c1874bdf753e86d3e4b04d8c7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_723818d3768a574e1f6db7f01195589c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7d60a3a768effc5e33b7b49cd61d7335 = $(`<div id="html_7d60a3a768effc5e33b7b49cd61d7335" style="width: 100.0%; height: 100.0%;">     <b>Colombo</b><br>     Country: Sri Lanka<br>     State/Province: Western Province<br>     Threat Index: 36.39<br>     Risk Level: Medium<br>     Rainfall: 2500 mm<br>     Temperature: 32 C<br>     Elevation: 1 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_723818d3768a574e1f6db7f01195589c.setContent(html_7d60a3a768effc5e33b7b49cd61d7335);
+            
+        
+
+        marker_e79232a46231cc88e46b8218e029f369.bindPopup(popup_723818d3768a574e1f6db7f01195589c)
+        ;
+
+        
+    
+    
+            marker_e79232a46231cc88e46b8218e029f369.bindTooltip(
+                `<div>
+                     Colombo, Sri Lanka: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e79232a46231cc88e46b8218e029f369.setIcon(icon_54a3286c1874bdf753e86d3e4b04d8c7);
+            
+    
+            var marker_f39755af7d19d955b04f60ef82f01026 = L.marker(
+                [23.8103, 90.4125],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_51976adbfb4c27974b25830e82b8c60e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_197ce7107d063a4d3d3d15e31ec93c3a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_386be004f35d80fbe1f159220eb1ee2c = $(`<div id="html_386be004f35d80fbe1f159220eb1ee2c" style="width: 100.0%; height: 100.0%;">     <b>Dhaka</b><br>     Country: Bangladesh<br>     State/Province: Dhaka<br>     Threat Index: 36.66<br>     Risk Level: Medium<br>     Rainfall: 2100 mm<br>     Temperature: 35 C<br>     Elevation: 4 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_197ce7107d063a4d3d3d15e31ec93c3a.setContent(html_386be004f35d80fbe1f159220eb1ee2c);
+            
+        
+
+        marker_f39755af7d19d955b04f60ef82f01026.bindPopup(popup_197ce7107d063a4d3d3d15e31ec93c3a)
+        ;
+
+        
+    
+    
+            marker_f39755af7d19d955b04f60ef82f01026.bindTooltip(
+                `<div>
+                     Dhaka, Bangladesh: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f39755af7d19d955b04f60ef82f01026.setIcon(icon_51976adbfb4c27974b25830e82b8c60e);
+            
+    
+            var marker_73fc9e7722ed3e03b711fdafff9dd530 = L.marker(
+                [24.8607, 67.0011],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_ae35317475a4d17c30489cd6c987bf85 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ce6269e8a074b9afce659033420211d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2a6c868ffe322a145c6b864737865953 = $(`<div id="html_2a6c868ffe322a145c6b864737865953" style="width: 100.0%; height: 100.0%;">     <b>Karachi</b><br>     Country: Pakistan<br>     State/Province: Sindh<br>     Threat Index: 26.22<br>     Risk Level: Medium<br>     Rainfall: 250 mm<br>     Temperature: 40 C<br>     Elevation: 8 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_3ce6269e8a074b9afce659033420211d.setContent(html_2a6c868ffe322a145c6b864737865953);
+            
+        
+
+        marker_73fc9e7722ed3e03b711fdafff9dd530.bindPopup(popup_3ce6269e8a074b9afce659033420211d)
+        ;
+
+        
+    
+    
+            marker_73fc9e7722ed3e03b711fdafff9dd530.bindTooltip(
+                `<div>
+                     Karachi, Pakistan: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_73fc9e7722ed3e03b711fdafff9dd530.setIcon(icon_ae35317475a4d17c30489cd6c987bf85);
+            
+    
+            var marker_8165cf045ed82819c1ec1ff426ef8336 = L.marker(
+                [24.7136, 46.6753],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_a3e8a7ab3cf76fc3a6c62b0e6d74c844 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4418c7338536938bb0be017a6f6f9a8e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6a2607638f602ae0d3f01c3625fd7280 = $(`<div id="html_6a2607638f602ae0d3f01c3625fd7280" style="width: 100.0%; height: 100.0%;">     <b>Riyadh</b><br>     Country: Saudi Arabia<br>     State/Province: Riyadh<br>     Threat Index: 45.83<br>     Risk Level: Medium<br>     Rainfall: 100 mm<br>     Temperature: 45 C<br>     Elevation: 612 m<br>     Distance to River: 12 km     </div>`)[0];
+                popup_4418c7338536938bb0be017a6f6f9a8e.setContent(html_6a2607638f602ae0d3f01c3625fd7280);
+            
+        
+
+        marker_8165cf045ed82819c1ec1ff426ef8336.bindPopup(popup_4418c7338536938bb0be017a6f6f9a8e)
+        ;
+
+        
+    
+    
+            marker_8165cf045ed82819c1ec1ff426ef8336.bindTooltip(
+                `<div>
+                     Riyadh, Saudi Arabia: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8165cf045ed82819c1ec1ff426ef8336.setIcon(icon_a3e8a7ab3cf76fc3a6c62b0e6d74c844);
+            
+    
+            var marker_687944d585615d81cd390f34e174dc44 = L.marker(
+                [21.4858, 39.1925],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_7887eec26de00486aa54809ee413adff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0ec285a93218930a5ba638637dbcfa36 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_84ed504c98a25f67bfcfc37d73d07a24 = $(`<div id="html_84ed504c98a25f67bfcfc37d73d07a24" style="width: 100.0%; height: 100.0%;">     <b>Jeddah</b><br>     Country: Saudi Arabia<br>     State/Province: Makkah<br>     Threat Index: 25.76<br>     Risk Level: Medium<br>     Rainfall: 60 mm<br>     Temperature: 41 C<br>     Elevation: 12 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_0ec285a93218930a5ba638637dbcfa36.setContent(html_84ed504c98a25f67bfcfc37d73d07a24);
+            
+        
+
+        marker_687944d585615d81cd390f34e174dc44.bindPopup(popup_0ec285a93218930a5ba638637dbcfa36)
+        ;
+
+        
+    
+    
+            marker_687944d585615d81cd390f34e174dc44.bindTooltip(
+                `<div>
+                     Jeddah, Saudi Arabia: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_687944d585615d81cd390f34e174dc44.setIcon(icon_7887eec26de00486aa54809ee413adff);
+            
+    
+            var marker_bbcbf5da609f97ae93ed11878ae0c3d1 = L.marker(
+                [25.2854, 51.531],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_443e9727597e4dc0d6f23cee77c7f408 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_990ae26fb63b7da5b78a5b2b6912179d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_55ebd5f5a9f37e276b34872232819cf3 = $(`<div id="html_55ebd5f5a9f37e276b34872232819cf3" style="width: 100.0%; height: 100.0%;">     <b>Doha</b><br>     Country: Qatar<br>     State/Province: Doha<br>     Threat Index: 28.76<br>     Risk Level: Medium<br>     Rainfall: 75 mm<br>     Temperature: 43 C<br>     Elevation: 10 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_990ae26fb63b7da5b78a5b2b6912179d.setContent(html_55ebd5f5a9f37e276b34872232819cf3);
+            
+        
+
+        marker_bbcbf5da609f97ae93ed11878ae0c3d1.bindPopup(popup_990ae26fb63b7da5b78a5b2b6912179d)
+        ;
+
+        
+    
+    
+            marker_bbcbf5da609f97ae93ed11878ae0c3d1.bindTooltip(
+                `<div>
+                     Doha, Qatar: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bbcbf5da609f97ae93ed11878ae0c3d1.setIcon(icon_443e9727597e4dc0d6f23cee77c7f408);
+            
+    
+            var marker_d33ec86f4e3cf9dafffeda1d558e623b = L.marker(
+                [41.0082, 28.9784],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_9a7351887f7b5622437e96166c0f7060 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0fe1cc60c6a97208e11b1bf82a5f0680 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_043bcfb54d6f36d44bdcd09a8b4556ed = $(`<div id="html_043bcfb54d6f36d44bdcd09a8b4556ed" style="width: 100.0%; height: 100.0%;">     <b>Istanbul</b><br>     Country: Turkey<br>     State/Province: Istanbul<br>     Threat Index: 19.98<br>     Risk Level: Low<br>     Rainfall: 850 mm<br>     Temperature: 32 C<br>     Elevation: 40 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_0fe1cc60c6a97208e11b1bf82a5f0680.setContent(html_043bcfb54d6f36d44bdcd09a8b4556ed);
+            
+        
+
+        marker_d33ec86f4e3cf9dafffeda1d558e623b.bindPopup(popup_0fe1cc60c6a97208e11b1bf82a5f0680)
+        ;
+
+        
+    
+    
+            marker_d33ec86f4e3cf9dafffeda1d558e623b.bindTooltip(
+                `<div>
+                     Istanbul, Turkey: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d33ec86f4e3cf9dafffeda1d558e623b.setIcon(icon_9a7351887f7b5622437e96166c0f7060);
+            
+    
+            var marker_e3090ebbcd0196d22f9a58dd76c3831e = L.marker(
+                [19.4326, -99.1332],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_6a4f2ab4f2b15c196540717effdb36ba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_38b17c01bbe6e4f3cf020b7f47963492 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_56b8b8e87cd84b5a2423f65a6db6e5e1 = $(`<div id="html_56b8b8e87cd84b5a2423f65a6db6e5e1" style="width: 100.0%; height: 100.0%;">     <b>Mexico City</b><br>     Country: Mexico<br>     State/Province: Mexico City<br>     Threat Index: 35.88<br>     Risk Level: Medium<br>     Rainfall: 800 mm<br>     Temperature: 31 C<br>     Elevation: 2240 m<br>     Distance to River: 6 km     </div>`)[0];
+                popup_38b17c01bbe6e4f3cf020b7f47963492.setContent(html_56b8b8e87cd84b5a2423f65a6db6e5e1);
+            
+        
+
+        marker_e3090ebbcd0196d22f9a58dd76c3831e.bindPopup(popup_38b17c01bbe6e4f3cf020b7f47963492)
+        ;
+
+        
+    
+    
+            marker_e3090ebbcd0196d22f9a58dd76c3831e.bindTooltip(
+                `<div>
+                     Mexico City, Mexico: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e3090ebbcd0196d22f9a58dd76c3831e.setIcon(icon_6a4f2ab4f2b15c196540717effdb36ba);
+            
+    
+            var marker_c4d50bb16afe91d92845c9c6ade1f61a = L.marker(
+                [30.0444, 31.2357],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_41285210823bfda6f778d8f3156626f1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_47d9cb8b71261ccb05aeddc1e6d1f073 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0a94c8785b8a0d2babde310794ead14d = $(`<div id="html_0a94c8785b8a0d2babde310794ead14d" style="width: 100.0%; height: 100.0%;">     <b>Cairo</b><br>     Country: Egypt<br>     State/Province: Cairo<br>     Threat Index: 22.99<br>     Risk Level: Low<br>     Rainfall: 25 mm<br>     Temperature: 40 C<br>     Elevation: 23 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_47d9cb8b71261ccb05aeddc1e6d1f073.setContent(html_0a94c8785b8a0d2babde310794ead14d);
+            
+        
+
+        marker_c4d50bb16afe91d92845c9c6ade1f61a.bindPopup(popup_47d9cb8b71261ccb05aeddc1e6d1f073)
+        ;
+
+        
+    
+    
+            marker_c4d50bb16afe91d92845c9c6ade1f61a.bindTooltip(
+                `<div>
+                     Cairo, Egypt: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c4d50bb16afe91d92845c9c6ade1f61a.setIcon(icon_41285210823bfda6f778d8f3156626f1);
+            
+    
+            var marker_084f24f8f7b0666d86c67231e112f8f2 = L.marker(
+                [-1.2921, 36.8219],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_f8f8da811391c083ef9117396198dc09 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ce0a803ee6f78cf152db9ddfe5541af0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_17a264187cd63704566c1da04137b063 = $(`<div id="html_17a264187cd63704566c1da04137b063" style="width: 100.0%; height: 100.0%;">     <b>Nairobi</b><br>     Country: Kenya<br>     State/Province: Nairobi<br>     Threat Index: 28.33<br>     Risk Level: Medium<br>     Rainfall: 900 mm<br>     Temperature: 29 C<br>     Elevation: 1795 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_ce0a803ee6f78cf152db9ddfe5541af0.setContent(html_17a264187cd63704566c1da04137b063);
+            
+        
+
+        marker_084f24f8f7b0666d86c67231e112f8f2.bindPopup(popup_ce0a803ee6f78cf152db9ddfe5541af0)
+        ;
+
+        
+    
+    
+            marker_084f24f8f7b0666d86c67231e112f8f2.bindTooltip(
+                `<div>
+                     Nairobi, Kenya: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_084f24f8f7b0666d86c67231e112f8f2.setIcon(icon_f8f8da811391c083ef9117396198dc09);
+            
+    
+            var marker_b635e5f8de4d3dd462086cf2c5d7910b = L.marker(
+                [55.7558, 37.6173],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_f6b2e809823636e63c0bdddb0d4f72c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_25b9e86d616e28a1478102a695f5997e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2a756848e7e9fd768a18d14b980a55e6 = $(`<div id="html_2a756848e7e9fd768a18d14b980a55e6" style="width: 100.0%; height: 100.0%;">     <b>Moscow</b><br>     Country: Russia<br>     State/Province: Moscow<br>     Threat Index: 17.32<br>     Risk Level: Low<br>     Rainfall: 700 mm<br>     Temperature: 30 C<br>     Elevation: 156 m<br>     Distance to River: 2 km     </div>`)[0];
+                popup_25b9e86d616e28a1478102a695f5997e.setContent(html_2a756848e7e9fd768a18d14b980a55e6);
+            
+        
+
+        marker_b635e5f8de4d3dd462086cf2c5d7910b.bindPopup(popup_25b9e86d616e28a1478102a695f5997e)
+        ;
+
+        
+    
+    
+            marker_b635e5f8de4d3dd462086cf2c5d7910b.bindTooltip(
+                `<div>
+                     Moscow, Russia: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b635e5f8de4d3dd462086cf2c5d7910b.setIcon(icon_f6b2e809823636e63c0bdddb0d4f72c2);
+            
+    
+            var marker_38888bcadf5271f1d48ae0f46c95c10c = L.marker(
+                [52.3676, 4.9041],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_24a6f353d3eb7fa578774cda511d2763 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96189331f2eb728a99508eb40764b9ba = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2bd032be37b2f38d128dff026add6165 = $(`<div id="html_2bd032be37b2f38d128dff026add6165" style="width: 100.0%; height: 100.0%;">     <b>Amsterdam</b><br>     Country: Netherlands<br>     State/Province: North Holland<br>     Threat Index: 15.47<br>     Risk Level: Low<br>     Rainfall: 850 mm<br>     Temperature: 29 C<br>     Elevation: 2 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_96189331f2eb728a99508eb40764b9ba.setContent(html_2bd032be37b2f38d128dff026add6165);
+            
+        
+
+        marker_38888bcadf5271f1d48ae0f46c95c10c.bindPopup(popup_96189331f2eb728a99508eb40764b9ba)
+        ;
+
+        
+    
+    
+            marker_38888bcadf5271f1d48ae0f46c95c10c.bindTooltip(
+                `<div>
+                     Amsterdam, Netherlands: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_38888bcadf5271f1d48ae0f46c95c10c.setIcon(icon_24a6f353d3eb7fa578774cda511d2763);
+            
+    
+            var marker_1113510a5eac03676d6997d28975e875 = L.marker(
+                [47.3769, 8.5417],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_3099aadd37a60935ccee43305983f9c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e15163416b80a0973bb330edfb3df2c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_95cf2d212c518c295daaef550a48ff49 = $(`<div id="html_95cf2d212c518c295daaef550a48ff49" style="width: 100.0%; height: 100.0%;">     <b>Zurich</b><br>     Country: Switzerland<br>     State/Province: Zurich<br>     Threat Index: 20.31<br>     Risk Level: Low<br>     Rainfall: 1100 mm<br>     Temperature: 29 C<br>     Elevation: 408 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_9e15163416b80a0973bb330edfb3df2c.setContent(html_95cf2d212c518c295daaef550a48ff49);
+            
+        
+
+        marker_1113510a5eac03676d6997d28975e875.bindPopup(popup_9e15163416b80a0973bb330edfb3df2c)
+        ;
+
+        
+    
+    
+            marker_1113510a5eac03676d6997d28975e875.bindTooltip(
+                `<div>
+                     Zurich, Switzerland: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1113510a5eac03676d6997d28975e875.setIcon(icon_3099aadd37a60935ccee43305983f9c2);
+            
+    
+            var marker_d56cf91a942a032a26cf1caf8dfd8bc5 = L.marker(
+                [37.9838, 23.7275],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_a5341bd45e7fbdcb0248c209169191d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_48c7e806cb666d522b07d54ce504f1e0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a855dbc61624beb2192990700d8a5d4c = $(`<div id="html_a855dbc61624beb2192990700d8a5d4c" style="width: 100.0%; height: 100.0%;">     <b>Athens</b><br>     Country: Greece<br>     State/Province: Attica<br>     Threat Index: 22.0<br>     Risk Level: Low<br>     Rainfall: 400 mm<br>     Temperature: 35 C<br>     Elevation: 70 m<br>     Distance to River: 3 km     </div>`)[0];
+                popup_48c7e806cb666d522b07d54ce504f1e0.setContent(html_a855dbc61624beb2192990700d8a5d4c);
+            
+        
+
+        marker_d56cf91a942a032a26cf1caf8dfd8bc5.bindPopup(popup_48c7e806cb666d522b07d54ce504f1e0)
+        ;
+
+        
+    
+    
+            marker_d56cf91a942a032a26cf1caf8dfd8bc5.bindTooltip(
+                `<div>
+                     Athens, Greece: Low
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d56cf91a942a032a26cf1caf8dfd8bc5.setIcon(icon_a5341bd45e7fbdcb0248c209169191d2);
+            
+    
+            var marker_54969e6dfe98f4fefddb40b3eb1409ec = L.marker(
+                [-34.6037, -58.3816],
+                {
+}
+            ).addTo(marker_cluster_d09841bfe8dfbf691f70902cc3a20763);
+        
+    
+            var icon_34a348b1e6af44015eba68e0560ec419 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_591b69ede4dee34e26f57513b16a56db = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_248510e50666c8ae3faa488f42d6476f = $(`<div id="html_248510e50666c8ae3faa488f42d6476f" style="width: 100.0%; height: 100.0%;">     <b>Buenos Aires</b><br>     Country: Argentina<br>     State/Province: Buenos Aires<br>     Threat Index: 26.28<br>     Risk Level: Medium<br>     Rainfall: 1200 mm<br>     Temperature: 34 C<br>     Elevation: 25 m<br>     Distance to River: 1 km     </div>`)[0];
+                popup_591b69ede4dee34e26f57513b16a56db.setContent(html_248510e50666c8ae3faa488f42d6476f);
+            
+        
+
+        marker_54969e6dfe98f4fefddb40b3eb1409ec.bindPopup(popup_591b69ede4dee34e26f57513b16a56db)
+        ;
+
+        
+    
+    
+            marker_54969e6dfe98f4fefddb40b3eb1409ec.bindTooltip(
+                `<div>
+                     Buenos Aires, Argentina: Medium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_54969e6dfe98f4fefddb40b3eb1409ec.setIcon(icon_34a348b1e6af44015eba68e0560ec419);
+            
+    
+            marker_cluster_d09841bfe8dfbf691f70902cc3a20763.addTo(map_83ac21a7bc2d88b327850b07033c8a9f);
+        
+    
+            var layer_control_de873d0842e60655001b71e5a260edc8_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_d9476896c7eb02be9f752d868929067c,
+                },
+                overlays :  {
+                    "GTAS Locations" : marker_cluster_d09841bfe8dfbf691f70902cc3a20763,
+                },
+            };
+            let layer_control_de873d0842e60655001b71e5a260edc8 = L.control.layers(
+                layer_control_de873d0842e60655001b71e5a260edc8_layers.base_layers,
+                layer_control_de873d0842e60655001b71e5a260edc8_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_83ac21a7bc2d88b327850b07033c8a9f);
+
+        
+    
+            tile_layer_d9476896c7eb02be9f752d868929067c.addTo(map_83ac21a7bc2d88b327850b07033c8a9f);
+        
+    
+                marker_f9c3891e8d4b43f95778d9e9e7c72149.setIcon(icon_72d54d38f1829df8d0c0559af2633006);
+            
+    
+                marker_d4eda2c82df3e03ef181df7b326baf7f.setIcon(icon_7229285341adf612b2ba137fc231d7ea);
+            
+    
+                marker_086ac1670c56597f531d875568cc5a51.setIcon(icon_6f151d0fe5d6a6ea1b2deff3d3d8f4df);
+            
+    
+                marker_3b2efa5a812e79c0f65228916a42729e.setIcon(icon_3c9b56dd810bb757f6b492f27091e84f);
+            
+    
+                marker_4a90f2d9948ea81988c9826e1ccd3e22.setIcon(icon_5871501b61fab9793ee560e620671218);
+            
+    
+                marker_0279aa5a0200d1d9695baacf87fbed66.setIcon(icon_ceba8db9810ed0725426572f84a67cc4);
+            
+    
+                marker_6e0ec15a5b6de2cbbb6339cf447e319a.setIcon(icon_75cef1f2cb5ec9d45f6664cf39801ea1);
+            
+    
+                marker_3239aebad9b3360831b74a3dd6bd969d.setIcon(icon_c3117997929feb19183cd6ed4e1c8f4f);
+            
+    
+                marker_47ebcab255b270f346d679a8ecb63c92.setIcon(icon_ac7ce94d3b87f2d88265ea0e3a0eeb99);
+            
+    
+                marker_50ec2d13cce695932ce30fa6794bf53b.setIcon(icon_101e2ee5cd9d8b5375c596b08ca79166);
+            
+    
+                marker_4aa1bddf5c2d50fc5470771071450d82.setIcon(icon_6187eab3c334555e1a852857b2774b7b);
+            
+    
+                marker_6f039af58613e799a5a00bf278140854.setIcon(icon_75cf2f4019f1830a8ecff4f8dc886b55);
+            
+    
+                marker_5856171991023f14fbe07279e3899cfb.setIcon(icon_19c27e3e937201cc67ff1683c9769b70);
+            
+    
+                marker_e58f8e282acfaf22fe051a738c0c8ac9.setIcon(icon_583ff09f40e2d18b8238f29f3f1de162);
+            
+    
+                marker_7528295ac31377213247c6b5cdc2ee24.setIcon(icon_389605f8989d12a6de9579193554561a);
+            
+    
+                marker_1cec29b0f94dbf1c4c0ac129aaebe5df.setIcon(icon_480e8c7382da8272240be3b0a90ca636);
+            
+    
+                marker_00337eaf5e02525a78003e4db033e42e.setIcon(icon_7376c929694f7b3a012ed00cc0c4ab91);
+            
+    
+                marker_8b0094bd952dbe9e79ecbaeed365b400.setIcon(icon_46feb5f4066e74e7bc41b606bd6c369c);
+            
+    
+                marker_22f379d7ced3485e3718e376665c4b69.setIcon(icon_34db7c50eca26d5541a53d40d51e6c15);
+            
+    
+                marker_7377960c3501ca7e3fd3fbdc9849987e.setIcon(icon_b60ff2f1385aa632a5dd166b35cce749);
+            
+    
+                marker_b7c47cfd931637a018947748995dd6cf.setIcon(icon_e6ffde8c48817e61354e08e1b0ce7ea9);
+            
+    
+                marker_de732c497795d150b04b759d1f5fb1fb.setIcon(icon_e1712c14c5575de88a5a0098136fd94f);
+            
+    
+                marker_ca646e12295426ce51f4bbaf107bd295.setIcon(icon_733dce9e10e249f8c18b8813939f39e0);
+            
+    
+                marker_4fb432ec12e80310179a38638f99b76c.setIcon(icon_8112797280153c6a2e48e6debdfaa28e);
+            
+    
+                marker_0ad4431108657a0cc3647d77d0fc616e.setIcon(icon_fabf43d0d1a55ac1b8cca71d8cf74782);
+            
+    
+                marker_33bf50a48c7791fb5d22f9c977fe5f8c.setIcon(icon_607933c4928ca4c838c34d263b59b25c);
+            
+    
+                marker_21d3d7e475af947f08b380e92dc5cf9e.setIcon(icon_0f84b7630f9f76333d83c4ed143bace1);
+            
+    
+                marker_13a2a8cfdda1cbe9b8c17a2aa04e99fe.setIcon(icon_101db5b95c47e6632c4c15adc7f0e2ab);
+            
+    
+                marker_925bf90d33c7fc8f63d121290957713d.setIcon(icon_8cf38574c58ebb0bc2e9b1e57adfc355);
+            
+    
+                marker_afa3e18edf1277833db66ad84414169e.setIcon(icon_f641ad454fcab147eebe06c355c85326);
+            
+    
+                marker_4a4bde4ff4869a8fd46dd91e0a2b4be8.setIcon(icon_8d39389253a3da5af753a300d9e71019);
+            
+    
+                marker_655fdd751a219a5c7b64d88112411960.setIcon(icon_20bb2d71a396db4e1b83a883b5fd3b1b);
+            
+    
+                marker_0dabc5edcf43dfc555dc859b0aaa40cb.setIcon(icon_0ece5d45eb45b2f81217967c56282e24);
+            
+    
+                marker_5681408984e5d25fa7c8307fd095c6e6.setIcon(icon_bb47a7ea7487f9ab3c78f268a0067a88);
+            
+    
+                marker_2ede07daaca2215ac25a686f1c410581.setIcon(icon_ee172469cd1ae1d9f161fd569405e4f3);
+            
+    
+                marker_fc7bb985a54f63f48185a487a36b6c0d.setIcon(icon_10b83a0e23b0b7ac0b8cba05a9430731);
+            
+    
+                marker_3d2114ad6f8bbf85e765070a72447317.setIcon(icon_2627a097edb4e36fa88a7c81e2b1ba02);
+            
+    
+                marker_b7e16ae223f9a76df81d94f4246fbf1b.setIcon(icon_4769f551ca706096150f24a661ff098e);
+            
+    
+                marker_146da4cc9b0a7a35812958b319f96f82.setIcon(icon_e939f5cf1d423a4253ab697418281f72);
+            
+    
+                marker_b6b6ccbd316d7b8b269c073379b46c97.setIcon(icon_0c9f29c2407efb12fdea2105db7a4ad7);
+            
+    
+                marker_bd73009ba9144c6db9342d25f30a0fd1.setIcon(icon_a0941c5eadf2d9e20d01c0d712e240e9);
+            
+    
+                marker_ee2a63cf445597a138b3c891d6173ac0.setIcon(icon_e17118fd673c2ebc57dfcaf6930305fb);
+            
+    
+                marker_eec4ecc0e33b68ef4534fecb0ad8ffb7.setIcon(icon_b6a4ac118fab0f2dd0bf0568b74be8ce);
+            
+    
+                marker_bcdad58e2524c449d918d341ecb66294.setIcon(icon_881f297c4bf8c03c0c21aff113afd12f);
+            
+    
+                marker_7d93af44689b61803f9a6fd75a67e53d.setIcon(icon_c5d7716c10e294b23faddb23cc35627e);
+            
+    
+                marker_1caa700a73dd82e27932743dd0b54052.setIcon(icon_3a0d668e7ecabd020c26d1d3ef2a2ea6);
+            
+    
+                marker_85c1773a7199fe3a193927b848e2aaf8.setIcon(icon_c7057daaa75256a75575c9306e860a0c);
+            
+    
+                marker_25d58694c94b6f391e7bd8ee1e5b1936.setIcon(icon_3481d55395cac9599e8aa68c65e08e0b);
+            
+    
+                marker_57ccb2b4ac200fa4dd12ee9e24b70ca3.setIcon(icon_5d6ebe0d187ce4e43ab640737047c343);
+            
+    
+                marker_d8b90b00ac4d1e0c10366646d5550e42.setIcon(icon_79570cbe0b3fa176a54e1c393df309f3);
+            
+    
+                marker_4eb8dbb1a9c5304112c744d6d20ab6a8.setIcon(icon_305fb443c6e62c974ebca7154513e077);
+            
+    
+                marker_c81acfcc4e589f1af12ea3c2bdd46b08.setIcon(icon_8199f12e1fafb3767ab1b1e75da1927a);
+            
+    
+                marker_ba8480a1caceab03ad0bbb0456195153.setIcon(icon_a59159743b55b822020e9d0cf9afa540);
+            
+    
+                marker_f0b86a15e2defae7f2a02f4a1242c806.setIcon(icon_7bab6d3edfb589a948fae5c80b3f3f66);
+            
+    
+                marker_eacb618fedd8eef4a5e7abd2d486d95c.setIcon(icon_3180c97776820368ec2a3d22b3824bad);
+            
+    
+                marker_3671898ca29ecf3539dfd0a230f836f8.setIcon(icon_62b71cb51a6017ae89e7367907259b70);
+            
+    
+                marker_fe6a35ba3727abd465517bcce7dcd1ab.setIcon(icon_6f2fe3017485c9a118c56e021ad704df);
+            
+    
+                marker_f9cfea7afeed7cdadc18c6e73be011eb.setIcon(icon_17660aa1536fd8e81fba6de83fd7808a);
+            
+    
+                marker_403e295c1d311b06d63626ab36d2541b.setIcon(icon_ceef6755b700abb3b69fe5ef046e5b32);
+            
+    
+                marker_b2fa270cd465c7f80d1b600a96942a80.setIcon(icon_b9b33fa4f31f790b42a86cb93e2100aa);
+            
+    
+                marker_4244439d1ca29090dc837fdd1472d082.setIcon(icon_c25a82f4c0368913fc5456ee7ef396e9);
+            
+    
+                marker_4805595cac1a18dd982632ce17092cb4.setIcon(icon_162d382460263f9242b7d9cf4131c0a1);
+            
+    
+                marker_50467e06512db467b660df9f0af9e520.setIcon(icon_4a10f9a5ef2e5342c7a88505145e161b);
+            
+    
+                marker_f1ea485cf43adadd1c5f6147b5adfd60.setIcon(icon_f440ed4d26b8f3a2b4f5143d10932bda);
+            
+    
+                marker_a1102a4c2aa39db62003d4865f86498b.setIcon(icon_6dfdf8e53f1fdeb6945bb0b42ce5c8e9);
+            
+    
+                marker_885547962a054864934e96a9b379cb04.setIcon(icon_7b08f9e877612b5e7abd11ec22b80ad4);
+            
+    
+                marker_ef1791e7ef862213ae9272d49a3072f9.setIcon(icon_91f4cef40c966356f602792e8e230730);
+            
+    
+                marker_da485bb4b6e22eab888cca509ded84bb.setIcon(icon_d5b7a01dac095c9bede56a894e093fa4);
+            
+    
+                marker_f91d6a793bbb66ba19a14b7af5f3ee39.setIcon(icon_601f3b28f19104d632734afa8104c9fd);
+            
+    
+                marker_0d0ebe03afb41e09cfd73553c53b2553.setIcon(icon_6b5f226e54f1c8007a5844c3fb3bb0fd);
+            
+    
+                marker_3543b83714dcb0901f1da31e523b3907.setIcon(icon_e8d4628fb1025034707638f06d2f4cf2);
+            
+    
+                marker_c335872025c2a1ff76abfb644b2ed1c3.setIcon(icon_aed04da682a15a6c549feb61af93f064);
+            
+    
+                marker_9558732b5b991fcce45342df0a552e28.setIcon(icon_d2d24247a8e8d1e331f760d87c140e60);
+            
+    
+                marker_806c0d7adc29de4bc38050af51769c4d.setIcon(icon_64d81779be0dba97b0e49030c6ca80ca);
+            
+    
+                marker_a92eb53c2e7bb4d03bd9f48ae8b48019.setIcon(icon_e08fd1d4dd0e40edca7de5a6dfdd95ba);
+            
+    
+                marker_24c1dd1cb28c4eaa891a918cee6cbf36.setIcon(icon_4f50d89b03e87643d1aa4003f5c2f76c);
+            
+    
+                marker_13e354d2ac28281555ec8213fcfa1fcd.setIcon(icon_1182a39d19f4249de68c2c17f465ea68);
+            
+    
+                marker_cee03aace513ff13d11cb171a2dcbe81.setIcon(icon_ed8cb66f924456d2a2aa3b1eecced331);
+            
+    
+                marker_0be11a627c5a49b5501f9440cd99974b.setIcon(icon_a1fd236e6b73dd6bc48c9aa56e37497c);
+            
+    
+                marker_eb8ad17d4d6ad97e778bce6880fc695f.setIcon(icon_1792c4182320400406955840b8464675);
+            
+    
+                marker_64e93608c26b233a2e03bf40b07ca0aa.setIcon(icon_f9a07c65e950d1b7c32b9446a20ef863);
+            
+    
+                marker_be59e5cbeb203167dfa4f69b5d70d681.setIcon(icon_9f49c1564410333c6e7627bcd75be43b);
+            
+    
+                marker_f403f2991e23b137bc508068fcbdca00.setIcon(icon_7f13980942ea7936c5971b528ff71233);
+            
+    
+                marker_3a6106ccdc668ee44b317ef72fb9932e.setIcon(icon_0bc53046c7af46fb3b3aeaf9e1c2903f);
+            
+    
+                marker_d524d31cdbe22c0a587f068563e1b71d.setIcon(icon_32e85850d3d240fe81992abf15914775);
+            
+    
+                marker_824567adff85eb6b4f54a2613cbeb2cd.setIcon(icon_ae5bd472b819c90a43f385819a1fb141);
+            
+    
+                marker_82d506207ffa93efdd30fc0ea1f49695.setIcon(icon_cac1b16a55a612037c7e7f3c6476ab5a);
+            
+    
+                marker_e9c25474237576a979e87ae273b6d5cb.setIcon(icon_1262978a4da2672037d78ff0abff2c45);
+            
+    
+                marker_e79232a46231cc88e46b8218e029f369.setIcon(icon_54a3286c1874bdf753e86d3e4b04d8c7);
+            
+    
+                marker_f39755af7d19d955b04f60ef82f01026.setIcon(icon_51976adbfb4c27974b25830e82b8c60e);
+            
+    
+                marker_73fc9e7722ed3e03b711fdafff9dd530.setIcon(icon_ae35317475a4d17c30489cd6c987bf85);
+            
+    
+                marker_8165cf045ed82819c1ec1ff426ef8336.setIcon(icon_a3e8a7ab3cf76fc3a6c62b0e6d74c844);
+            
+    
+                marker_687944d585615d81cd390f34e174dc44.setIcon(icon_7887eec26de00486aa54809ee413adff);
+            
+    
+                marker_bbcbf5da609f97ae93ed11878ae0c3d1.setIcon(icon_443e9727597e4dc0d6f23cee77c7f408);
+            
+    
+                marker_d33ec86f4e3cf9dafffeda1d558e623b.setIcon(icon_9a7351887f7b5622437e96166c0f7060);
+            
+    
+                marker_e3090ebbcd0196d22f9a58dd76c3831e.setIcon(icon_6a4f2ab4f2b15c196540717effdb36ba);
+            
+    
+                marker_c4d50bb16afe91d92845c9c6ade1f61a.setIcon(icon_41285210823bfda6f778d8f3156626f1);
+            
+    
+                marker_084f24f8f7b0666d86c67231e112f8f2.setIcon(icon_f8f8da811391c083ef9117396198dc09);
+            
+    
+                marker_b635e5f8de4d3dd462086cf2c5d7910b.setIcon(icon_f6b2e809823636e63c0bdddb0d4f72c2);
+            
+    
+                marker_38888bcadf5271f1d48ae0f46c95c10c.setIcon(icon_24a6f353d3eb7fa578774cda511d2763);
+            
+    
+                marker_1113510a5eac03676d6997d28975e875.setIcon(icon_3099aadd37a60935ccee43305983f9c2);
+            
+    
+                marker_d56cf91a942a032a26cf1caf8dfd8bc5.setIcon(icon_a5341bd45e7fbdcb0248c209169191d2);
+            
+    
+                marker_54969e6dfe98f4fefddb40b3eb1409ec.setIcon(icon_34a348b1e6af44015eba68e0560ec419);
+            
+    
+            marker_cluster_d09841bfe8dfbf691f70902cc3a20763.addTo(map_83ac21a7bc2d88b327850b07033c8a9f);
+        
+</script>
+</html>
